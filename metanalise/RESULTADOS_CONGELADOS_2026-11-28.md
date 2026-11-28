@@ -160,3 +160,32 @@ Estrato principal, CO₂ sem desconto, `rma.mv` REML (metafor) com efeitos aleat
 | principal (referencia) | 1.113 | 302 | 10,54 [9,87–11,20] |
 | principal + secundarios (F60) | 1.144 | 308 | 10,46 [9,81–11,12] |
 | so secundarios | 31 | 6 | 7,16 [5,13–9,19] |
+
+## 8. Acréscimo F66 — classes de resistência e metarregressão (28/11/2026, depois do congelamento)
+
+> Acréscimo autorizado pela Kiê (F66, `DECISOES_METANALISE.md`). **Não altera nenhum número das secções 1–7.** Script `metanalise/metarregressao_resistencia_F66.R`; conferência no arranque reproduz o principal 10,54 [9,87–11,20], k 1.113. Classes pelo fck do par: Convencional ≤ 50 MPa; HPC 50–100 MPa; UHPC > 100 MPa.
+
+### 8.1. Comparação directa das classes (estrato principal, sem desconto)
+
+| Classe | Pares | Estudos | ci [IC 95 %] | ci_t [IC 95 %] |
+|---|---|---|---|---|
+| Convencional (≤ 50 MPa) | 849 | 268 | 11,02 [10,36–11,69] | 0,206 [0,192–0,220] |
+| HPC (50–100 MPa) | 245 | 80 | 9,16 [8,32–10,01] | 0,171 [0,153–0,189] |
+| UHPC (> 100 MPa) | 19 | 11 | 6,07 [3,47–8,67] | 0,090 [0,039–0,141] |
+
+| Contraste | ci [IC 95 %] | p | ci_t [IC 95 %] | p |
+|---|---|---|---|---|
+| HPC − Convencional | −1,86 [−2,54 a −1,18] | < 0,001 | −0,035 [−0,049 a −0,021] | < 0,001 |
+| UHPC − Convencional | −4,95 [−7,55 a −2,35] | < 0,001 | −0,116 [−0,167 a −0,065] | < 0,001 |
+| UHPC − HPC | −3,09 [−5,75 a −0,43] | 0,023 | −0,081 [−0,133 a −0,029] | 0,002 |
+| Moderador classe (QM) | 41,59 | < 0,001 | 40,76 | < 0,001 |
+
+### 8.2. Mesma resistência — família `uhpc` vs `opc` (referência), k 1.113
+
+| Formato do fck | Diferença do UHPC [IC 95 %] | p |
+|---|---|---|
+| Curva de potência, log(ci) ~ família + log(fck) — **principal** | **+65,3 % [+9,3 a +149,9]** | 0,017 |
+| Reta, ci ~ família + fck — sensibilidade | +4,14 [+0,13 a +8,14] kg CO₂-eq/(m³·MPa) | 0,043 |
+| Curva log, ci ~ família + log(fck) — sensibilidade | +2,21 [−1,55 a +5,96] kg CO₂-eq/(m³·MPa) | 0,249 |
+
+Expoente do log(fck) no modelo de potência: −0,698 [−0,789 a −0,607]. Coeficientes de todas as famílias em `resultados/f66_mesma_resistencia.csv`.
