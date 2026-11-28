@@ -189,3 +189,49 @@ Estrato principal, CO₂ sem desconto, `rma.mv` REML (metafor) com efeitos aleat
 | Curva log, ci ~ família + log(fck) — sensibilidade | +2,21 [−1,55 a +5,96] kg CO₂-eq/(m³·MPa) | 0,249 |
 
 Expoente do log(fck) no modelo de potência: −0,698 [−0,789 a −0,607]. Coeficientes de todas as famílias em `resultados/f66_mesma_resistencia.csv`.
+
+## 9. Acréscimo F67 — família, ligante e reciclado (28/11/2026, depois do congelamento)
+
+> Acréscimo autorizado pela Kiê (F67). **Não altera nenhum número das secções 1–8.** Campos em `metanalise/f67_campos_composicao.csv`; modelos em `metanalise/composicao_F67.R`. Estrato principal, sem desconto, k 1.113 (sensibilidade sem armadura: k 1.031).
+
+### 9.1. Efeito de cada campo (modelo aditivo, referência Convencional · Portland · sem reciclado)
+
+| Termo | ci [IC 95 %] | p | CO₂ por m³ [IC 95 %] | p |
+|---|---|---|---|---|
+| Intercepto (referência) | 12,13 [11,40–12,86] | < 0,001 | 407,8 [383,2–432,5] | < 0,001 |
+| Família HPC | −1,71 [−2,34 a −1,09] | < 0,001 | +68,7 [+24,5 a +112,9] | 0,002 |
+| Família UHPC | −4,40 [−6,85 a −1,95] | < 0,001 | +446,0 [+201,1 a +691,0] | < 0,001 |
+| Ligante Portland com adições | −1,85 [−2,52 a −1,17] | < 0,001 | −77,0 [−99,4 a −54,7] | < 0,001 |
+| Ligante álcali-ativado | −6,03 [−7,40 a −4,66] | < 0,001 | −122,4 [−179,6 a −65,1] | < 0,001 |
+| Ligante alternativo | +0,46 [−2,77 a +3,69] | 0,779 | +44,5 [−82,0 a +170,9] | 0,490 |
+| Reciclado (sim) | −0,09 [−1,04 a +0,87] | 0,856 | −33,3 [−77,2 a +10,6] | 0,138 |
+
+### 9.2. Importância relativa de cada campo
+
+| Desfecho | Campo | QM (gl) | p | ΔAIC ao retirar (ML) | LRT | pseudo-R² exclusivo |
+|---|---|---|---|---|---|---|
+| ci | Família | 40,11 (2) | < 0,001 | 35,8 | 39,8 | 6,3 % |
+| ci | Ligante | 92,47 (3) | < 0,001 | 77,4 | 83,4 | 2,2 % |
+| ci | Reciclado | 0,03 (1) | 0,856 | −2,0 | 0,03 | 0,0 % |
+| CO₂/m³ | Família | 21,62 (2) | < 0,001 | 17,6 | 21,6 | não interpretável |
+| CO₂/m³ | Ligante | 59,16 (3) | < 0,001 | 43,1 | 49,1 | não interpretável |
+| CO₂/m³ | Reciclado | 2,20 (1) | 0,138 | 0,2 | 2,2 | não interpretável |
+
+pseudo-R² do modelo completo: ci 9,7 % (parte partilhada 1,1 %); CO₂ por m³ 0 %. Sem armadura (k 1.031) a ordem e as conclusões mantêm-se (ΔAIC ci: ligante 65,5, família 35,3, reciclado −2,0).
+
+### 9.3. Combinações com ≥ 10 pares de ≥ 3 estudos (ci, ordem crescente)
+
+| Família · ligante · reciclado | Pares | Estudos | ci [IC 95 %] | CO₂ por m³ [IC 95 %] |
+|---|---|---|---|---|
+| HPC · álcali-ativado · não | 85 | 21 | 5,23 [3,63–6,83] | 346,3 [271,0–421,6] |
+| Convencional · álcali-ativado · não | 75 | 34 | 5,44 [4,09–6,79] | 290,5 [236,1–344,9] |
+| UHPC · Portland · não | 12 | 7 | 7,64 [3,83–11,46] | 995,6 [655,4–1.335,8] |
+| HPC · Portland com adições · não | 66 | 28 | 8,68 [7,69–9,68] | 392,6 [341,9–443,4] |
+| HPC · Portland · sim | 15 | 9 | 9,54 [7,49–11,58] | 407,0 [267,0–547,1] |
+| HPC · Portland · não | 72 | 40 | 9,59 [8,52–10,65] | 469,5 [418,7–520,2] |
+| Convencional · Portland com adições · não | 262 | 79 | 9,93 [9,08–10,78] | 330,1 [296,5–363,7] |
+| Convencional · Portland · sim | 118 | 48 | 12,14 [11,07–13,20] | 371,6 [328,1–415,0] |
+| Convencional · Portland · não | 381 | 208 | 12,28 [11,54–13,01] | 409,6 [384,2–434,9] |
+| Convencional · alternativo · não | 11 | 5 | 12,63 [8,93–16,33] | 351,3 [220,9–481,8] |
+
+Dados insuficientes (< 10 pares ou < 3 estudos): UHPC · álcali-ativado (3 pares, 2 estudos), UHPC · Portland · sim (2, 2), UHPC · Portland com adições (2, 2), HPC · alternativo (6, 4), Convencional · álcali-ativado · sim (2, 1), HPC · álcali-ativado · sim (1, 1). As médias da 9.3 vêm de um modelo só com as combinações elegíveis (`combo − 1`), não do modelo aditivo da 9.1.
