@@ -284,3 +284,18 @@ Moderador continente (QM, gl 5): ci 4,14, p = 0,530 (com família + ligante + re
 | Só normas | 0,191 [0,179–0,203] | 0,200 | 0,165 | 0,108 | <0,001 | 0,017 |
 
 Ressalva: 17 estudos com vida útil por modelo; no grupo «uhpc», 1 estudo (modelo) e 2 (declarada/citada).
+
+
+## 13. Revisão F73 — vida útil de pontes e infraestruturas (29/11/2026)
+
+> Decisão da Kiê (F73): sem a EN 1990, pontes e infraestruturas passam de 100 para 75 anos (categoria Normal, FHWA 2022b p. 5). **Muda só o ci_t**; o ci e todos os outros números ficam iguais. Os valores abaixo **substituem** os de ci_t das secções 4, 8.1, 10 e 12.
+
+| Indicador | Antes (F65/F72) | Depois (F73) |
+|---|---|---|
+| ci_t principal | 0,195 [0,181–0,209] | **0,196 [0,182–0,210]**, IP −0,016–0,407 |
+| ci_t Convencional / HPC / UHPC | 0,206 / 0,171 / 0,090 | **0,207 [0,193–0,221] / 0,172 [0,154–0,190] / 0,091 [0,040–0,141]** |
+| ci_t UHPC − Conv. / UHPC − HPC (p) | <0,001 / 0,002 | <0,001 / 0,002 |
+| ci_t só normas (citn) | 0,191 [0,179–0,203]; UHPC 0,108; UHPC−HPC p 0,017 | **0,200 [0,187–0,212]; UHPC 0,114; UHPC−HPC p 0,019** |
+| ci_t média dos estudos (citf) / só modelos (citm) | 0,179 / 0,113 | iguais |
+| ci_t por continente (p) | 0,087 (ajustado 0,092) | **0,084 (ajustado 0,088)** |
+| ci_t Europa / Ásia / Am. Norte / Am. Sul / Oceania / África | 0,172 / 0,195 / 0,229 / 0,225 / 0,210 / 0,231 | **0,173 / 0,196 / 0,230 / 0,226 / 0,214 / 0,231** |

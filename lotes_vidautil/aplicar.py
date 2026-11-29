@@ -32,8 +32,9 @@ NORMA_APLIC = {
     'edificio': (50, 'EN 1990 Tab. 2.1 cat. 4 (estruturas de edificios); NBR 15575-1 Tab. C.5 (estrutura, minimo 50)'),
     'pre_fabricado_corrente': (50, 'EN 1990 Tab. 2.1 cat. 4 (estruturas de edificios e correntes)'),
     'pavimento': (50, 'EN 1990 Tab. 2.1 cat. 4 (outras estruturas correntes) - por confirmar'),
-    'ponte': (100, 'EN 1990 Tab. 2.1 cat. 5 (pontes e outras obras de engenharia civil)'),
-    'infraestrutura': (100, 'EN 1990 Tab. 2.1 cat. 5 (pontes e outras obras de engenharia civil)'),
+    # F73 (2026-11-29): EN 1990 retirada; ponte/infraestrutura = 75 anos, categoria Normal (FHWA 2022b p.5)
+    'ponte': (75, 'FHWA 2022b p.5: categoria Normal 75 anos (pontes) [F73]'),
+    'infraestrutura': (75, 'FHWA 2022b p.5: categoria Normal 75 anos (pontes); infraestrutura por extensao [F73]'),
 }
 PADRAO = (50, 'EN 1990 Tab. 2.1 cat. 4 - aplicacao nao definida no estudo, vida util atribuida por nos')
 BASES = {'modelo', 'norma', 'literatura', 'premissa_sem_fonte'}

@@ -43,3 +43,7 @@ A norma (à venda) não foi consultada directamente.
 | `ponte`, `infraestrutura` | 100 | EN 1990 cat. 5 |
 | `pavimento` | 50 | EN 1990 cat. 4 («outras estruturas correntes») — **por confirmar** |
 | `nao_definida` | 50 (passo 4) | EN 1990 cat. 4 |
+
+## ⚠️ F73 (2026-11-29) — EN 1990 retirada
+
+A Kiê decidiu tirar a EN 1990 da dissertação: o texto da norma nunca foi consultado (só os slides do JRC acima). A partir de agora: edifício e pré-fabricado corrente = 50 anos, ABNT NBR 15575-1:2025, Tab. 25 (p. 59) e Tab. C.5 (p. 81), PDF na pasta `00_NORMAS`; pavimento e aplicação não definida = 50 anos, premissa nossa igual a esse mínimo; **ponte e infraestrutura = 75 anos**, categoria Normal do guia AASHTO citado pela FHWA (2022b, p. 5) — antes 100 anos pela EN 1990 cat. 5. A ABNT NBR 6118:2023 (secção 6.2) define vida útil de projeto mas **não fixa nenhum valor em anos** — não serve de fonte para os 50 anos.

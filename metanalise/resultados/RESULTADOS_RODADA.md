@@ -1,6 +1,6 @@
 # Resultados da metanálise — todos os números
 
-Gerado por `metanalise/gerar_resultados.py` em 2026-11-28 14:49, commit `dcc047f`. Fonte de cada número: os ficheiros de `metanalise/resultados/` e `00_REFERENCIAS/PRISMA/FUNIL_PRISMA.csv` dessa versão. Unidade do `ci`: kg CO₂-eq/(m³·MPa); do `ci_t`: kg CO₂-eq/(m³·MPa·ano). IC = intervalo de confiança de 95 %; IP = intervalo de predição de 95 %.
+Gerado por `metanalise/gerar_resultados.py` em 2026-11-29 15:05, commit `489aded`. Fonte de cada número: os ficheiros de `metanalise/resultados/` e `00_REFERENCIAS/PRISMA/FUNIL_PRISMA.csv` dessa versão. Unidade do `ci`: kg CO₂-eq/(m³·MPa); do `ci_t`: kg CO₂-eq/(m³·MPa·ano). IC = intervalo de confiança de 95 %; IP = intervalo de predição de 95 %.
 
 ## 1. Fluxo PRISMA
 
@@ -56,7 +56,7 @@ Estrato principal, CO₂ sem desconto, `rma.mv` REML (metafor) com efeitos aleat
 | principal, CV assumido 15% (A5) | 1.113 | 302 | 10,49 [9,89–11,09] | 0,08 – 20,90 | 99,96 % |
 | principal, CO2 com desconto (F1, F9: inclui os pares so com desconto) | 1.158 | 311 | 10,38 [9,71–11,05] | −0,09 – 20,86 | 99,96 % |
 | principal, so cimento Portland | 930 | 272 | 10,78 [10,22–11,33] | 2,86 – 18,69 | 99,91 % |
-| ci_t (kg CO2-eq/(m3.MPa.ano)), principal com vida util | 1.113 | 302 | 0,195 [0,181–0,209] | −0,017 – 0,407 | 99,95 % |
+| ci_t (kg CO2-eq/(m3.MPa.ano)), principal com vida util | 1.113 | 302 | 0,196 [0,182–0,210] | −0,016 – 0,407 | 99,95 % |
 | ci no mesmo subconjunto com vida util (comparacao com ci_t) | 1.113 | 302 | 10,54 [9,87–11,20] | 0,32 – 20,75 | 99,95 % |
 
 ## 5. Famílias de material (subgrupos)

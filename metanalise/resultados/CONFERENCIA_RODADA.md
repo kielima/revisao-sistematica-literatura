@@ -1,6 +1,6 @@
 # Conferência da rodada
 
-Gerado por `metanalise/conferir_rodada.py` em 2026-11-28 13:38.
+Gerado por `metanalise/conferir_rodada.py` em 2026-11-29 15:05.
 
 **Resultado principal:** μ 10.54 [9.87–11.20], k 1113, 302 estudos · 1498 pares no painel, 398 estudos com par · corpus 466 (362 principal + 104 sensibilidade).
 
@@ -23,10 +23,3 @@ Gerado por `metanalise/conferir_rodada.py` em 2026-11-28 13:38.
 | ✅ | PRISMA: corpus = principal + sensibilidade | 466 = 362 + 104 |
 | ✅ | PRISMA: estudos com par ≤ corpus | 398 ≤ 466 |
 | ✅ | PRISMA: estudos no modelo principal ≤ estudos do estrato principal | 302 ≤ 362 |
-| ✅ | painel: nº de pares = dados_metanalise | 1498 vs 1498 |
-| ✅ | painel: mesmos pares e ordem | fck e CO₂ par a par (2 casas) |
-| ✅ | painel: MODELO = forest_site.json | var MODELO |
-| ✅ | painel: A4MODELO = a4_site.json | var A4MODELO |
-| ✅ | painel: A4 tem um registo por par | 1498 |
-| ✅ | painel: funil = PRISMA | { key: 'e4', n: 466, principal: 362, sensibilidade: 104 } |
-| ✅ | painel: KPI de estudos com par = dados | 398 vs 398 |
