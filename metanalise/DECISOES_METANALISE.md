@@ -484,3 +484,11 @@ Script `metanalise/validar_a4.py` (só leitura) → `metanalise/transporte_a4_va
 - **(B) Periódico × literatura cinzenta:** cinzenta = teses/dissertações (BDTD, 14 estudos, 63 pares) + congresso (20 estudos, 46 pares; `document_type` de anais ou periódico com «Conference/Proceedings» no nome). Periódico 10,42 [9,72–11,12] (1.004 pares, 268 estudos); cinzenta 11,53 [9,47–13,60] (109, 34). Diferença +1,11 [−1,07 a +3,29], p = 0,318; ajustada por família + ligante + reciclado + continente +0,89 [−1,40 a +3,18], p = 0,447 — sem diferença.
 - **Leave-one-out** fica como robustez (10,30–10,58).
 - Scripts `metanalise/vies_F71.py` → `f71_tipo_publicacao.csv`; `metanalise/vies_F71.R` → `resultados/f71_vies_publicacao.csv` e `resultados/figuras/funil_dispersao_publicada_log.png`. Não altera nenhum número da F65.
+
+## F72 — Sensibilidades do ci_t reportadas (2026-11-29, Kiê: «Pode rodar as 3 sensibilidades e acrescentá-las aos resultados»)
+
+- **Motivo:** o Método da v20 promete três sensibilidades do ci_t (F33: `citf`, `citm`, `citn`), mas nenhum número delas estava nos Resultados nem nos resultados congelados (tarefa #1996).
+- **Como:** `metanalise/sensibilidade_cit_F72.R`, estrato principal sem desconto (A7 + F9), mesmo vi e ajuste do v5 (`funcoes_modelo.R`); yi = ci ÷ vida útil de cada cenário (colunas `vida_fam`, `vida_fam_modelo`, `vida_fam_norma` de `dados_metanalise.csv`, médias por grupo de composição da F33, um voto por estudo); global + classes de resistência (F66). Saída `resultados/f72_sensibilidade_cit.csv`. Os globais conferem com `forest_site.json` (0,179 / 0,113 / 0,191).
+- **Resultados (k 1.113, 302 estudos):** principal 0,195 [0,181–0,209]; vida média dos estudos 0,179 [0,165–0,194]; só modelos de durabilidade 0,113 [0,106–0,121] (vida média dos pares 96 anos); só normas 0,191 [0,179–0,203]. UHPC: 0,090 / 0,076 / 0,043 / 0,108; UHPC < Convencional e < HPC em todos os cenários (p ≤ 0,017).
+- **Ressalva:** as médias vêm de poucos estudos — só 17 estudos publicam vida útil calculada por modelo; no grupo de composição «uhpc» a média é de 1 estudo (modelo, 302 anos) e de 2 estudos (declarada/citada, 196 anos). Grupos sem valor usam a média global (F33, implementação (a)).
+- **Não altera nenhum número congelado da F65.**

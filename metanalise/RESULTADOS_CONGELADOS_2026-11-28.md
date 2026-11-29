@@ -271,3 +271,16 @@ Moderador continente (QM, gl 5): ci 4,14, p = 0,530 (com família + ligante + re
 | (B) Literatura cinzenta (teses 63/14 + congresso 46/20) | 109 / 34 | ci 11,53 [9,47–13,60] | — |
 | (B) Cinzenta − periódico | 1.113 / 302 | +1,11 [−1,07 a +3,29] | 0,318 |
 | (B) Cinzenta − periódico, ajustado (família, ligante, reciclado, continente) | 1.113 / 302 | +0,89 [−1,40 a +3,18] | 0,447 |
+
+## 12. Acréscimo F72 — sensibilidades do ci_t (29/11/2026, depois do congelamento)
+
+> Acréscimo autorizado pela Kiê (F72). **Não altera nenhum número das secções 1–11.** Estrato principal sem desconto, k 1.113, 302 estudos. Script `metanalise/sensibilidade_cit_F72.R`.
+
+| Vida útil usada no ci_t | ci_t [IC 95 %] | Convencional | HPC | UHPC | UHPC − Conv. (p) | UHPC − HPC (p) |
+|---|---|---|---|---|---|---|
+| Hierarquia (principal) | 0,195 [0,181–0,209] | 0,206 | 0,171 | 0,090 | <0,001 | 0,002 |
+| Média por grupo de composição, valores dos estudos | 0,179 [0,165–0,194] | 0,188 | 0,160 | 0,076 | <0,001 | <0,001 |
+| Só modelos de durabilidade (média 96 anos) | 0,113 [0,106–0,121] | 0,122 | 0,095 | 0,043 | <0,001 | <0,001 |
+| Só normas | 0,191 [0,179–0,203] | 0,200 | 0,165 | 0,108 | <0,001 | 0,017 |
+
+Ressalva: 17 estudos com vida útil por modelo; no grupo «uhpc», 1 estudo (modelo) e 2 (declarada/citada).
