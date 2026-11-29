@@ -5,9 +5,9 @@
 # Desfechos: ci (kg CO2-eq/(m3.MPa)) e CO2 por m3 (kg CO2-eq/m3).
 # Regras fixadas ANTES da rodada (F67):
 #  - modelo aditivo ~ familia_res + ligante + reciclado (ref: Convencional, portland, nao);
-#  - importância relativa = pseudo-R² (redução da soma das variâncias aleatórias face ao
-#    modelo nulo); parte exclusiva de cada campo = R² completo − R² sem esse campo;
-#    parte partilhada = R² completo − soma das exclusivas;
+#  - importância relativa: ΔAIC ao retirar cada campo (ajuste ML) e R² marginal (adaptado de
+#    Nakagawa; Schielzeth, 2013). O pseudo-R² (redução das variâncias aleatórias) foi retirado
+#    pela F68 por não ser interpretável neste modelo (saía nulo/negativo);
 #  - ranking só de combinações com >= 10 pares de >= 3 estudos;
 #  - sensibilidade: o mesmo modelo sem os pares com CO2 que inclui armadura.
 # Correr da raiz do repo: Rscript metanalise/composicao_F67.R
@@ -40,10 +40,11 @@ fit <- function(dd, y, mods = NULL, method = "REML") {
   rma.mv(yy, vv, mods = as.formula(paste("~", mods)), random = ~ 1 | estudo / obs_id,
          data = dd, method = method, sparse = TRUE)
 }
-r2 <- function(m, m0) max(0, 1 - sum(m$sigma2) / sum(m0$sigma2))
-# R² marginal (Nakagawa; Schielzeth, 2013): variância dos valores previstos pelos efeitos fixos
-# sobre (essa variância + soma das variâncias aleatórias + variância amostral típica de
-# Higgins e Thompson). Acrescentado a 28/11 (Kiê: «Confirmo»), fica entre 0 e 1.
+# R² marginal ADAPTADO de Nakagawa e Schielzeth (2013): variância dos valores previstos pelos
+# efeitos fixos sobre (essa variância + soma das variâncias aleatórias + variância amostral
+# típica de Higgins e Thompson). Somar a variância amostral é a adaptação para metanálise (não
+# está no artigo original). A parte «exclusiva» é a diferença entre dois modelos ajustados à
+# parte, não uma partição: pode dar ligeiramente negativa.
 r2m <- function(m) {
   f <- as.vector(model.matrix(m) %*% m$b); vf <- var(f)
   w <- 1 / m$vi; k <- length(w); s2 <- (k - 1) * sum(w) / (sum(w)^2 - sum(w^2))
@@ -55,13 +56,8 @@ imp <- list(); coef <- list(); rank <- list()
 for (cen in c("todos", "sem_armadura")) {
   base <- if (cen == "todos") princ else subset(princ, inclui_armadura == "nao")
   for (y in c("ci", "co2_kg_m3")) {
-    m0 <- fit(base, y)
     mf <- fit(base, y, paste(campos, collapse = " + "))
-    R2f <- r2(mf, m0)
-    excl <- sapply(campos, function(cp) R2f - r2(fit(base, y, paste(setdiff(campos, cp), collapse = " + ")), m0))
-    # acrescentado na mesma rodada (28/11): teste de razão de verosimilhança com ajuste ML,
-    # porque o pseudo-R² saiu negativo/nulo no CO2 por m3 (componentes de variância que sobem
-    # ao juntar moderadores) e deixou de ser interpretável. As duas medidas ficam no ficheiro.
+    # teste de razão de verosimilhança e ΔAIC com ajuste ML (modelos encaixados, mesmos dados)
     mfML <- fit(base, y, paste(campos, collapse = " + "), method = "ML")
     R2mf <- r2m(mf)
     for (cp in campos) {
@@ -72,7 +68,6 @@ for (cen in c("todos", "sem_armadura")) {
       mr <- fit(base, y, paste(setdiff(campos, cp), collapse = " + "))
       ms <- fit(base, y, cp)
       imp[[length(imp) + 1]] <- data.frame(cenario = cen, desfecho = y, campo = cp, k = mf$k,
-        R2_completo = R2f, R2_exclusivo = excl[[cp]], R2_partilhado = R2f - sum(excl),
         QM = a$QM, gl = length(j), p = a$QMp,
         dAIC_ao_retirar = AIC(mrML) - AIC(mfML), LRT = lr$LRT, p_LRT = lr$pval,
         R2m_completo = R2mf, R2m_exclusivo = R2mf - r2m(mr), R2m_so_este_campo = r2m(ms))
@@ -96,6 +91,32 @@ for (cen in c("todos", "sem_armadura")) {
       est = NA, ic95_inf = NA, ic95_sup = NA)
   }
 }
+# ---------------- F68: «mesma resistência» com os campos novos ----------------
+# Pergunta: na mesma resistência, o ligante ou o reciclado reduzem o ci? Formato do fck fixado
+# antes da rodada da F66 (ci > 0): curva de potência log(ci) ~ ligante + reciclado + log(fck),
+# vi_log = vi / ci^2 (método delta); reta e curva log como sensibilidade. A família não entra:
+# ela é a própria resistência (F66/F67).
+ms_out <- list()
+dP <- princ; dP$vi_ci <- vi_para(dP, "ci"); dP$lci <- log(dP$ci); dP$vlog <- dP$vi_ci / dP$ci^2
+dP$lfck <- log(dP$fck)
+mP <- rma.mv(lci, vlog, mods = ~ ligante + reciclado + lfck, random = ~ 1 | estudo / obs_id,
+             data = dP, method = "REML", sparse = TRUE)
+mR <- fit(princ, "ci", "ligante + reciclado + fck")
+dL <- princ; dL$lfck <- log(dL$fck); mL <- fit(dL, "ci", "ligante + reciclado + lfck")
+for (nm in c("potencia_principal", "reta_sensibilidade", "curva_log_sensibilidade")) {
+  m <- switch(nm, potencia_principal = mP, reta_sensibilidade = mR, curva_log_sensibilidade = mL)
+  for (i in seq_len(nrow(m$b))) {
+    e <- m$b[i, 1]; lo <- m$ci.lb[i]; hi <- m$ci.ub[i]
+    ms_out[[length(ms_out) + 1]] <- data.frame(modelo = nm,
+      escala = ifelse(nm == "potencia_principal", "log(ci)", "ci"), termo = rownames(m$b)[i],
+      k = m$k, est = e, ic95_inf = lo, ic95_sup = hi, p = m$pval[i],
+      pct = ifelse(nm == "potencia_principal" & !grepl("intrcpt|lfck", rownames(m$b)[i]), 100 * (exp(e) - 1), NA),
+      pct_inf = ifelse(nm == "potencia_principal" & !grepl("intrcpt|lfck", rownames(m$b)[i]), 100 * (exp(lo) - 1), NA),
+      pct_sup = ifelse(nm == "potencia_principal" & !grepl("intrcpt|lfck", rownames(m$b)[i]), 100 * (exp(hi) - 1), NA))
+  }
+}
+write.csv(do.call(rbind, ms_out), file.path(out, "f68_mesma_resistencia.csv"), row.names = FALSE)
+
 write.csv(do.call(rbind, imp), file.path(out, "f67_importancia_relativa.csv"), row.names = FALSE)
 write.csv(do.call(rbind, coef), file.path(out, "f67_coeficientes.csv"), row.names = FALSE)
 write.csv(do.call(rbind, rank), file.path(out, "f67_combinacoes.csv"), row.names = FALSE)

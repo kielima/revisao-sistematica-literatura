@@ -8,7 +8,9 @@
 # B3 — classes de resistência a partir do fck numérico (grupos do v4)
 classe_grupo <- function(f) {
   cut(f, breaks = c(-Inf, 22.5, 27.5, 32.5, 37.5, 42.5, 47.5, 52.5, 57.5, 90, Inf),
-      labels = c("C<=20", "C25", "C30", "C35", "C40", "C45", "C50", "C55", "C60-C90", "UHPC"))
+      labels = c("C<=20", "C25", "C30", "C35", "C40", "C45", "C50", "C55", "C60-C90", "acima_90MPa"))
+  # F68 (2026-11-28): o último rótulo era "UHPC"; renomeado para não se confundir com a família
+  # UHPC (> 100 MPa, F66/F67). Só agrupa pares para a variância híbrida (A3); números iguais.
 }
 
 # B1/B2 — CV publicado (só desvio_padrao e cv_percentual)

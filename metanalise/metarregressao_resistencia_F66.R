@@ -6,10 +6,7 @@
 # (1) principal da F66: comparação directa das classes de resistência
 #     Convencional (fck <= 50), HPC (50 < fck <= 100), UHPC (fck > 100),
 #     atribuídas só pelo fck do par, para ci e ci_t.
-# (2) complementar: comparação na mesma resistência, família + fck.
-#     Formato principal fixado ANTES da rodada (ci > 0): curva de potência,
-#     log(ci) ~ família + log(fck), vi_log = vi / ci^2 (método delta).
-#     Sensibilidade: reta (ci ~ família + fck) e curva log (ci ~ família + log fck).
+# (2) removida pela F68 — ver o fim do ficheiro.
 #
 # Correr da raiz do repo, depois de preparar_dados.py:
 #   Rscript metanalise/metarregressao_resistencia_F66.R
@@ -56,29 +53,6 @@ for (y in c("ci", "ci_t")) {
 }
 write.csv(do.call(rbind, out), file.path(out_dir, "f66_classes_resistencia.csv"), row.names = FALSE)
 
-# ---------------- (2) mesma resistência ----------------
-princ$familia <- relevel(factor(princ$familia), ref = "opc")
-dC <- princ
-dC$vi_ci <- monta_vi(dC)
-dC$lci <- log(dC$ci); dC$vlog <- dC$vi_ci / dC$ci^2; dC$lfck <- log(dC$fck)
-mC <- rma.mv(lci, vlog, mods = ~ familia + lfck, random = ~ 1 | estudo / obs_id,
-             data = dC, method = "REML", sparse = TRUE)
-mA <- ajusta(princ, mods = "familia + fck")
-dB <- princ; dB$lfck <- log(dB$fck); mB <- ajusta(dB, mods = "familia + lfck")
-o2 <- list()
-for (nm in c("potencia_principal", "reta_sensibilidade", "curva_log_sensibilidade")) {
-  m <- switch(nm, potencia_principal = mC, reta_sensibilidade = mA, curva_log_sensibilidade = mB)
-  for (i in seq_len(nrow(m$b))) o2[[length(o2) + 1]] <- data.frame(modelo = nm,
-      escala = ifelse(nm == "potencia_principal", "log(ci)", "ci"), termo = rownames(m$b)[i],
-      k = m$k, est = m$b[i, 1], ic95_inf = m$ci.lb[i], ic95_sup = m$ci.ub[i], p = m$pval[i])
-}
-r2 <- do.call(rbind, o2)
-u <- r2$modelo == "potencia_principal" & r2$termo == "familiauhpc"
-r2$pct <- NA; r2$pct_inf <- NA; r2$pct_sup <- NA
-pot <- r2$modelo == "potencia_principal" & grepl("^familia", r2$termo)
-r2$pct[pot] <- 100 * (exp(r2$est[pot]) - 1)
-r2$pct_inf[pot] <- 100 * (exp(r2$ic95_inf[pot]) - 1)
-r2$pct_sup[pot] <- 100 * (exp(r2$ic95_sup[pot]) - 1)
-write.csv(r2, file.path(out_dir, "f66_mesma_resistencia.csv"), row.names = FALSE)
-cat(sprintf("UHPC vs opc, mesma fck (potencia): %+.1f%% [%+.1f%%; %+.1f%%] p=%.3f\n",
-            r2$pct[u], r2$pct_inf[u], r2$pct_sup[u], r2$p[u]))
+# (2) «mesma resistência» com o grupo antigo D6 «uhpc» — REMOVIDA pela F68 (Kiê, 2026-11-28:
+# «não é pra ter uhpc com menos de 100 MPa»). Esse grupo incluía misturas de 86–90 MPa. A pergunta
+# passa a ser respondida em metanalise/composicao_F67.R (ligante + reciclado + fck).
