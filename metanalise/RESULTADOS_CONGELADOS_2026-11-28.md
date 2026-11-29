@@ -244,3 +244,18 @@ Modelo `log(ci) ~ ligante + reciclado + log(fck)` (curva de potência, formato f
 | Reciclado (sim) | −5,1 % [−12,9 a +3,4] | 0,231 | −0,22 (p = 0,649) | −0,50 (p = 0,282) |
 
 Expoente do log(fck): −0,660 [−0,748 a −0,573]. Os três formatos concordam em sentido e significância. Ficheiro: `resultados/f68_mesma_resistencia.csv`.
+
+## 10. Acréscimo F69 — região geográfica (28/11/2026, depois do congelamento)
+
+> Acréscimo autorizado pela Kiê (F69). **Não altera nenhum número das secções 1–9.** Região = continente do país do autor de correspondência (aproximação da matriz energética local, não o local de produção). Scripts `metanalise/regiao_F69.py` e `metanalise/regiao_F69.R`; saída `resultados/f69_regiao_continente.csv`.
+
+| Continente | Pares | Estudos | ci [IC 95 %] | ci_t [IC 95 %] |
+|---|---|---|---|---|
+| Europa | 420 | 121 | 9,94 [8,90–10,98] | 0,172 [0,150–0,194] |
+| Ásia | 261 | 83 | 10,45 [9,14–11,75] | 0,195 [0,168–0,223] |
+| América do Norte | 174 | 33 | 10,51 [8,53–12,49] | 0,229 [0,186–0,272] |
+| América do Sul | 149 | 38 | 11,69 [9,82–13,57] | 0,225 [0,185–0,266] |
+| Oceania | 95 | 22 | 11,85 [9,49–14,22] | 0,210 [0,160–0,261] |
+| África | 14 | 5 | 11,76 [6,47–17,05] | 0,231 [0,114–0,347] |
+
+Moderador continente (QM, gl 5): ci 4,14, p = 0,530 (com família + ligante + reciclado: 4,25, p = 0,514); ci_t 9,62, p = 0,087 (ajustado: 9,46, p = 0,092).
