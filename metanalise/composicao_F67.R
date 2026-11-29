@@ -41,6 +41,14 @@ fit <- function(dd, y, mods = NULL, method = "REML") {
          data = dd, method = method, sparse = TRUE)
 }
 r2 <- function(m, m0) max(0, 1 - sum(m$sigma2) / sum(m0$sigma2))
+# R² marginal (Nakagawa; Schielzeth, 2013): variância dos valores previstos pelos efeitos fixos
+# sobre (essa variância + soma das variâncias aleatórias + variância amostral típica de
+# Higgins e Thompson). Acrescentado a 28/11 (Kiê: «Confirmo»), fica entre 0 e 1.
+r2m <- function(m) {
+  f <- as.vector(model.matrix(m) %*% m$b); vf <- var(f)
+  w <- 1 / m$vi; k <- length(w); s2 <- (k - 1) * sum(w) / (sum(w)^2 - sum(w^2))
+  vf / (vf + sum(m$sigma2) + s2)
+}
 
 campos <- c("familia_res", "ligante", "reciclado")
 imp <- list(); coef <- list(); rank <- list()
@@ -55,15 +63,19 @@ for (cen in c("todos", "sem_armadura")) {
     # porque o pseudo-R² saiu negativo/nulo no CO2 por m3 (componentes de variância que sobem
     # ao juntar moderadores) e deixou de ser interpretável. As duas medidas ficam no ficheiro.
     mfML <- fit(base, y, paste(campos, collapse = " + "), method = "ML")
+    R2mf <- r2m(mf)
     for (cp in campos) {
       j <- grep(paste0("^", cp), rownames(mf$b))
       a <- anova(mf, btt = j)
       mrML <- fit(base, y, paste(setdiff(campos, cp), collapse = " + "), method = "ML")
       lr <- anova(mfML, mrML)
+      mr <- fit(base, y, paste(setdiff(campos, cp), collapse = " + "))
+      ms <- fit(base, y, cp)
       imp[[length(imp) + 1]] <- data.frame(cenario = cen, desfecho = y, campo = cp, k = mf$k,
         R2_completo = R2f, R2_exclusivo = excl[[cp]], R2_partilhado = R2f - sum(excl),
         QM = a$QM, gl = length(j), p = a$QMp,
-        dAIC_ao_retirar = AIC(mrML) - AIC(mfML), LRT = lr$LRT, p_LRT = lr$pval)
+        dAIC_ao_retirar = AIC(mrML) - AIC(mfML), LRT = lr$LRT, p_LRT = lr$pval,
+        R2m_completo = R2mf, R2m_exclusivo = R2mf - r2m(mr), R2m_so_este_campo = r2m(ms))
     }
     for (i in seq_len(nrow(mf$b))) coef[[length(coef) + 1]] <- data.frame(cenario = cen, desfecho = y,
       termo = rownames(mf$b)[i], est = mf$b[i, 1], ic95_inf = mf$ci.lb[i], ic95_sup = mf$ci.ub[i], p = mf$pval[i], k = mf$k)

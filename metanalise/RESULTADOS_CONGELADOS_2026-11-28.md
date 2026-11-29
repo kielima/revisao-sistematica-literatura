@@ -219,6 +219,15 @@ Expoente do log(fck) no modelo de potência: −0,698 [−0,789 a −0,607]. Coe
 
 pseudo-R² do modelo completo: ci 9,7 % (parte partilhada 1,1 %); CO₂ por m³ 0 %. Sem armadura (k 1.031) a ordem e as conclusões mantêm-se (ΔAIC ci: ligante 65,5, família 35,3, reciclado −2,0).
 
+**R² marginal (Nakagawa; Schielzeth, 2013)**, acrescentado na mesma noite (Kiê: «Confirmo»): fração da variação total (efeitos fixos + variâncias aleatórias + variância amostral típica) explicada pelos campos; fica sempre entre 0 e 100 %.
+
+| Desfecho | Modelo completo | Família: exclusivo / sozinho | Ligante: exclusivo / sozinho | Reciclado: exclusivo / sozinho |
+|---|---|---|---|---|
+| ci | 19,6 % | 4,0 % / 3,6 % | 15,8 % / 15,5 % | 0,0 % / 0,2 % |
+| CO₂ por m³ | 16,1 % | 9,8 % / 11,7 % | 4,4 % / 6,4 % | 0,0 % / 0,0 % |
+
+Sem armadura: ci 18,6 % (família 4,1 %, ligante 14,5 %); CO₂ por m³ 14,2 % (família 8,6 %, ligante 3,4 %). Leitura: no `ci` o ligante explica a maior fatia (R² marginal e ΔAIC concordam); no CO₂ por m³ a família explica a maior fatia pelo R² marginal (o UHPC emite muito mais por m³), enquanto o ΔAIC põe o ligante à frente — as duas medidas discordam nesse desfecho.
+
 ### 9.3. Combinações com ≥ 10 pares de ≥ 3 estudos (ci, ordem crescente)
 
 | Família · ligante · reciclado | Pares | Estudos | ci [IC 95 %] | CO₂ por m³ [IC 95 %] |
