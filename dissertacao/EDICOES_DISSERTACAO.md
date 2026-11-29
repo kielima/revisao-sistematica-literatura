@@ -55,3 +55,11 @@ Respostas propostas em 2026-10-23; **nenhuma aplicada ao Word** — dependem da 
 | D-031 | Referências | #2005 aprovado pela Kiê em 29/11/2026: retiradas duas referências não citadas no texto — STERNE et al. (2011), órfã desde a D-019, e BRASIL, Ministério da Saúde (diretrizes de revisão sistemática e meta-análise de acurácia diagnóstica). Comentário na referência seguinte (VAN ECK; WALTMAN) | #2005 | aplicado (tracked, 2026-11-29) |
 | D-032 | Cap. 2 (três parágrafos do concreto) + Referências | #2005 aprovado pela Kiê em 29/11/2026: citações de Mehta; Monteiro (2014) e Neville (2011), edições em inglês sem PDF na pasta, trocadas por Mehta; Monteiro (2008), conferida no PDF: p. 3-8, 659 (uso do concreto), p. 6 (moldagem em variedade de formas), p. 10-14 (componentes), p. 655, 662 (desafios ecológicos; fator clínquer 0,86 → 0,62 com adições). Referências MEHTA; MONTEIRO 2014 e NEVILLE 2011 retiradas; Neville (2016) PT continua | #2005 | aplicado (tracked, 2026-11-29) |
 | D-033 | Método (duas frases do intervalo de predição) + Referências | #2005 aprovado pela Kiê em 29/11/2026: Riley; Higgins; Deeks (2011, BMJ) sem PDF (pago; o BMJ não abriu nem pela CAPES) trocado por Higgins et al. (2023, seção 10.10.4.3, «Prediction intervals from a random-effects meta-analysis»), salva em 01_REFERÊNCIAS/_BAIXADOS_2026-11-29/PAGINAS_WEB. Referência RILEY 2011 retirada | #2005 | aplicado (tracked, 2026-11-29) |
+
+## D-034 — Três erros de metadado nas Referências (#2005) — aplicado (tracked, 2026-11-29)
+- **Decisão:** Kiê, 29/11/2026 («Pode»).
+- **Kable; Pich; Maslin-Prothero (2012):** DOI 10.1016/j.nedt.2012.02.006 (outro artigo) → 10.1016/j.nedt.2012.02.022.
+- **Yu; Spiesz; Brouwers (2014):** v. 54 → v. 56 (Cement and Concrete Research, p. 29-39; DOI 10.1016/j.cemconres.2013.11.002).
+- **Felix; Possan (2018):** DOI …100009 (outro artigo da mesma revista) → 10.1590/s1983-41952018000100008.
+- **Prova:** PDF de cada um em 01_REFERÊNCIAS/_BAIXADOS_2026-11-29 + Crossref.
+- **Aplicação:** alterações controladas, autor Claude, um comentário por referência; script /home/claude/disc/aplicar_refs.py; versão de trabalho final68 (md5 bbd9731a292f4852dd8b751d9c8cefbb).
