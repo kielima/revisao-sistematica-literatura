@@ -259,3 +259,15 @@ Expoente do log(fck): −0,660 [−0,748 a −0,573]. Os três formatos concorda
 | África | 14 | 5 | 11,76 [6,47–17,05] | 0,231 [0,114–0,347] |
 
 Moderador continente (QM, gl 5): ci 4,14, p = 0,530 (com família + ligante + reciclado: 4,25, p = 0,514); ci_t 9,62, p = 0,087 (ajustado: 9,46, p = 0,092).
+
+## 11. Acréscimo F71 — viés de publicação (29/11/2026, depois do congelamento)
+
+> Acréscimo autorizado pela Kiê (F71). **Não altera nenhum número das secções 1–10.** O Egger da secção 6 continua registado, mas não mede viés de publicação nesta base (erro-padrão da variância híbrida por classe); a avaliação válida é esta.
+
+| Análise | k / estudos | Estimativa [IC 95 %] | p |
+|---|---|---|---|
+| (A) Egger em log(ci), só dispersão publicada — declive | 191 / 45 | 2,29 [0,21–4,37] | 0,031 |
+| (B) Periódico | 1.004 / 268 | ci 10,42 [9,72–11,12] | — |
+| (B) Literatura cinzenta (teses 63/14 + congresso 46/20) | 109 / 34 | ci 11,53 [9,47–13,60] | — |
+| (B) Cinzenta − periódico | 1.113 / 302 | +1,11 [−1,07 a +3,29] | 0,318 |
+| (B) Cinzenta − periódico, ajustado (família, ligante, reciclado, continente) | 1.113 / 302 | +0,89 [−1,40 a +3,18] | 0,447 |
