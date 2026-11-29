@@ -63,3 +63,12 @@ Respostas propostas em 2026-10-23; **nenhuma aplicada ao Word** — dependem da 
 - **Felix; Possan (2018):** DOI …100009 (outro artigo da mesma revista) → 10.1590/s1983-41952018000100008.
 - **Prova:** PDF de cada um em 01_REFERÊNCIAS/_BAIXADOS_2026-11-29 + Crossref.
 - **Aplicação:** alterações controladas, autor Claude, um comentário por referência; script /home/claude/disc/aplicar_refs.py; versão de trabalho final68 (md5 bbd9731a292f4852dd8b751d9c8cefbb).
+
+## D-035 — Peters-Stanley, IPCC e MCTI (#2005) — aplicado (tracked, 2026-11-29)
+- **Decisão:** Kiê, 29/11/2026 («Aprovo», itens 2, 3 e 4).
+- **Peters-Stanley; Yin (2013):** «créditos equivalem a uma tonelada de CO₂ não emitida» → «cada crédito corresponde a uma tonelada de CO₂ equivalente reduzida, evitada ou removida (…, 2013, p. 5)»; referência ganha URL (forest-trends doc_3898.pdf) e acesso. Prova: relatório completo, p. 5 e glossário p. xix.
+- **IPCC (2023a):** páginas acrescentadas — p. 8 (A.2.1, A.2.2, A.3) e p. 4 (A.1), do Sumário para Formuladores de Políticas (p. 3-32 do livro).
+- **MCTI:** frase «atualizou a metodologia de cálculo» substituída — a nota técnica NT_FE_jun25 (MCTI, 2025, p. 1) diz que a metodologia ficou inalterada e a base de dados do ONS foi ampliada (biomassa, conjuntos solares e eólicos); referência MCTI 2025 passa a ser a nota técnica; citação «(MCTI/SIRENE, 2026)» → «(MCTI, 2026)». Valor 0,0518 tCO₂/MWh refeito com a planilha (média ago/2025–jul/2026) e confere.
+- **ACI SP-336 (2019b):** conferido no PDF (impresso em dez. 2019) — sem mudança.
+- **Aplicação:** script /home/claude/disc/aplicar_lote5.py; versão de trabalho final69 (md5 f8e7ef409ecb12ae6e884ebc799368cd). PDFs/páginas em 01_REFERÊNCIAS/_BAIXADOS_2026-11-29.
+- **Pendente:** RILEM 2024 (siglas MBB e QPA descritas errado; afirmações sem fonte) — proposta a apresentar.
