@@ -96,3 +96,9 @@ Respostas propostas em 2026-10-23; **nenhuma aplicada ao Word** — dependem da 
 - **Mudança:** «…sendo amplamente recomendada para pesquisas baseadas em evidências (Booth, Papaioannou e Sutton, 2012, p. 32-33)» → «…pois relata seus métodos de forma transparente, permitindo que outros pesquisadores repliquem o processo (Grant; Booth, 2009, p. 102)»; referência de 2012 removida.
 - **Prova:** Grant e Booth (2009), p. 102 (conferida no PDF), em 01_REFERÊNCIAS/_BAIXADOS_2026-11-29.
 - **Aplicação:** /home/claude/disc/aplicar_booth.py; final73 (md5 d6338f209b80c55f4a8d08d8394cb4c8).
+
+## D-039 — De Brito e Saikia (2013) substituído (#2005) — aplicado (tracked, 2026-11-30)
+- **Decisão:** Kiê, 30/11/2026 («Aprovo»).
+- **Motivo:** livro pago e sem acesso; os «50% das emissões globais» contradiziam os 37% (PNUMA, 2024) do resumo e dos capítulos 1 e 2.
+- **Mudança:** frase de abertura da seção de agregado reciclado → dados europeus de Marinković et al. (2023, p. 1: 50% das matérias-primas, 46% dos resíduos, 36% dos GEE) + 37% global (PNUMA, 2024); referência De Brito e Saikia (2013) removida. Perdeu-se o dado «40% dos agregados naturais mundiais» (sem fonte disponível).
+- **Aplicação:** /home/claude/disc/aplicar_brito.py; final74 (md5 81672f7744ac631fcd0da9d592e1b536).
