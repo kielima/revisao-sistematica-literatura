@@ -72,3 +72,11 @@ Respostas propostas em 2026-10-23; **nenhuma aplicada ao Word** — dependem da 
 - **ACI SP-336 (2019b):** conferido no PDF (impresso em dez. 2019) — sem mudança.
 - **Aplicação:** script /home/claude/disc/aplicar_lote5.py; versão de trabalho final69 (md5 f8e7ef409ecb12ae6e884ebc799368cd). PDFs/páginas em 01_REFERÊNCIAS/_BAIXADOS_2026-11-29.
 - **Pendente:** RILEM 2024 (siglas MBB e QPA descritas errado; afirmações sem fonte) — proposta a apresentar.
+
+## D-036 — Subseção da RILEM alinhada ao Green Commitment (#2005) — aplicado (tracked, 2026-11-29)
+- **Decisão:** Kiê, 29/11/2026 («Aprovo»).
+- **Achado:** o RILEM Green Commitment (RILEM, 2025) — única fonte da RILEM salva — não menciona Acordo de Paris, neutralidade 2050, ISO, IPCC nem economia circular; siglas MBB e QPA estavam descritas errado; «coordenado pela BAM» e «troca de experiências sobre ACV» sem fonte; a referência «RILEM Week 2024» apontava só para a página inicial.
+- **Mudanças:** siglas CUC, MBB, QPA corrigidas; todas as citações «RILEM, 2024» → «RILEM, 2025»; primeiro e segundo parágrafos da RILEM reescritos pelo que a fonte diz; terceiro parágrafo reduzido à lacuna declarada (consenso sobre captura de CO₂ nas EPDs, TC CUC); quadro-síntese (prazo «Sem prazo próprio», siglas, método «Sem método próprio; apoio a EPDs (TC CUC)», fonte RILEM (2025)); primeira frase da seção da fib limitada à EN 15978 (FIB, 2024a); referência RILEM Week 2024 removida.
+- **Prova:** página e PDF do Green Commitment e roadmap da fib em 01_REFERÊNCIAS/_BAIXADOS_2026-11-29.
+- **Aplicação:** script /home/claude/disc/aplicar_rilem.py; final70 (md5 6bba2e59b92e26a128a37e0c750012d8).
+- **Ainda sem fonte (não alterado):** «atribuindo ao membro nacional ou à associação setorial a responsabilidade por definir trajetórias específicas» (1.º parágrafo da RILEM).
