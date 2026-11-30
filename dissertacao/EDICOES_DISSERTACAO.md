@@ -102,3 +102,10 @@ Respostas propostas em 2026-10-23; **nenhuma aplicada ao Word** — dependem da 
 - **Motivo:** livro pago e sem acesso; os «50% das emissões globais» contradiziam os 37% (PNUMA, 2024) do resumo e dos capítulos 1 e 2.
 - **Mudança:** frase de abertura da seção de agregado reciclado → dados europeus de Marinković et al. (2023, p. 1: 50% das matérias-primas, 46% dos resíduos, 36% dos GEE) + 37% global (PNUMA, 2024); referência De Brito e Saikia (2013) removida. Perdeu-se o dado «40% dos agregados naturais mundiais» (sem fonte disponível).
 - **Aplicação:** /home/claude/disc/aplicar_brito.py; final74 (md5 81672f7744ac631fcd0da9d592e1b536).
+
+## D-040 — 37% do PNUMA é CO₂ de energia e processos, não GEE (#2005) — aplicado (tracked, 2026-11-30)
+- **Decisão:** Kiê, 30/11/2026 («Aprovo»).
+- **Achado:** PNUMA (2024) não tinha PDF na pasta; baixado (wedocs.unep.org) para 01_REFERÊNCIAS/_BAIXADOS_2026-11-29. Na p. 17: 37% das emissões globais de CO₂ relacionadas à energia e a processos (operação + produção de materiais); ~21% das emissões globais de GEE. A dissertação dizia «37% das emissões globais de GEE» em 5 lugares.
+- **Mudanças:** resumo, abstract, cap. 1 (acrescenta os 21% de GEE e p. 17), início do cap. 2 (p. 17), frase nova da seção de agregado reciclado (D-039); DOI 10.59117/20.500.11822/45095 na referência.
+- **Por conferir:** «a produção de cimento Portland é a principal fonte de CO₂ do setor» (resumo/abstract) — sem fonte com essas palavras.
+- **Aplicação:** /home/claude/disc/aplicar_pnuma.py; final75 (md5 c16fe44dc7d876f8f3dd088849e7639a).
