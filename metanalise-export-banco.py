@@ -21,11 +21,16 @@ identificadores, iguais aos citados nas notas e no protocolo).
 """
 import datetime
 import json
+import re
 import sys
 
 import openpyxl
 
 BASE = 'meta_analysis_base.xlsx'
+
+# Endereços de e-mail (ex.: autor correspondente contactado, #1488) não saem
+# para a página pública — a nota fica, o endereço sai (como no PR 167 do site).
+EMAIL = re.compile(r'\s*\(?[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+\)?')
 
 
 def celula(v):
@@ -35,7 +40,9 @@ def celula(v):
         # 10 casas chegam para todos os valores do banco e evitam lixo binário
         # tipo 0.30000000000000004 no JSON.
         return float(repr(round(v, 10)))
-    if isinstance(v, (int, str)):
+    if isinstance(v, str):
+        return EMAIL.sub('', v)
+    if isinstance(v, int):
         return v
     return str(v)
 
