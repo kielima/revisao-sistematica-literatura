@@ -80,3 +80,12 @@ Respostas propostas em 2026-10-23; **nenhuma aplicada ao Word** — dependem da 
 - **Prova:** página e PDF do Green Commitment e roadmap da fib em 01_REFERÊNCIAS/_BAIXADOS_2026-11-29.
 - **Aplicação:** script /home/claude/disc/aplicar_rilem.py; final70 (md5 6bba2e59b92e26a128a37e0c750012d8).
 - **Complemento (Kiê, 29/11, «Pode»):** removido também «atribuindo ao membro nacional ou à associação setorial a responsabilidade por definir trajetórias específicas» (sem fonte); script aplicar_rilem2.py; final71 (md5 c4ecfeac4f36e049d81f853ebb8c2fa6).
+
+## D-037 — FHWA e EF 3.1 (#2005) — aplicado (tracked, 2026-11-30)
+- **Decisão:** Kiê, 30/11/2026 («Aprovo sim»).
+- **FHWA (2013a):** «fibras, cura interna e controle multiescalar» → «fibras e controle multiescalar de fissuras, em concretos com cinza volante e agregado reciclado (FHWA, 2013a, p. 1)»; referência aponta para o PDF 13079.pdf (a página .cfm está com erro).
+- **FHWA (2022a):** a EDC News só diz que o transporte é o maior emissor de GEE dos EUA; os 29% vêm do boletim AID-PT (FHWA, 2023b, p. 3); «infraestrutura rodoviária» → «setor de transportes». Referência aponta para a cópia do Internet Archive (captura 18/06/2026).
+- **FHWA (2023b):** referência corrigida para «AID-PT newsletter: fall 2023» (PDF); Climate Challenge lançado em 2022, não 2023, sem «metas próprias»; frase das lacunas trocada pelas necessidades citadas por participante (VDOT), p. 3.
+- **EF 3.1:** referência EUROPEAN COMMISSION 2022 (página EPLCA que mudou) substituída por ANDREASI BASSI et al. (2023), relatório JRC, DOI 10.2760/798894; p. 8 sustenta EF 3.1 = fatores do AR6.
+- **Ainda sem citação (não alterado):** parágrafo da medição da FHWA — ISO/EPA, programas indutores, Ordem Executiva 14057.
+- **Aplicação:** /home/claude/disc/aplicar_fhwa.py; final72 (md5 143f464b6762eba992064a7c812275fd). Arquivos em 01_REFERÊNCIAS/_BAIXADOS_2026-11-29.
