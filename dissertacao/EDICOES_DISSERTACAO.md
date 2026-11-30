@@ -109,3 +109,10 @@ Respostas propostas em 2026-10-23; **nenhuma aplicada ao Word** — dependem da 
 - **Mudanças:** resumo, abstract, cap. 1 (acrescenta os 21% de GEE e p. 17), início do cap. 2 (p. 17), frase nova da seção de agregado reciclado (D-039); DOI 10.59117/20.500.11822/45095 na referência.
 - **Por conferir:** «a produção de cimento Portland é a principal fonte de CO₂ do setor» (resumo/abstract) — sem fonte com essas palavras.
 - **Aplicação:** /home/claude/disc/aplicar_pnuma.py; final75 (md5 c16fe44dc7d876f8f3dd088849e7639a).
+
+## D-041 — Christiansen (2025) ajustado à prévia oficial (#2005) — aplicado (tracked, 2026-11-30)
+- **Decisão:** Kiê, 30/11/2026 («Aprovo»).
+- **Contexto:** guia pago (ACI, US$ 129), fora da CAPES; prévia oficial gratuita (capa, ficha, sumário) salva em 01_REFERÊNCIAS/_BAIXADOS_2026-11-29.
+- **Mudanças:** p. 52 na apresentação do guia; frase das estratégias reescrita pelo sumário (seção 3.2, p. 40-42; cap. 5, p. 68-74; inclui otimização da dosagem e do projeto estrutural); lacunas sem fonte substituídas pela seção de variabilidade no relato do GWP (p. 47); referência: ISBN 979-8-218-85914-5, autora «CHRISTIANSEN, Mary.».
+- **Ressalva:** citações apoiadas nos títulos do sumário, não no miolo do guia.
+- **Aplicação:** /home/claude/disc/aplicar_christiansen.py; final76 (md5 dfac9d408cbd74b1eac70d6454de24e5).
