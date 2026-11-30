@@ -89,3 +89,10 @@ Respostas propostas em 2026-10-23; **nenhuma aplicada ao Word** — dependem da 
 - **EF 3.1:** referência EUROPEAN COMMISSION 2022 (página EPLCA que mudou) substituída por ANDREASI BASSI et al. (2023), relatório JRC, DOI 10.2760/798894; p. 8 sustenta EF 3.1 = fatores do AR6.
 - **Ainda sem citação (não alterado):** parágrafo da medição da FHWA — ISO/EPA, programas indutores, Ordem Executiva 14057.
 - **Aplicação:** /home/claude/disc/aplicar_fhwa.py; final72 (md5 143f464b6762eba992064a7c812275fd). Arquivos em 01_REFERÊNCIAS/_BAIXADOS_2026-11-29.
+
+## D-038 — Booth (2012) substituído por Grant e Booth (2009) (#2005) — aplicado (tracked, 2026-11-30)
+- **Decisão:** Kiê, 30/11/2026 («Sim»).
+- **Motivo:** livro de Booth, Papaioannou e Sutton (2012) é pago e sem acesso pela CAPES; citado uma vez (cap. de método).
+- **Mudança:** «…sendo amplamente recomendada para pesquisas baseadas em evidências (Booth, Papaioannou e Sutton, 2012, p. 32-33)» → «…pois relata seus métodos de forma transparente, permitindo que outros pesquisadores repliquem o processo (Grant; Booth, 2009, p. 102)»; referência de 2012 removida.
+- **Prova:** Grant e Booth (2009), p. 102 (conferida no PDF), em 01_REFERÊNCIAS/_BAIXADOS_2026-11-29.
+- **Aplicação:** /home/claude/disc/aplicar_booth.py; final73 (md5 d6338f209b80c55f4a8d08d8394cb4c8).
