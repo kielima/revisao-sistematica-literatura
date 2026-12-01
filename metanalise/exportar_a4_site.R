@@ -13,7 +13,7 @@
 # (coef_<modo> = factor SIDAC × massa volúmica, do motor_a4.py).
 #
 # Entrada: dados_metanalise.csv + transporte_a4_motor.csv (por obs_id).
-# Saída: resultados/a4_site.json (superfície km 0–300)  →  inserir_a4_site.py
+# Saída: resultados/a4_site.json (curva do modelo em km-equivalentes)  →  inserir_a4_site.py
 # Uso: Rscript metanalise/exportar_a4_site.R  (da raiz do repositório)
 # ================================================================
 suppressPackageStartupMessages({ library(metafor); library(dplyr); library(parallel) })
@@ -29,31 +29,26 @@ stopifnot(!any(is.na(d$a4_grupo)))
 d <- prepara_base(d)
 princ <- subset(d, estrato == "principal" & sem_bruto == 0)
 
-dist <- 0:300
-fac <- c(1, 1.5, 2.5)
+# ----------------------------------------------------------------
+# F75 (Kiê, 2026-12-01): superfície volume total da obra × distância.
+# O A4 que se soma a cada par é  factor × coef_<modo> × km × L,  com
+#   coef_<modo> = factor SIDAC do modo × massa volúmica do par  (motor_a4.py)
+#   L = (viagens × carga por viagem) / volume da obra  (≥ 1; ×2 se contar a volta)
+# Como coef_truck/carreta = 0,7 ou 0,6 × coef_betoneira em todos os pares, o A4 de
+# qualquer combinação é o da betoneira ×1 a uma distância equivalente
+#   e = factor × (SIDAC_modo / 0,10) × km × L   [km-equivalentes de betoneira ×1].
+# Por isso basta UM ajuste do modelo por km-equivalente: e = 0, 1, …, E_MAX
+# (cobre 300 km, factor ×2,5, a volta e o pior L com volume ≥ 10 m³). O painel
+# lê o μ de cada (volume, distância, veículo, factor) nesta curva, interpolando
+# linearmente entre dois km-equivalentes inteiros (diferença entre vizinhos ≈ 0,003).
+# Substitui a grelha de 7.224 ajustes da F63 (que é o caso L = 1 desta curva).
+# ----------------------------------------------------------------
+E_MAX <- 2300
 grupos <- list(sim = "sim", sim_provavel = c("sim", "provavel"))
 
-# Superfície de resposta exacta (F63, Kiê 2026-11-28: «superfície de resposta com
-# todos os km de 0 a 300»): um ajuste REML por km × veículo × factor × grupo, sem
-# interpolação. sparse = TRUE dá o mesmo resultado que o ajuste denso (testado:
-# μ e IC95 iguais até à 6.ª casa) em ~0,6 s em vez de ~39 s.
 ajusta_rapido <- function(dd) {
   dd$vi <- monta_vi(dd, NULL)
   rma.mv(yi, vi, random = ~ 1 | estudo / obs_id, data = dd, method = "REML", sparse = TRUE)
-}
-
-grid <- expand.grid(km = dist[dist > 0], modo = modos, factor = fac, grupos = names(grupos),
-                    stringsAsFactors = FALSE)
-
-fit <- function(i) {
-  g <- grid[i, ]
-  dd <- princ
-  coef <- dd[[paste0("coef_", g$modo, "_kg_m3_km")]]
-  coef[is.na(coef)] <- 0
-  soma <- dd$a4_grupo %in% grupos[[g$grupos]]
-  dd$yi <- ifelse(soma, (dd$co2_kg_m3 + g$factor * coef * g$km) / dd$fck, dd$ci)
-  m <- ajusta_rapido(dd)
-  c(mu = as.numeric(m$b[1]), lb = m$ci.lb[1], ub = m$ci.ub[1])
 }
 
 dd0 <- princ; dd0$yi <- dd0$ci
@@ -62,28 +57,36 @@ m0d <- ajusta(dd0)  # conferência com o ajuste denso do resto do projecto
 stopifnot(abs(m0$b[1] - m0d$b[1]) < 1e-6, abs(m0$ci.lb[1] - m0d$ci.lb[1]) < 1e-6)
 ref <- c(mu = as.numeric(m0$b[1]), lb = m0$ci.lb[1], ub = m0$ci.ub[1])
 
+coef_b <- princ$coef_betoneira_kg_m3_km; coef_b[is.na(coef_b)] <- 0
+grid <- expand.grid(e = seq_len(E_MAX), grupos = names(grupos), stringsAsFactors = FALSE)
+fit <- function(i) {
+  g <- grid[i, ]
+  dd <- princ
+  soma <- dd$a4_grupo %in% grupos[[g$grupos]]
+  dd$yi <- ifelse(soma, (dd$co2_kg_m3 + coef_b * g$e) / dd$fck, dd$ci)
+  m <- ajusta_rapido(dd)
+  c(mu = as.numeric(m$b[1]), lb = m$ci.lb[1], ub = m$ci.ub[1])
+}
 r <- do.call(rbind, mclapply(seq_len(nrow(grid)), fit, mc.cores = max(1, detectCores())))
 grid <- cbind(grid, r)
 
-# superficie[grupo][modo|factor] = [mu[], lb[], ub[]] com 301 valores (km 0..300)
-sup <- list()
+curva <- list()
 for (gr in names(grupos)) {
-  sup[[gr]] <- list()
-  for (mo in modos) for (f in fac) {
-    s <- grid[grid$grupos == gr & grid$modo == mo & grid$factor == f, ]
-    s <- s[order(s$km), ]
-    sup[[gr]][[sprintf("%s|%g", mo, f)]] <- list(
-      round(c(ref[1], s$mu), 3), round(c(ref[2], s$lb), 3), round(c(ref[3], s$ub), 3))
-  }
+  s <- grid[grid$grupos == gr, ]; s <- s[order(s$e), ]
+  curva[[gr]] <- list(round(c(ref[1], s$mu), 4), round(c(ref[2], s$lb), 4), round(c(ref[3], s$ub), 4))
 }
+sidac <- jsonlite::fromJSON("metanalise/transporte_a4_sidac.json")
 out <- list(
   gerado = format(Sys.Date()),
-  base = "estrato principal, CO2 sem desconto (F9); A4 só no grupo sim (F38) ou sim+provavel (opção à parte); um ajuste por km",
+  base = "estrato principal, CO2 sem desconto (F9); A4 só no grupo sim (F38) ou sim+provavel (opção à parte); um ajuste por km-equivalente de betoneira x1 (F75)",
   k = m0$k, estudos = length(unique(princ$estudo)),
   n_sim = sum(princ$a4_grupo == "sim"), n_provavel = sum(princ$a4_grupo == "provavel"),
-  referencia = round(ref, 3), km_max = max(dist), factores = fac, modos = modos,
-  superficie = sup)
+  referencia = round(ref, 3), e_max = E_MAX, km_max = 300, factores = c(1, 1.5, 2.5),
+  massa_premissa_kg_m3 = sidac$massa_premissa_kg_m3,
+  modos = lapply(sidac$modos, function(m) list(co2_kg_tkm = m$co2_kg_tkm,
+    capacidade_t = m$capacidade_t, capacidade_m3 = if (is.null(m$capacidade_m3)) NA else m$capacidade_m3)),
+  curva = curva)
 dir.create("metanalise/resultados", showWarnings = FALSE)
-writeLines(jsonlite::toJSON(out, auto_unbox = TRUE, digits = NA),
+writeLines(jsonlite::toJSON(out, auto_unbox = TRUE, digits = NA, na = "null"),
            "metanalise/resultados/a4_site.json")
 message("ajustes: ", nrow(grid))

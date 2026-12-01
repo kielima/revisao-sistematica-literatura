@@ -4,7 +4,7 @@
   dados_metanalise.csv / transporte_a4_motor.csv), [grupo, coef betoneira, coef
   truck 3e, coef carreta 4e, coef carreta 5e] em kg CO2-eq/(m3.km).
   grupo: s = sim (F38), p = provavel, n = nao, i = incerto.
-- `var A4MODELO = {...}`: grelha do modelo de metanalise/resultados/a4_site.json
+- `var A4MODELO = {...}`: curva do modelo (um ajuste por km-equivalente, F75) de metanalise/resultados/a4_site.json
   (exportar_a4_site.R).
 
 Confere, par a par, que fck e CO2 do motor batem com DATA (tolerância 0,01,
@@ -44,5 +44,5 @@ def put(s, var, val):
 js = put(js, 'A4', a4)
 js = put(js, 'A4MODELO', grid)
 open(js_path, 'w', encoding='utf-8').write(js)
-print('A4: %d pares (s=%d, p=%d); A4MODELO: %d curvas km 0-300' % (
-    len(a4), sum(r[0] == 's' for r in a4), sum(r[0] == 'p' for r in a4), sum(len(v) for v in grid['superficie'].values())))
+print('A4: %d pares (s=%d, p=%d); A4MODELO: curva de %d km-equivalentes' % (
+    len(a4), sum(r[0] == 's' for r in a4), sum(r[0] == 'p' for r in a4), len(grid['curva']['sim'][0])))
