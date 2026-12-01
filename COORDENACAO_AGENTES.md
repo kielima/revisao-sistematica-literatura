@@ -86,7 +86,8 @@ Regra: antes de uma frente nova, **ler esta tabela, correr o §8.1, e acrescenta
 | Rodada final antecipada para 28/11 e números congelados (`RESULTADOS_CONGELADOS_2026-11-28.md`) | F65 | #1976 | `claude/retomada-confirmacao-pdf-6tsyhg-tnc4ro` | `metanalise/` | nenhum `.xlsx` | **CONGELADO a 28/11: nenhum PR altera os `.xlsx` nem `metanalise/resultados/` sem nova decisão da Kiê** |
 | F66–F74 usados por outras sessões sem linha neste registo (ver `metanalise/DECISOES_METANALISE.md`) — linha acrescentada a 01/12 | F66–F74 | — | — | — | — | registo atrasado; consultar sempre o último `## F` de DECISOES antes de reservar |
 | A4 no painel por volume total da obra × distância (superfície 3D, viagens de caminhão) | F75 | #1808 | `claude/retomada-confirmacao-pdf-6tsyhg-tnc4ro` | `metanalise/exportar_a4_site.R`, kielima-site `public/metanalise/`, `public/assets/` | nenhum `.xlsx` | 01/12 |
-| _próximo id livre_ | **F76** | | | | | |
+| A4 no painel por família / reciclado / ligantes alternativos (16 cenários) | F76 | #1808 | `claude/retomada-confirmacao-pdf-6tsyhg-tnc4ro` | `metanalise/exportar_a4_site.R`, `inserir_a4_site.py`, kielima-site `public/` | nenhum `.xlsx` | 01/12 |
+| _próximo id livre_ | **F77** | | | | | |
 
 Ids F-nn: reservar o seguinte na tabela **antes** de o usar em commit ou em `DECISOES_METANALISE.md` (evita duas frentes com o mesmo número).
 
