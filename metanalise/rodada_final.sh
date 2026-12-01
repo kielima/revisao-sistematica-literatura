@@ -11,14 +11,14 @@
 #   --recalcular          corre antes recalcular_ci.py e classificar_base_portland.py (escrevem
 #                         meta_analysis_base.xlsx; só o integrador, depois do corte). Se nada
 #                         mudar, o .xlsx é reposto byte a byte (sem commit inútil de 6 MB).
-#   --sem-superficie-a4   salta exportar_a4_site.R (27 min); usa o a4_site.json existente.
+#   --sem-superficie-a4   salta exportar_a4_site.R (~20 min); usa o a4_site.json existente.
 #
 # Passos: (0) dependências → (1) [recalcular] → (2) PRISMA → (3) pares do modelo e do A4 →
 # (4) modelo v5 com leave-one-out → (5) sensibilidades → (6) forest e superfície do A4 →
 # (7) [site] → (8) conferência (metanalise/resultados/CONFERENCIA_RODADA.md) e tabela de todos os
 # números (metanalise/resultados/RESULTADOS_RODADA.md, gerar_resultados.py).
 # Pára no primeiro erro. Registo de cada passo em metanalise/resultados/rodada_logs/ (não versionado).
-# Tempo com sparse = TRUE (F64): ~3 min + 27 min da superfície do A4.
+# Tempo com sparse = TRUE (F64): ~3 min + ~20 min da curva do A4 (F75).
 # ================================================================
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -103,7 +103,7 @@ done
 # (6) painel: forest e superfície do A4
 passo "exportar_forest_site" Rscript metanalise/exportar_forest_site.R
 if [ $SUP = 1 ]; then
-  passo "superfície do A4 (27 min)" Rscript metanalise/exportar_a4_site.R
+  passo "curva do A4 (~20 min)" Rscript metanalise/exportar_a4_site.R
 else
   echo "▷ superfície do A4 saltada (--sem-superficie-a4)"
 fi

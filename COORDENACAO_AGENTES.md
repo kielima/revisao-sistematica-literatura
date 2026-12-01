@@ -84,7 +84,9 @@ Regra: antes de uma frente nova, **ler esta tabela, correr o §8.1, e acrescenta
 | A4 como tabela na dissertação + controlo interactivo no painel (#1808 parte painel) | F63 | #1808 | `claude/retomada-confirmacao-pdf-6tsyhg-tnc4ro` | `metanalise/` + kielima-site `public/metanalise/`, `public/assets/metanalise.*` | nenhum `.xlsx` | decisão 27/11; correr `exportar_a4_site.R` + `inserir_a4_site.py` na rodada final |
 | Ajuste do modelo com `sparse = TRUE` (mesmos resultados, ~50× mais rápido) | F64 | #1976 | `claude/retomada-confirmacao-pdf-6tsyhg-tnc4ro` | `metanalise/funcoes_modelo.R`, `metanalise_rma_mv_REML_v5.R` | nenhum `.xlsx` | testado 28/11 contra todos os resultados integrados |
 | Rodada final antecipada para 28/11 e números congelados (`RESULTADOS_CONGELADOS_2026-11-28.md`) | F65 | #1976 | `claude/retomada-confirmacao-pdf-6tsyhg-tnc4ro` | `metanalise/` | nenhum `.xlsx` | **CONGELADO a 28/11: nenhum PR altera os `.xlsx` nem `metanalise/resultados/` sem nova decisão da Kiê** |
-| _próximo id livre_ | **F66** | | | | | |
+| F66–F74 usados por outras sessões sem linha neste registo (ver `metanalise/DECISOES_METANALISE.md`) — linha acrescentada a 01/12 | F66–F74 | — | — | — | — | registo atrasado; consultar sempre o último `## F` de DECISOES antes de reservar |
+| A4 no painel por volume total da obra × distância (superfície 3D, viagens de caminhão) | F75 | #1808 | `claude/retomada-confirmacao-pdf-6tsyhg-tnc4ro` | `metanalise/exportar_a4_site.R`, kielima-site `public/metanalise/`, `public/assets/` | nenhum `.xlsx` | 01/12 |
+| _próximo id livre_ | **F76** | | | | | |
 
 Ids F-nn: reservar o seguinte na tabela **antes** de o usar em commit ou em `DECISOES_METANALISE.md` (evita duas frentes com o mesmo número).
 
