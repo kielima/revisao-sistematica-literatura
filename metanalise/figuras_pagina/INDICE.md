@@ -1,6 +1,6 @@
 # Figuras exportadas da página kielima.com/metanalise
 
-Geradas a 2026-12-05 a partir de kielima-site@032e27e (ramo claude/metanalise-agrupar-classes) por `scripts/exportar-figuras.mjs`.
+Geradas a 2026-12-05 a partir de kielima-site@d299d50 (ramo claude/metanalise-rede-eixo) por `scripts/exportar-figuras.mjs`.
 Tema claro, português. Base de ligante: todas; CO₂ sem desconto; estrato e agrupamento na tabela.
 «principal» = só o estrato principal (pontuação ≥ 4,0), o que a dissertação reporta. PNG com fundo branco a 2,5× (largura de página 1000 px CSS).
 Não editar à mão: correr o script outra vez. Os nomes são estáveis.
@@ -33,5 +33,5 @@ Não editar à mão: correr o script outra vez. Os nomes são estáveis.
 | `forest_familias_cit_principal.png` | Forest — ci_t | família (7 grupos); só estrato principal | 2105×1457 |
 | `unidades_co2.png` | Unidades de CO₂ publicadas | — | 2105×1020 |
 | `mapa_paises.png` `mapa_paises.svg` | Mapa de países (todos os Elegíveis) | — | 2250×1237 |
-| `rede_citacoes.png` `rede_citacoes.svg` | Linha temporal de citações | — | 2250×796 |
+| `rede_citacoes.png` `rede_citacoes.svg` | Linha temporal de citações | — | 2250×754 |
 | `a4_superficie.png` | Transporte A4 — superfície | — | 2105×1300 |
