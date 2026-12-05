@@ -8,6 +8,7 @@
 # combinacao: estrato {p, s, ps} x base {todos, portland} x CO2 {sem, com} x indicador {ci, cit}
 # = 24 cenarios (60 desde a F33: o indicador ci_t tem 4 formas de vida util). Em cada um: modelo sem moderadores (media global, IC95, IP95, I2) e modelo com
 # a familia como moderador sem intercepto (media por familia, IC95) — o mesmo da secao 7 do v5.
+# Desde 2026-12-05 tambem por classe de resistencia, ligante e reciclado (campos F67).
 # Mesmo vi e mesmo ajuste do v5 (metanalise/funcoes_modelo.R).
 #
 # Correr da raiz do repo, depois de python3 metanalise/preparar_dados.py:
@@ -27,6 +28,12 @@ d <- read.csv("metanalise/dados_metanalise.csv", encoding = "UTF-8", stringsAsFa
 d$estudo <- factor(d$estudo)
 d$obs_id <- factor(d$obs_id)
 d <- prepara_base(d)
+# F67: classe de resistencia pelo fck (NBR 17246-1) e ligante/reciclado de f67_campos_composicao.csv
+d$classe_res <- ifelse(d$fck > 100, "uhpc", ifelse(d$fck > 50, "hpc", "conv"))
+f67 <- read.csv("metanalise/f67_campos_composicao.csv", stringsAsFactors = FALSE)
+lig <- c(portland = "p", portland_adicoes = "a", alcali_ativado = "k", alternativo = "t")
+d$ligante <- unname(lig[f67$ligante[match(as.character(d$obs_id), as.character(f67$obs_id))]])
+d$reciclado <- f67$reciclado[match(as.character(d$obs_id), as.character(f67$obs_id))]
 # F33 (Kie, 2026-10-17): ci_t em todos os pares. Indicadores: ci, cit (vida pela hierarquia: declarada >
 # citada > norma pela aplicacao > 50 anos) e, como sensibilidade, citf (vida media por familia, valores dos
 # estudos), citm (so os de base «modelo») e citn (so os de base «norma» ou a norma pela aplicacao).
@@ -64,19 +71,29 @@ um_cenario <- function(estrato, base, co2, ind) {
     out$global <- list(mu = num(m$b[1]), lb = num(m$ci.lb[1]), ub = num(m$ci.ub[1]),
                        pi_lb = num(p$pi.lb[1]), pi_ub = num(p$pi.ub[1]), i2 = num(i2_multinivel(m)))
   }
-  dd$familia <- factor(dd$familia)
-  mf <- if (nlevels(dd$familia) > 1) tryCatch(ajusta(dd, mods = "familia - 1"), error = function(e) NULL) else NULL
+  out$familias <- por_grupo(dd, "familia")
+  # 2026-12-05 (Kie): o painel agrupa por classe de resistencia (F67), ligante e reciclado
+  out$classes <- por_grupo(dd, "classe_res")
+  out$ligantes <- por_grupo(dd, "ligante")
+  out$reciclado <- por_grupo(dd, "reciclado")
+  out
+}
+
+# modelo com o grupo como moderador sem intercepto: media e IC95 por nivel
+por_grupo <- function(dd, col) {
+  dd <- dd[!is.na(dd[[col]]), ]
+  dd$grp <- factor(dd[[col]])
+  mf <- if (nlevels(dd$grp) > 1) tryCatch(ajusta(dd, mods = "grp - 1"), error = function(e) NULL) else NULL
   fam <- list()
   if (!is.null(mf)) {
-    nomes <- sub("^familia", "", rownames(mf$b))
+    nomes <- sub("^grp", "", rownames(mf$b))
     for (i in seq_along(nomes)) {
-      sub_d <- dd[dd$familia == nomes[i], ]
+      sub_d <- dd[dd$grp == nomes[i], ]
       fam[[nomes[i]]] <- list(mu = num(mf$b[i]), lb = num(mf$ci.lb[i]), ub = num(mf$ci.ub[i]),
                               k = nrow(sub_d), estudos = length(unique(sub_d$estudo)))
     }
   }
-  out$familias <- fam
-  out
+  fam
 }
 
 grade <- expand.grid(estrato = c("ps", "p", "s"), base = c("todos", "portland"), co2 = c("sem", "com"),

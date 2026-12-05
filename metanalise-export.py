@@ -815,6 +815,20 @@ def medias_vida_familia(registos):
     return out
 
 
+LIGCODE = {'portland': 'p', 'portland_adicoes': 'a', 'alcali_ativado': 'k', 'alternativo': 't'}
+
+
+def _carregar_f67():
+    import csv
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'metanalise', 'f67_campos_composicao.csv')
+    if not os.path.exists(p):
+        return {}
+    return {int(x['obs_id']): x for x in csv.DictReader(open(p, encoding='utf-8'))}
+
+
+F67 = _carregar_f67()
+
+
 def main():
     wb = openpyxl.load_workbook(BASE)
     ws = wb['dados_fck']
@@ -904,8 +918,15 @@ def main():
         vida = tofloat(ws.cell(r, 52).value) or tofloat(ws.cell(r, 19).value)
         vida = round(vida, 2) if vida else None
         fonte = FONTECODE.get(ws.cell(r, 53).value) or ('d' if vida else None)
+        # F67 (Kie, 2026-12-05: «Mantem as 3 classes de resistencia. Mas tambem quero diferenciar o tipo de
+        # ligante e se tem insumo reciclavel ou nao»): 12.o campo = ligante (p portland, a portland com
+        # adicoes, k alcali-ativado, t alternativo), 13.o = reciclado (1/0), de metanalise/f67_campos_composicao.csv
+        # pelo obs_id (= linha de dados_fck). A classe de resistencia sai do fck no proprio site.
+        f67 = F67.get(r)
         compact.append([round(fck, 2), round(co2, 2), CATCODE[cat], TIERCODE[estrato], short_label(autores, ano), base,
-                        com, sem_bruto, sub, vida, fonte])
+                        com, sem_bruto, sub, vida, fonte,
+                        LIGCODE.get(f67['ligante']) if f67 else None,
+                        (1 if f67['reciclado'] == 'sim' else 0) if f67 else None])
         vida_reg.append({'estudo': row_id, 'cat': CATCODE[cat], 'estudo_val': tofloat(ws.cell(r, 59).value),
                          'modelo_val': tofloat(ws.cell(r, 57).value), 'norma_val': tofloat(ws.cell(r, 58).value)})
 
