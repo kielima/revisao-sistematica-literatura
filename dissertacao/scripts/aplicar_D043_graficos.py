@@ -112,11 +112,17 @@ REG='Figura exportada da página kielima.com/metanalise (metanalise/figuras_pagi
 # 1. Gráfico 7 — trocar a imagem já inserida (22/11) pelo funil por etapa da página
 cap7=find_p('Gráfico 7 - Quantidade de estudos após cada etapa da RSL.')
 fig7=cap7.getnext(); assert fig7.find(f'{q("pPr")}/{q("pStyle")}').get(q('val'))=='Figuras'
-old=fig7.findall(q('ins')); assert len(old)==1 and old[0].get(q('author'))=='Claude'
-for c in list(old[0]): old[0].remove(c)
-old[0].set(q('date'),DATE); old[0].append(add_image('funil_etapas.png','Gráfico 7 atualizado'))
+old=fig7.findall(q('ins'))
+if old:  # imagem de 22/11 ainda por aceitar: substitui-se dentro da mesma inserção
+    assert len(old)==1 and old[0].get(q('author'))=='Claude'
+    for c in list(old[0]): old[0].remove(c)
+    old[0].set(q('date'),DATE); old[0].append(add_image('funil_etapas.png','Gráfico 7 atualizado'))
+else:    # imagem já aceite: apagar em alterações controladas e inserir a nova
+    rs=[r for r in fig7.findall(q('r')) if r.find(q('drawing')) is not None]; assert len(rs)==1
+    d=el('del',id=newid(),author=AUTH,date=DATE); rs[0].addprevious(d); d.append(rs[0])
+    iv=ins(add_image('funil_etapas.png','Gráfico 7 atualizado')); d.addnext(iv); old=[iv]
 fonte7=fig7.getnext(); assert ptext(fonte7)=='Fonte: Autoria própria.'
-anchor(old[0],old[0],add_comment(REG+'Imagem trocada pelo funil por etapa da página (funil_etapas.png): 5.093 → 2.191 → 542 → 524 → 362 + 104, corte 4,0/7 (D-008). Substitui a imagem inserida a 22/11, ainda por aceitar.'))
+anchor(old[0],old[0],add_comment(REG+'Imagem trocada pelo funil por etapa da página (funil_etapas.png): 5.093 → 2.191 → 542 → 524 → 362 + 104, corte 4,0/7 (D-008). Substitui a imagem anterior do Gráfico 7.'))
 
 # 2. Gráfico 8 — unidades de CO2 (Harmonização)
 p=find_p('O numerador do índice é a emissão em kg CO₂eq por metro cúbico de concreto.',start=True)
@@ -148,7 +154,7 @@ bloco(p,'O Gráfico 12 mostra a origem dos 466 artigos incluídos, pelo país do
 p=find_p('Recomenda-se também refazer as comparações com fatores de emissão brasileiros',start=True)
 bloco(p,'Por fim, a rede de citações entre os 466 artigos incluídos (Gráfico 13), com 560 ligações identificadas a partir das listas de referências, pode ser explorada numa análise bibliométrica que identifique os estudos mais influentes e os grupos de pesquisa da área.',
       13,'Linha temporal dos artigos incluídos e citações entre eles','rede_citacoes.png',
-      REG+'Gráfico novo: rede_citacoes.png, em Trabalhos futuros (pedido da Kiê). A legenda da própria figura tem uma gralha («O artigos») que o tópico da página vai corrigir; a imagem é trocada quando sair a nova versão.')
+      REG+'Gráfico novo: rede_citacoes.png, em Trabalhos futuros (pedido da Kiê).')
 
 for tree,name in ((doc,'document.xml'),(cm,'comments.xml'),(cx,'commentsExtended.xml'),(ci,'commentsIds.xml'),(ce,'commentsExtensible.xml'),(rels,'_rels/document.xml.rels')):
     tree.write(D+name,xml_declaration=True,encoding='UTF-8',standalone=True)
