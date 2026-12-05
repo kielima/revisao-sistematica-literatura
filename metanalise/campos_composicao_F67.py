@@ -80,7 +80,17 @@ def reciclado(x):
     return "sim" if (x.papel in ("agregado", "fibra") and x.residuo == "sim") else "nao"
 
 
+# 2026-12-05 (Kiê: «Escória e cinza também entra como reciclável»): definição alargada só para o painel
+# (agrupamento «Reciclado» de kielima.com/metanalise) — qualquer resíduo no traço, também a substituir
+# cimento ou como precursor álcali-ativado. A coluna `reciclado` (F67, agregado/fibra) não muda.
+def reciclado_amplo(x):
+    if reciclado(x) == "sim" or x.residuo == "sim":
+        return "sim"
+    return "nao"
+
+
 m["familia_res"] = m.fck.apply(familia_res)
+m["reciclado_amplo"] = m.apply(reciclado_amplo, axis=1)
 m["ligante"] = m.apply(ligante, axis=1)
 m["reciclado"] = m.apply(reciclado, axis=1)
 m["inclui_armadura"] = (m.familia == "concreto_armado").map({True: "sim", False: "nao"})
@@ -88,7 +98,7 @@ m["fonte_campos"] = m.papel.notna().map({True: "revarredura_2026-10-04", False: 
 m.loc[m.obs_id.isin(LIGANTE_LIDO), "fonte_campos"] = "composicao_lida_F68"
 m["nota_ligante"] = m.obs_id.map(lambda o: LIGANTE_LIDO.get(o, ("", ""))[1])
 cols = ["obs_id", "estudo", "estrato", "sem_bruto", "fck", "familia", "familia_res", "ligante",
-        "reciclado", "inclui_armadura", "fonte_campos", "nota_ligante"]
+        "reciclado", "inclui_armadura", "fonte_campos", "nota_ligante", "reciclado_amplo"]
 m[cols].to_csv("metanalise/f67_campos_composicao.csv", index=False)
 p = m[(m.estrato == "principal") & (m.sem_bruto == 0)]
 print("principal:", len(p))

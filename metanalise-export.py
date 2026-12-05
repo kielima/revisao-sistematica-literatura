@@ -922,11 +922,12 @@ def main():
         # ligante e se tem insumo reciclavel ou nao»): 12.o campo = ligante (p portland, a portland com
         # adicoes, k alcali-ativado, t alternativo), 13.o = reciclado (1/0), de metanalise/f67_campos_composicao.csv
         # pelo obs_id (= linha de dados_fck). A classe de resistencia sai do fck no proprio site.
+        # 13.o campo usa reciclado_amplo (Kie, 2026-12-05: escoria e cinza tambem contam como reciclavel).
         f67 = F67.get(r)
         compact.append([round(fck, 2), round(co2, 2), CATCODE[cat], TIERCODE[estrato], short_label(autores, ano), base,
                         com, sem_bruto, sub, vida, fonte,
                         LIGCODE.get(f67['ligante']) if f67 else None,
-                        (1 if f67['reciclado'] == 'sim' else 0) if f67 else None])
+                        (1 if f67['reciclado_amplo'] == 'sim' else 0) if f67 else None])
         vida_reg.append({'estudo': row_id, 'cat': CATCODE[cat], 'estudo_val': tofloat(ws.cell(r, 59).value),
                          'modelo_val': tofloat(ws.cell(r, 57).value), 'norma_val': tofloat(ws.cell(r, 58).value)})
 

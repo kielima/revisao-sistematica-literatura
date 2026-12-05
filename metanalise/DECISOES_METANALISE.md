@@ -528,3 +528,9 @@ Script `metanalise/validar_a4.py` (só leitura) → `metanalise/transporte_a4_va
 - Implementação (minha, por confirmar): botão «Agrupar por» com quatro opções — Classe de resistência, Ligante (Portland, Portland com adições, álcali-ativado, alternativos; campo `ligante` da F67), Reciclado (resíduo como agregado ou fibra; resíduo que substitui cimento conta em «Ligante», como na F67) e Família (os 7 grupos antigos).
 - `metanalise-export.py` exporta ligante e reciclado por par; `exportar_forest_site.R` ajusta também o modelo com classe, ligante e reciclado como moderador em cada cenário (chaves `classes`, `ligantes`, `reciclado` do `forest_site.json`). Global e famílias dos 60 cenários iguais aos de 30/11; classes iguais à F66. Nenhum número congelado da F65 muda.
 - Figuras exportadas por agrupamento em `metanalise/figuras_pagina/` (gerador `kielima-site/scripts/exportar-figuras.mjs`).
+
+### F77-a — «Reciclado» do painel alargado (2026-12-05, Kiê: «Escória e cinza também entra como reciclável»)
+
+- No agrupamento «Reciclado» do painel, conta como reciclado qualquer resíduo no traço: agregado ou fibra (como na F67), mas também cinza, escória, sílica ativa e outros resíduos a substituir cimento ou como precursor álcali-ativado (`material_residuo = sim` da revarredura de 04/10, qualquer papel). Coluna nova `reciclado_amplo` em `f67_campos_composicao.csv` (730 sim / 768 não); a coluna `reciclado` da F67 não mudou.
+- Painel, estrato principal, ci: sem resíduo 11,09 [10,40–11,79] (k 589) · com resíduo 9,61 [8,86–10,37] (k 524).
+- **Por decidir pela Kiê:** a secção 9 dos resultados congelados (F67, «reciclado não influencia») usa a definição antiga (agregado/fibra). Refazer com a definição alargada muda um resultado congelado.

@@ -29,11 +29,12 @@ d$estudo <- factor(d$estudo)
 d$obs_id <- factor(d$obs_id)
 d <- prepara_base(d)
 # F67: classe de resistencia pelo fck (NBR 17246-1) e ligante/reciclado de f67_campos_composicao.csv
+# (reciclado = reciclado_amplo: qualquer residuo no traco, F77-a, Kie 2026-12-05)
 d$classe_res <- ifelse(d$fck > 100, "uhpc", ifelse(d$fck > 50, "hpc", "conv"))
 f67 <- read.csv("metanalise/f67_campos_composicao.csv", stringsAsFactors = FALSE)
 lig <- c(portland = "p", portland_adicoes = "a", alcali_ativado = "k", alternativo = "t")
 d$ligante <- unname(lig[f67$ligante[match(as.character(d$obs_id), as.character(f67$obs_id))]])
-d$reciclado <- f67$reciclado[match(as.character(d$obs_id), as.character(f67$obs_id))]
+d$reciclado <- f67$reciclado_amplo[match(as.character(d$obs_id), as.character(f67$obs_id))]
 # F33 (Kie, 2026-10-17): ci_t em todos os pares. Indicadores: ci, cit (vida pela hierarquia: declarada >
 # citada > norma pela aplicacao > 50 anos) e, como sensibilidade, citf (vida media por familia, valores dos
 # estudos), citm (so os de base «modelo») e citn (so os de base «norma» ou a norma pela aplicacao).
