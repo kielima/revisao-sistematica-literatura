@@ -141,3 +141,17 @@ Escolhas da Kiê nessa sessão: números do funil como marcadores [N]; só decis
 - **Por confirmar:** PDF de Heath e Mann (2012) por obter; definição lida na página do OSTI (osti.gov/biblio/1041356) e metadados no RePEc/IDEAS.
 - **Verificado sem mudança:** a tabela «fck = fcm,28 − Δ» (24 linhas, 10 artigos, banco de maio, `script_padronizacao_fck_nominal.py`), o parágrafo das «21/101 observações», o resumo com «101 observações de 174 estudos» e o bloco do cronograma (Gráfico 9) já estavam apagados em alterações controladas anteriores, à espera de aceitação. Nenhum dos 24 fck nominais está nos dados congelados (`metanalise/dados_metanalise.csv` usa os medidos: ASSUNÇÃO 47,4/52,7/48,4; HABIBI 33,9/33,4; TEPLY 71,9/47,2/70,5; MIR 52,3/56,5; DU 38,72; CHOI 86,3/90,1; SOLTANZADEH 58,1…; BHAGAT e COELHO fora dos 1.498 pares). As listas de tabelas e de figuras ainda mostram «Tabela 3 – Fator de conversão…» e «Gráfico 9»: somem ao atualizar os campos no Word (F9) depois de aceitar as revisões.
 - **Aplicação:** feita a partir da sessão na nuvem com acesso à pasta da dissertação (sem cartão): `dissertacao/scripts/aplicar_D042_harmonizacao.py` sobre o v20 com md5 dfac9d408cbd74b1eac70d6454de24e5 (= final76 da D-041); resultado md5 bb546dd2343b4c765535bcb2e679d6d1, gravado por cima do original. Validação: só 3 parágrafos novos e 2 alterados no diff de texto; tabelas 26, imagens 34 e secções 18 iguais; abre no LibreOffice e no python-docx.
+
+## D-043 — Gráficos da metanálise vindos da página — aprovado, por aplicar (2026-12-05)
+- **Decisão:** Kiê, 05/12/2026 («1. Aprovo o mapa. 2. Sim, todos gráficos entram. 3. Pode ir pra trabalhos futuros.»).
+- **Regra:** as figuras vêm só de `metanalise/figuras_pagina/` (exportadas de kielima.com/metanalise por `kielima-site/scripts/exportar-figuras.mjs`); não se refazem gráficos fora da página. Legenda «Gráfico n» (como os Gráficos 1–7); fonte «Autoria própria (2026), a partir de kielima.com/metanalise».
+- **Mapa aprovado:**
+  - Gráfico 7 (Controle de qualidade): imagem trocada pelo funil por etapa (`funil_etapas`), legenda mantida.
+  - Gráfico 8 (5.1.1, depois da Tabela 12): dispersão fck × CO₂/m³, 1.113 pares do estrato principal, cor por classe.
+  - Gráfico 9 (5.1.3, depois da Tabela 15): forest do ci por classe (Convencional/HPC/UHPC), estrato principal.
+  - Gráfico 10 (5.1.3): forest do ci_t por classe (resposta 2 da Kiê).
+  - Gráfico 11 (junto da Tabela 19): mapa de países do autor de correspondência.
+  - Gráfico 12 (Harmonização e normalização): unidades de CO₂ publicadas.
+  - Rede de citações: em Trabalhos futuros (resposta 3).
+  - Fora: superfície A4 (Tabela 14, F63), indicadores, funil em trapézio (Figura 11 segue o PRISMA 2020). «Todos gráficos entram» lido como resposta à pergunta do ci_t — por confirmar.
+- **Bloqueio:** a primeira leva (PR #385) usa principal+sensibilidade, os 7 grupos antigos, ponto decimal, forest sem eixo e «terço» no funil (contra a D-008). Correções pedidas ao tópico da página; insere-se quando chegar a leva corrigida.
