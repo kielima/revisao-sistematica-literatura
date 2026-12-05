@@ -1,6 +1,6 @@
 # Figuras exportadas da página kielima.com/metanalise
 
-Geradas a 2026-12-05 a partir de kielima-site@d299d50 (ramo claude/metanalise-rede-eixo) por `scripts/exportar-figuras.mjs`.
+Geradas a 2026-12-05 a partir de kielima-site@de2c1f3 (ramo claude/metanalise-reciclado-amplo) por `scripts/exportar-figuras.mjs`.
 Tema claro, português. Base de ligante: todas; CO₂ sem desconto; estrato e agrupamento na tabela.
 «principal» = só o estrato principal (pontuação ≥ 4,0), o que a dissertação reporta. PNG com fundo branco a 2,5× (largura de página 1000 px CSS).
 Não editar à mão: correr o script outra vez. Os nomes são estáveis.
