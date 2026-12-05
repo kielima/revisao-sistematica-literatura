@@ -521,3 +521,10 @@ Script `metanalise/validar_a4.py` (só leitura) → `metanalise/transporte_a4_va
 - **Modelo:** 4 × 2 × 2 = 16 cenários, todos com ≥ 3 estudos (o menor: UHPC sem reciclado nem ligantes alternativos, 14 pares / 8 estudos), cada um com curva própria nos grupos `sim` e `sim+provavel`. Para caber no tempo, a curva tem um ajuste por km-equivalente inteiro de 0 a 300 (cada km real em betoneira ×1, carga cheia) e de 10 em 10 até 2.300; conferido na curva inteira da F75: o erro da interpolação de 10 em 10 acima de 300 é ≤ 0,00012. Ajustes sequenciais ao longo de e, cada um partindo das variâncias do anterior (mesmo óptimo REML). `exportar_a4_site.R` → `a4_site.json` com `e_grid` e `cenarios`; `inserir_a4_site.py` acrescenta a cada par família C/H/U, ligante alternativo e reciclado.
 - Não altera nenhum número congelado da F65; o cenário «todas, com reciclado, com alternativos» é o da F75.
 
+
+## F77 — Painel agrupado por classe de resistência, ligante e reciclado (2026-12-05, Kiê: «Mantém as 3 classes de resistência. Mas também quero diferenciar o tipo de ligante e se tem insumo reciclável ou não»)
+
+- Decisão da Kiê: a página kielima.com/metanalise passa a agrupar a dispersão, a legenda e o forest pela classe de resistência (F66/F67: Convencional ≤ 50, HPC 50–100, UHPC > 100 MPa), por omissão.
+- Implementação (minha, por confirmar): botão «Agrupar por» com quatro opções — Classe de resistência, Ligante (Portland, Portland com adições, álcali-ativado, alternativos; campo `ligante` da F67), Reciclado (resíduo como agregado ou fibra; resíduo que substitui cimento conta em «Ligante», como na F67) e Família (os 7 grupos antigos).
+- `metanalise-export.py` exporta ligante e reciclado por par; `exportar_forest_site.R` ajusta também o modelo com classe, ligante e reciclado como moderador em cada cenário (chaves `classes`, `ligantes`, `reciclado` do `forest_site.json`). Global e famílias dos 60 cenários iguais aos de 30/11; classes iguais à F66. Nenhum número congelado da F65 muda.
+- Figuras exportadas por agrupamento em `metanalise/figuras_pagina/` (gerador `kielima-site/scripts/exportar-figuras.mjs`).
