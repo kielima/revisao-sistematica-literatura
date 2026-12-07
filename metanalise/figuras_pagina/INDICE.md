@@ -1,6 +1,6 @@
 # Figuras exportadas da página kielima.com/metanalise
 
-Geradas a 2026-12-05 a partir de kielima-site@de2c1f3 (ramo claude/metanalise-reciclado-amplo) por `scripts/exportar-figuras.mjs`.
+Geradas a 2026-12-07 a partir de kielima-site@e39addd (ramo claude/figuras-slide, PR #192) por `scripts/exportar-figuras.mjs`.
 Tema claro, português. Base de ligante: todas; CO₂ sem desconto; estrato e agrupamento na tabela.
 «principal» = só o estrato principal (pontuação ≥ 4,0), o que a dissertação reporta. PNG com fundo branco a 2,5× (largura de página 1000 px CSS).
 Não editar à mão: correr o script outra vez. Os nomes são estáveis.
@@ -9,7 +9,7 @@ Não editar à mão: correr o script outra vez. Os nomes são estáveis.
 |---|---|---|---|
 | `funil_prisma.png` `funil_prisma.svg` | Funil (trapézio) | — | 1600×825 |
 | `indicadores.png` | Indicadores (KPI) | — | 2250×554 |
-| `funil_etapas.png` | Funil por etapa (lista) | — | 2105×1080 |
+| `funil_etapas.png` | Funil por etapa (lista) — já não está na página (#2016); ficheiro de 2026-12-05 mantido | — | 2105×1080 |
 | `dispersao_fck_co2.png` `dispersao_fck_co2.svg` | Dispersão fck × CO₂ | classe de resistência; principal + sensibilidade | 2250×1050 |
 | `dispersao_fck_co2_principal.png` `dispersao_fck_co2_principal.svg` | Dispersão fck × CO₂ | classe de resistência; só estrato principal | 2250×1050 |
 | `dispersao_fck_co2_ligante_principal.png` `dispersao_fck_co2_ligante_principal.svg` | Dispersão fck × CO₂ | ligante; só estrato principal | 2250×1050 |
@@ -35,3 +35,5 @@ Não editar à mão: correr o script outra vez. Os nomes são estáveis.
 | `mapa_paises.png` `mapa_paises.svg` | Mapa de países (todos os Elegíveis) | — | 2250×1237 |
 | `rede_citacoes.png` `rede_citacoes.svg` | Linha temporal de citações | — | 2250×754 |
 | `a4_superficie.png` | Transporte A4 — superfície | — | 2105×1300 |
+| `dispersao_fck_co2_principal_slide.png` | Dispersão fck × CO₂ — versão para slide (letra grande) | classe de resistência; só estrato principal | 2250×1659 |
+| `a4_superficie_slide.png` | Transporte A4 — superfície, versão para slide (letra grande) | — | 2105×1495 |
