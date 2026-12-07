@@ -8,6 +8,8 @@
 # combinacao: estrato {p, s, ps} x base {todos, portland} x CO2 {sem, com} x indicador {ci, cit}
 # = 24 cenarios (60 desde a F33: o indicador ci_t tem 4 formas de vida util). Em cada um: modelo sem moderadores (media global, IC95, IP95, I2) e modelo com
 # a familia como moderador sem intercepto (media por familia, IC95) — o mesmo da secao 7 do v5.
+# Desde 2026-12-07 (pedido #2017) a base e {todos, p, a, k, t} = os 4 grupos de ligante F67
+# (p portland, a portland com adicoes, k alcali-ativado, t alternativo); 150 cenarios.
 # Desde 2026-12-05 tambem por classe de resistencia, ligante e reciclado (campos F67).
 # Mesmo vi e mesmo ajuste do v5 (metanalise/funcoes_modelo.R).
 #
@@ -52,6 +54,8 @@ subconjunto <- function(estrato, base, co2, ind) {
   if (estrato == "p") dd <- subset(dd, estrato == "principal")
   if (estrato == "s") dd <- subset(dd, estrato == "sensibilidade")
   if (base == "portland") dd <- subset(dd, base_portland == "sim")
+  # Pedido #2017 (Kie, 2026-12-07): o filtro da base do ligante passa a ter os 4 grupos F67
+  if (base %in% c("p", "a", "k", "t")) dd <- subset(dd, !is.na(ligante) & ligante == base)
   if (co2 == "sem") dd <- subset(dd, sem_bruto == 0)          # F9
   col <- if (ind == "ci") (if (co2 == "sem") "ci" else "ci_com_desconto") else
     paste0("y_", ind, "_", co2)
@@ -97,7 +101,7 @@ por_grupo <- function(dd, col) {
   fam
 }
 
-grade <- expand.grid(estrato = c("ps", "p", "s"), base = c("todos", "portland"), co2 = c("sem", "com"),
+grade <- expand.grid(estrato = c("ps", "p", "s"), base = c("todos", "p", "a", "k", "t"), co2 = c("sem", "com"),
                      ind = c("ci", "cit", "citf", "citm", "citn"), stringsAsFactors = FALSE)
 res <- parallel::mclapply(seq_len(nrow(grade)), function(i) {
   g <- grade[i, ]
