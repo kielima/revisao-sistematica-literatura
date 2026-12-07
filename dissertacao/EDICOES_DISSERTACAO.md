@@ -227,7 +227,15 @@ Escolhas da Kiê nessa sessão: números do funil como marcadores [N]; só decis
 - Script `dissertacao/scripts/aplicar_D052_fluxo_n8n.py`, 1 comentário (id 644). Validador sem erro; figura vista no PDF (p. 132 no LibreOffice).
 - D-051 e D-052 aceitas logo a seguir (autorização da D-048); backup `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_backup_2026-12-07_2000_antes_D051_D052.docx`.
 
-md5 da v21 ao fim da execução: 5789ad46e947c3c282bc05b278b6b095
+## D-053 — Checklist PRISMA 2020 no Apêndice I (#1239) — aplicado e aceito (2026-12-07)
+- **Tabela 23 – Checklist PRISMA 2020 desta dissertação**, no fim do Apêndice I (seção em paisagem), depois do PRISMA-P 2015; título do apêndice → «checklists PRISMA-P 2015 e PRISMA 2020». Parágrafo de introdução e Fonte.
+- 42 linhas (27 itens com subitens). Texto dos itens copiado de Page et al. (2021, BMJ 372:n160), PDF da pasta de referências (a referência já citada na v21). Coluna «Onde está relatado» com a numeração renderizada da v21; coluna «Situação» com Sim / Parcial / Não.
+- **Resultado:** 27 linhas Sim, 12 Parcial, 3 Não. Não: 15 (certeza da evidência, sem GRADE), 24a (registro da revisão) e 26 (conflito de interesses). Parcial: 1 (título sem «revisão sistemática»), 2, 8, 9 e 11 (quantos revisores e se independentes; o que foi automático está declarado), 16b, 17, 18, 19 (por estudo só no banco/painel), 22, 24b, 25.
+- **Automação declarada (pedido da #1239):** itens 8, 9 e 11 — duplicatas no Parsifal; triagem n8n/Gemini 2.0 Flash só como histórico; Etapa 1 por agentes de IA em lotes com auditoria; extração com o Claude (JSON com página, script Python).
+- **Achado:** 3.1.5 remete o prompt de extração ao Apêndice II, que traz o prompt da triagem n8n (anotado como S-17).
+- Script `dissertacao/scripts/aplicar_D053_prisma2020.py`, 2 comentários (ids 645–646), aceito logo a seguir; backup `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_backup_2026-12-07_2030_antes_D053.docx`. Validador sem erro; tabela vista no PDF (pp. 132–135 no LibreOffice).
+
+md5 da v21 ao fim da execução: 17657ac42d51694efcd68fc34e0529b4
 
 ## Execução agendada «texto-dissertao» — 2026-12-07 (segunda-feira)
 
