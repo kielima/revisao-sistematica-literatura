@@ -164,3 +164,27 @@ Escolhas da Kiê nessa sessão: números do funil como marcadores [N]; só decis
 - **Diagnóstico do arquivo enviado (`DISSERTAÇÃO_KIÊ_v20 1.docx`, md5 43aef3c4…):** o texto é o do v20 com as revisões anteriores a 05/12 aceites, mas o arquivo passou por um conversor (Google Docs): perdeu os estilos de legenda e de fonte, os 53 campos SEQ de numeração das tabelas e gráficos, a ficha catalográfica, a remissão em campo da Figura 10 e todos os comentários menos um. Usá-lo como base estragaria as listas de figuras e tabelas.
 - **Como foi integrado:** partiu-se do v20 do Word (com D-042 e D-043 em alterações controladas, md5 b7219aea… + imagens trocadas) e aceitaram-se, por script, todas as revisões anteriores a 05/12/2026 (2.967), que é o estado do arquivo da Kiê; ficaram por aceitar só as de hoje (D-042 harmonização e D-043 gráficos: 59 inserções, 2 eliminações), com os seus 12 comentários + o comentário F67/F68 que a Kiê manteve. Scripts: `dissertacao/scripts/limpar_restos_green_deal.py` e `aceitar_revisoes_ate.py`. Conferido parágrafo a parágrafo contra o arquivo da Kiê: o texto bate, salvo as diferenças da conversão (maiúsculas da capa e títulos, hífen não separável) e o ponto abaixo.
 - **Diferença a confirmar:** no arquivo da Kiê os dois parágrafos do Green Deal aparecem duas vezes (na secção da Comissão Europeia e repetidos no fim da secção de ACV, depois da Figura 13). A repetição tinha sido apagada a 23/11; no v21 fica só a da secção da Comissão Europeia.
+
+## Execução agendada «texto-dissertao» — 2026-12-07 (segunda-feira)
+
+Último commit processado: e922b04dcd480b2a0f27004b7fd0d17751fbb8ab
+
+- **Primeira execução da tarefa.** Registo sem linha «Último commit processado» → base = histórico até 05/12; matriz `dissertacao/CONFORMIDADE_TEXTO_REPOSITORIO.md` criada (auditoria completa, 25 elementos).
+- **Keep awake:** a ferramenta `request_keep_awake` não existe nesta sessão; seguiu-se sem ela.
+- **Word:** fechado (sem `~$*.docx`, sem `WINWORD`).
+- **Bloqueio do .docx — nada gravado:** a tarefa manda editar `DISSERTAÇÃO_KIÊ_v20.docx`, mas a D-044 (Kiê, 05/12) fez da **v21 do projeto na nuvem** a versão oficial e mandou editar lá. A v21 não está nesta máquina (procurei em Documents, Downloads, Desktop, OneDrive). Gravar na v20 local criaria duas versões divergentes; por isso as edições ficaram só propostas na matriz. A v20 local continua com md5 b7219aea… (05/12 09:12).
+- **7.1 Registo E-005…E-015:** já estava no `origin/main` (commit a9ed533, #383); E-002…E-004 já marcados como resolvidos (#1100, #1105, #1126). Nada a refazer.
+- **7.3 Supabase:** #0311, #1333 e #1583 já estavam concluídas (05/12). **#1401 marcada como concluída** (a citação JRC 2022 foi trocada por Andreasi Bassi et al., 2023, na D-037; entrada presente nas Referências). **#1331 e #1332 continuam abertas:** falta a direção do viés de relato nas Limitações (#1331) e o item da NBR 6118 + referências do EN 1992-1-1 e do ACI 318 (#1332) — ver matriz, linhas 3, 24 e 25.
+- **7.4:** «Gráfico 5» já resolvido — §837 diz «O Gráfico 7» (texto simples, campo antigo apagado em alteração controlada). «Próximos Passos» já não existe (cronograma/Gantt apagados em revisões anteriores) → item obsoleto. RSL Viva (#0629) já está em 7.2 Trabalhos futuros (§1629, alteração controlada) — tarefa ainda aberta no Supabase, não marcada por não ter sido aplicada nesta execução. Referências em falta: USGS 2025, EN 1992-1-1, ACI 318, EN 206, EHE-08, NBR 8953, EN 15804 (SIDAC e NBR 15575-1 já entraram). Verificação de referências (#1122/#1123/#1301): **não começada** — próxima execução começa da 1.ª referência (ANDREASI BASSI…), lote de ~40.
+- **7.5:** a metanálise está congelada (F65) e os resultados já entraram (D-001…D-027); restam #1358, #1239, #0442, #0443 abertas no Supabase. #0187 e #0594 já concluídas.
+- **Mudou no repositório desde 05/12:** só a F77-a (e922b04): «reciclado» alargado no painel (cinza e escória contam); refazer a secção 9 dos congelados com a definição nova está **por decidir pela Kiê**. Não toca no texto atual.
+
+### Relatório da execução de 2026-12-07
+1. **Conformidade:** 13 conformes, 5 divergentes, 4 ausentes no texto, 0 sem respaldo, 3 em aberto (primeira matriz; sem execução anterior para comparar).
+2. **Aplicado no texto:** nada (bloqueio v21).
+3. **Supabase:** #1401 concluída.
+4. **Commits:** este (matriz + registo).
+5. **Repositório:** F77-a (e922b04).
+6. **Possíveis problemas no repositório:** (a) B1–B4 e B7 ainda «[IMPLEMENTAÇÃO — por confirmar]» no DECISOES, embora o texto aprovado (D-007) as descreva; (b) `CRITERIOS_E_NUANCES_RSL.md` (Etapa 2) diz que «todas as unidades são aceites» e que «a conversão entre corpos de prova é feita», contra A9 e #1454 e o código; (c) `funcoes_modelo.R:62` calcula I² multinível sem decisão registada; (d) cabeçalho do DECISOES com `ultima_atualizacao: 2026-11-22`.
+7. **Bloqueado:** toda edição no .docx (v21 fora da máquina).
+8. **Perguntas abertas:** onde está a v21 / em que arquivo editar; F77-a reciclado; B1–B4; I² multinível; desfecho primário (A6 × F33) já decidido pela F57 (ci primário) — pergunta da tarefa obsoleta; SNIC já resolvido (só SNIC 2020 e SNIC 2019 nas Referências); versões antigas em ARQUIVOS ANTERIORES (nada apagado).
