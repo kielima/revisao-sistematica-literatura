@@ -207,7 +207,27 @@ Escolhas da Kiê nessa sessão: números do funil como marcadores [N]; só decis
 - **Para a Kiê conferir (comentário no parágrafo):** se quer também HPC e UHPC nesta tabela ou só os reciclados.
 - Script `dissertacao/scripts/aplicar_D050_tabela_reciclados.py`, 12 comentários (ids 624–635), aceito logo a seguir (autorização da D-048). Validador sem erro; tabela vista no PDF (p. 94 no LibreOffice).
 
-md5 da v21 ao fim da execução: 7438316fb013b33db112cba25ce750b3
+## D-051 — Referências cruzadas a seções com a numeração antiga + resto da S-06 (2026-12-07, aplicado e aceito)
+- Numeração conferida nos títulos renderizados da v21 (o sumário ainda mostra a estrutura antiga até o Word atualizar os campos).
+- 1.1: «caracterização completa do material… em detalhe no Capítulo 4» → «na seção 1.2» (o Capítulo 4 trata dos outros concretos).
+- 2.7: «opção metodológica adotada no capítulo 4» → «no Capítulo 3».
+- 3.1.3: «ferramentas descritas nas seções 4.1.4 e 4.1.5» → «3.1.4 e 3.1.5».
+- 3.1.8 (vida útil): «modelo multinível descrito na seção 3.2.3» → «seção 3.1.8».
+- 3.2.6: «fundamenta, na seção anterior, a adoção do… EF 3.1 (seção 3.2.6)» → «fundamenta a adoção do… EF 3.1 (seção 3.2.8)».
+- 3.2.9: «abordagem atribucional… (seção 3.2.4)» → «(seção 3.2.2)».
+- S-06 (resto): no 1.º parágrafo do Capítulo 2, «Associação Brasileira da Indústria de Cimento, ABCIC» → «Associação Brasileira de Cimento Portland, ABCP». A ABCIC fica onde se fala do boletim CT-101, que ela coassina.
+- Conferidas e certas: seções 3.1.6, 5.1.1, 5.1.2, 5.2 e Capítulos 3 e 4 nas outras remissões.
+- Script `dissertacao/scripts/aplicar_D051_referencias_secoes.py`, 8 comentários (ids 636–643).
+
+## D-052 — Fluxograma do n8n redesenhado no Apêndice II (#1929) — aplicado e aceito (2026-12-07)
+- **Decisão da Kiê (07/12, cartão):** «Redesenhar e pôr no Apêndice II». O fluxo original do n8n já não existe; a fonte é a captura de tela que tinha ficado na v21 sem uso (`word/media/image20.png`).
+- **Figura 16 – Fluxo de triagem dos resumos configurado na plataforma n8n**, vertical e com letra maior (pedido da Ana), seis nós: gatilho agendado → leitura dos registros (Google Sheets) → condição (If; saídas true e false ligadas ao laço, como na captura) → laço sobre os registros (done = fim) → agente de IA (Gemini 2.0 Flash; Structured Output Parser; memória e ferramentas não usadas) → gravação do resultado (Google Sheets), com retorno ao laço. Parágrafo de introdução e Fonte («Autoria própria, redesenhada a partir da captura de tela do fluxo no n8n»).
+- Última figura do documento, por isso nenhuma remissão muda. A Lista de Figuras atualiza ao abrir.
+- Arquivo-fonte editável: `dissertacao/figuras/apendiceII_fluxo_n8n.svg` (PNG gerado com `node dissertacao/figuras/apendiceII_render.js`).
+- Script `dissertacao/scripts/aplicar_D052_fluxo_n8n.py`, 1 comentário (id 644). Validador sem erro; figura vista no PDF (p. 132 no LibreOffice).
+- D-051 e D-052 aceitas logo a seguir (autorização da D-048); backup `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_backup_2026-12-07_2000_antes_D051_D052.docx`.
+
+md5 da v21 ao fim da execução: 5789ad46e947c3c282bc05b278b6b095
 
 ## Execução agendada «texto-dissertao» — 2026-12-07 (segunda-feira)
 
