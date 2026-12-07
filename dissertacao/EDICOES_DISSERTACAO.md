@@ -235,7 +235,13 @@ Escolhas da Kiê nessa sessão: números do funil como marcadores [N]; só decis
 - **Achado:** 3.1.5 remete o prompt de extração ao Apêndice II, que traz o prompt da triagem n8n (anotado como S-17).
 - Script `dissertacao/scripts/aplicar_D053_prisma2020.py`, 2 comentários (ids 645–646), aceito logo a seguir; backup `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_backup_2026-12-07_2030_antes_D053.docx`. Validador sem erro; tabela vista no PDF (pp. 132–135 no LibreOffice).
 
-md5 da v21 ao fim da execução: 17657ac42d51694efcd68fc34e0529b4
+## D-054 — Revisão não registrada declarada (S-17a, item 24a do PRISMA 2020) — aplicado e aceito (2026-12-07)
+- **Kiê (07/12):** «Não teve registro não.» Frase nova no fim do parágrafo do repositório público (3.1.1): «A revisão não foi registrada previamente em base de registro de revisões sistemáticas, como o PROSPERO ou o OSF Registries; o seu protocolo é o descrito nesta seção (Tabela 7), conferido com o checklist PRISMA-P 2015 no Apêndice I.»
+- Tabela 23, linha 24a: «Não» → «Sim» (onde: 3.1.1). Balanço do checklist: 28 Sim, 12 Parcial, 2 Não.
+- A pedido da Kiê, a lição (registrar o protocolo antes de começar a próxima RSL) foi para a memória portável: `kielima/memoria-portavel`, `aprendizados/revisao-sistematica.md` (PR #2 desse repositório).
+- Script `dissertacao/scripts/aplicar_D054_registro.py`, 2 comentários (ids 647–648), aceito logo a seguir; backup `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_backup_2026-12-07_2100_antes_D054.docx`.
+
+md5 da v21 ao fim da execução: 4b61d4be47d76f8c74859098f79306f2
 
 ## Execução agendada «texto-dissertao» — 2026-12-07 (segunda-feira)
 
