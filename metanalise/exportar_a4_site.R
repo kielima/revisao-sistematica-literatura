@@ -56,11 +56,11 @@ E_GRID <- c(0:300, seq(310, E_MAX, by = 10))
 MIN_ESTUDOS <- 3
 grupos <- list(sim = "sim", sim_provavel = c("sim", "provavel"))
 
-f67 <- read.csv("metanalise/f67_campos_composicao.csv", stringsAsFactors = FALSE)[, c("obs_id", "familia_res", "ligante", "reciclado")]
+f67 <- read.csv("metanalise/f67_campos_composicao.csv", stringsAsFactors = FALSE)[, c("obs_id", "familia_res", "ligante", "reciclado_amplo")]
 princ <- left_join(princ, f67, by = "obs_id")
 stopifnot(!any(is.na(princ$familia_res)))
 princ$alt <- princ$ligante %in% c("alcali_ativado", "alternativo")
-princ$rec <- princ$reciclado == "sim"
+princ$rec <- princ$reciclado_amplo == "sim"  # F77-b: reciclado amplo (qualquer resíduo no traço)
 
 ajusta_rapido <- function(dd) {
   dd$vi <- monta_vi(dd, NULL)

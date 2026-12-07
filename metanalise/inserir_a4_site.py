@@ -36,7 +36,7 @@ for m, c in zip(motor, f67):
         v = m['coef_%s_kg_m3_km' % mo]
         row.append(round(float(v), 5) if v not in ('', 'NA') else 0)
     row += [FAM[c['familia_res']], int(c['ligante'] in ('alcali_ativado', 'alternativo')),
-            int(c['reciclado'] == 'sim')]
+            int(c['reciclado_amplo'] == 'sim')]  # F77-b
     a4.append(row)
 
 grid = json.load(open('metanalise/resultados/a4_site.json', encoding='utf-8'))
