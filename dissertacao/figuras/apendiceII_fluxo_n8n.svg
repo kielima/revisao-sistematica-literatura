@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="940" viewBox="0 0 900 940" font-family="Liberation Sans, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+  </defs>
+  <rect width="900" height="940" fill="#fff"/>
+  <style>
+    .box{fill:#fff;stroke:#333;stroke-width:2.2}
+    .ai{fill:#f2f2f2;stroke:#333;stroke-width:2.2}
+    .side{fill:#fff;stroke:#333;stroke-width:1.8;stroke-dasharray:7 5}
+    .t{font-size:25px;font-weight:bold;fill:#111;text-anchor:middle}
+    .s{font-size:19px;fill:#333;text-anchor:middle}
+    .st{font-size:21px;font-weight:bold;fill:#111;text-anchor:middle}
+    .ss{font-size:18px;fill:#333;text-anchor:middle}
+    .l{font-size:18px;fill:#333}
+    .ln{stroke:#333;stroke-width:2.2;fill:none}
+  </style>
+  <!-- 1 -->
+  <rect class="box" x="90" y="20" width="440" height="90" rx="10"/>
+  <text class="t" x="310" y="58">1. Gatilho agendado</text>
+  <text class="s" x="310" y="88">Schedule Trigger</text>
+  <line class="ln" x1="310" y1="110" x2="310" y2="168" marker-end="url(#a)"/>
+  <!-- 2 -->
+  <rect class="box" x="90" y="170" width="440" height="90" rx="10"/>
+  <text class="t" x="310" y="208">2. Leitura dos registros</text>
+  <text class="s" x="310" y="238">Get Data · Google Sheets (leitura)</text>
+  <line class="ln" x1="310" y1="260" x2="310" y2="318" marker-end="url(#a)"/>
+  <!-- 3 -->
+  <rect class="box" x="90" y="320" width="440" height="90" rx="10"/>
+  <text class="t" x="310" y="358">3. Condição</text>
+  <text class="s" x="310" y="388">If</text>
+  <line class="ln" x1="310" y1="410" x2="310" y2="478" marker-end="url(#a)"/>
+  <text class="l" x="322" y="452">saídas true e false</text>
+  <!-- 4 -->
+  <rect class="box" x="90" y="480" width="440" height="90" rx="10"/>
+  <text class="t" x="310" y="518">4. Laço sobre os registros</text>
+  <text class="s" x="310" y="548">Loop Over Items · um resumo por vez</text>
+  <line class="ln" x1="530" y1="525" x2="660" y2="525" marker-end="url(#a)"/>
+  <text class="l" x="545" y="512">done</text>
+  <rect class="side" x="665" y="495" width="200" height="60" rx="10"/>
+  <text class="ss" x="765" y="532">fim do processamento</text>
+  <line class="ln" x1="310" y1="570" x2="310" y2="638" marker-end="url(#a)"/>
+  <text class="l" x="322" y="612">loop</text>
+  <!-- 5 -->
+  <rect class="ai" x="90" y="640" width="440" height="110" rx="10"/>
+  <text class="t" x="310" y="682">5. Agente de IA</text>
+  <text class="s" x="310" y="712">AI Agent · prompt do Apêndice II</text>
+  <text class="s" x="310" y="738">memória e ferramentas: não usadas</text>
+  <!-- side nodes -->
+  <rect class="side" x="600" y="610" width="280" height="80" rx="10"/>
+  <text class="st" x="740" y="642">Modelo de linguagem</text>
+  <text class="ss" x="740" y="670">Google Gemini (2.0 Flash)</text>
+  <line class="ln" x1="598" y1="655" x2="532" y2="672" marker-end="url(#a)"/>
+  <rect class="side" x="600" y="705" width="280" height="80" rx="10"/>
+  <text class="st" x="740" y="737">Formato da resposta</text>
+  <text class="ss" x="740" y="765">Structured Output Parser</text>
+  <line class="ln" x1="598" y1="742" x2="532" y2="725" marker-end="url(#a)"/>
+  <line class="ln" x1="310" y1="750" x2="310" y2="818" marker-end="url(#a)"/>
+  <text class="l" x="322" y="792">classificação e justificativa</text>
+  <!-- 6 -->
+  <rect class="box" x="90" y="820" width="440" height="90" rx="10"/>
+  <text class="t" x="310" y="858">6. Gravação do resultado</text>
+  <text class="s" x="310" y="888">Insert New Data · Google Sheets (atualização)</text>
+  <!-- return -->
+  <path class="ln" d="M90,865 L40,865 L40,525 L88,525" marker-end="url(#a)"/>
+  <text class="l" x="48" y="700" transform="rotate(-90 48 700)" text-anchor="middle" dy="-12">próximo registro</text>
+</svg>

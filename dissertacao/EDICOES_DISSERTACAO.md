@@ -199,7 +199,43 @@ Escolhas da Kiê nessa sessão: números do funil como marcadores [N]; só decis
 - Fica como está a sensibilidade do cit com «vida útil média por família de material»: descreve o agrupamento que o código da F33 usa (`metanalise-export.py`, `medias_vida_familia`, categoria antiga). Se a Kiê quiser, a tarefa agendada pode só confirmar isto contra o código.
 - Script `dissertacao/scripts/aplicar_D049_familia.py`, 3 comentários (ids 621–623), aceito logo a seguir. Validador sem erro.
 
-md5 da v21 ao fim da execução: 786b06adbcbf9869c22b4cbe5734a2c1
+## D-050 — Tabela dos concretos com agregado natural e reciclado (#1932) — aplicado e aceito (2026-12-07)
+- **Pedido da Ana (11/11):** «Montar uma tabela com esses concretos e os consumos típicos dos materiais em cada um deles», escrito no texto do item Concreto Reciclado (4.3); trazido de volta pela Kiê a 07/12 («nada fica para depois da defesa»).
+- **No texto:** o marcador em maiúsculas saiu; entrou um parágrafo de leitura da tabela e a **Tabela 12 – Consumos de materiais por metro cúbico de concretos com agregado graúdo natural e reciclado** (7 linhas), com Fonte e Nota.
+- **Fontes (PDFs lidos na pasta de referências do Drive):** Buttler (2003) — traço 1 : 1,4 : 2,4 em massa, a/c 0,41 (p. 100); consumo teórico de cimento 475 / 441 / 430 / 438 / 430 kg/m³ (Tabela 5.10, p. 111); a/c 0,41 / 0,45 / 0,48 / 0,45 / 0,48 (Tabela 5.40, p. 137); fc28 44,5 / 47,7 / 45,3 / 49,2 / 42,5 MPa (Tabela 5.44, p. 145). Marinković et al. (2023, p. 15, Tabela 4): cimento 350, areia 800, graúdo 1.100 kg natural ou 925 kg reciclado (volume equivalente), plastificante 3,5 kg. Areia e graúdo de Buttler **calculados por nós** (traço × cimento), dito na Nota.
+- **Renumeração:** as Tabelas 12–21 passam a 13–22 (legendas por SEQ; a Lista de Tabelas atualiza ao abrir). As 11 remissões em texto simples foram corrigidas (Resultados e ACV paramétrica).
+- **Para a Kiê conferir (comentário no parágrafo):** se quer também HPC e UHPC nesta tabela ou só os reciclados.
+- Script `dissertacao/scripts/aplicar_D050_tabela_reciclados.py`, 12 comentários (ids 624–635), aceito logo a seguir (autorização da D-048). Validador sem erro; tabela vista no PDF (p. 94 no LibreOffice).
+
+## D-051 — Referências cruzadas a seções com a numeração antiga + resto da S-06 (2026-12-07, aplicado e aceito)
+- Numeração conferida nos títulos renderizados da v21 (o sumário ainda mostra a estrutura antiga até o Word atualizar os campos).
+- 1.1: «caracterização completa do material… em detalhe no Capítulo 4» → «na seção 1.2» (o Capítulo 4 trata dos outros concretos).
+- 2.7: «opção metodológica adotada no capítulo 4» → «no Capítulo 3».
+- 3.1.3: «ferramentas descritas nas seções 4.1.4 e 4.1.5» → «3.1.4 e 3.1.5».
+- 3.1.8 (vida útil): «modelo multinível descrito na seção 3.2.3» → «seção 3.1.8».
+- 3.2.6: «fundamenta, na seção anterior, a adoção do… EF 3.1 (seção 3.2.6)» → «fundamenta a adoção do… EF 3.1 (seção 3.2.8)».
+- 3.2.9: «abordagem atribucional… (seção 3.2.4)» → «(seção 3.2.2)».
+- S-06 (resto): no 1.º parágrafo do Capítulo 2, «Associação Brasileira da Indústria de Cimento, ABCIC» → «Associação Brasileira de Cimento Portland, ABCP». A ABCIC fica onde se fala do boletim CT-101, que ela coassina.
+- Conferidas e certas: seções 3.1.6, 5.1.1, 5.1.2, 5.2 e Capítulos 3 e 4 nas outras remissões.
+- Script `dissertacao/scripts/aplicar_D051_referencias_secoes.py`, 8 comentários (ids 636–643).
+
+## D-052 — Fluxograma do n8n redesenhado no Apêndice II (#1929) — aplicado e aceito (2026-12-07)
+- **Decisão da Kiê (07/12, cartão):** «Redesenhar e pôr no Apêndice II». O fluxo original do n8n já não existe; a fonte é a captura de tela que tinha ficado na v21 sem uso (`word/media/image20.png`).
+- **Figura 16 – Fluxo de triagem dos resumos configurado na plataforma n8n**, vertical e com letra maior (pedido da Ana), seis nós: gatilho agendado → leitura dos registros (Google Sheets) → condição (If; saídas true e false ligadas ao laço, como na captura) → laço sobre os registros (done = fim) → agente de IA (Gemini 2.0 Flash; Structured Output Parser; memória e ferramentas não usadas) → gravação do resultado (Google Sheets), com retorno ao laço. Parágrafo de introdução e Fonte («Autoria própria, redesenhada a partir da captura de tela do fluxo no n8n»).
+- Última figura do documento, por isso nenhuma remissão muda. A Lista de Figuras atualiza ao abrir.
+- Arquivo-fonte editável: `dissertacao/figuras/apendiceII_fluxo_n8n.svg` (PNG gerado com `node dissertacao/figuras/apendiceII_render.js`).
+- Script `dissertacao/scripts/aplicar_D052_fluxo_n8n.py`, 1 comentário (id 644). Validador sem erro; figura vista no PDF (p. 132 no LibreOffice).
+- D-051 e D-052 aceitas logo a seguir (autorização da D-048); backup `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_backup_2026-12-07_2000_antes_D051_D052.docx`.
+
+## D-053 — Checklist PRISMA 2020 no Apêndice I (#1239) — aplicado e aceito (2026-12-07)
+- **Tabela 23 – Checklist PRISMA 2020 desta dissertação**, no fim do Apêndice I (seção em paisagem), depois do PRISMA-P 2015; título do apêndice → «checklists PRISMA-P 2015 e PRISMA 2020». Parágrafo de introdução e Fonte.
+- 42 linhas (27 itens com subitens). Texto dos itens copiado de Page et al. (2021, BMJ 372:n160), PDF da pasta de referências (a referência já citada na v21). Coluna «Onde está relatado» com a numeração renderizada da v21; coluna «Situação» com Sim / Parcial / Não.
+- **Resultado:** 27 linhas Sim, 12 Parcial, 3 Não. Não: 15 (certeza da evidência, sem GRADE), 24a (registro da revisão) e 26 (conflito de interesses). Parcial: 1 (título sem «revisão sistemática»), 2, 8, 9 e 11 (quantos revisores e se independentes; o que foi automático está declarado), 16b, 17, 18, 19 (por estudo só no banco/painel), 22, 24b, 25.
+- **Automação declarada (pedido da #1239):** itens 8, 9 e 11 — duplicatas no Parsifal; triagem n8n/Gemini 2.0 Flash só como histórico; Etapa 1 por agentes de IA em lotes com auditoria; extração com o Claude (JSON com página, script Python).
+- **Achado:** 3.1.5 remete o prompt de extração ao Apêndice II, que traz o prompt da triagem n8n (anotado como S-17).
+- Script `dissertacao/scripts/aplicar_D053_prisma2020.py`, 2 comentários (ids 645–646), aceito logo a seguir; backup `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_backup_2026-12-07_2030_antes_D053.docx`. Validador sem erro; tabela vista no PDF (pp. 132–135 no LibreOffice).
+
+md5 da v21 ao fim da execução: 17657ac42d51694efcd68fc34e0529b4
 
 ## Execução agendada «texto-dissertao» — 2026-12-07 (segunda-feira)
 
