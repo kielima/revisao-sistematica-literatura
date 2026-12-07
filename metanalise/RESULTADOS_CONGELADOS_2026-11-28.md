@@ -188,6 +188,8 @@ A antiga análise «mesma resistência — grupo `uhpc` vs `opc`» (+65,3 %) usa
 
 ## 9. Acréscimo F67/F68 — família, ligante e reciclado (28/11/2026, depois do congelamento)
 
+> ⚠️ **Superada pela secção 14 (F77-b, Kiê, 07/12/2026: «Adota a nova. Escória de alto forno e cinza entra como reciclado.»).** Os números desta secção usam o reciclado antigo (só agregado ou fibra) e ficam como registo e comparação; a dissertação passou a usar a secção 14 (D-045).
+
 > Acréscimo autorizado pela Kiê (F67, corrigido pela F68 na mesma noite). **Não altera nenhum número das secções 1–7.** Campos em `metanalise/f67_campos_composicao.csv` (`campos_composicao_F67.py`); modelos em `metanalise/composicao_F67.R`. Estrato principal, sem desconto, k 1.113 (sensibilidade sem armadura: k 1.031). F68: o ligante dos 15 pares da família UHPC (fck > 100 MPa) e afins foi lido na composição publicada (sílica ativa → «Portland com adições»); os outros pares seguem a família actual e o papel registado na revarredura de 04/10.
 
 ### 9.1. Efeito de cada campo (modelo aditivo, referência Convencional · Portland · sem reciclado)
@@ -247,6 +249,8 @@ Expoente do log(fck): −0,660 [−0,748 a −0,573]. Os três formatos concorda
 
 ## 10. Acréscimo F69 — região geográfica (28/11/2026, depois do congelamento)
 
+> F77-b (07/12/2026): o valor ajustado por família + ligante + reciclado foi refeito com o reciclado amplo — ver 14.5.
+
 > Acréscimo autorizado pela Kiê (F69). **Não altera nenhum número das secções 1–9.** Região = continente do país do autor de correspondência (aproximação da matriz energética local, não o local de produção). Scripts `metanalise/regiao_F69.py` e `metanalise/regiao_F69.R`; saída `resultados/f69_regiao_continente.csv`.
 
 | Continente | Pares | Estudos | ci [IC 95 %] | ci_t [IC 95 %] |
@@ -261,6 +265,8 @@ Expoente do log(fck): −0,660 [−0,748 a −0,573]. Os três formatos concorda
 Moderador continente (QM, gl 5): ci 4,14, p = 0,530 (com família + ligante + reciclado: 4,25, p = 0,514); ci_t 9,62, p = 0,087 (ajustado: 9,46, p = 0,092).
 
 ## 11. Acréscimo F71 — viés de publicação (29/11/2026, depois do congelamento)
+
+> F77-b (07/12/2026): o valor ajustado por família + ligante + reciclado foi refeito com o reciclado amplo — ver 14.5.
 
 > Acréscimo autorizado pela Kiê (F71). **Não altera nenhum número das secções 1–10.** O Egger da secção 6 continua registado, mas não mede viés de publicação nesta base (erro-padrão da variância híbrida por classe); a avaliação válida é esta.
 
@@ -299,3 +305,67 @@ Ressalva: 17 estudos com vida útil por modelo; no grupo «uhpc», 1 estudo (mod
 | ci_t média dos estudos (citf) / só modelos (citm) | 0,179 / 0,113 | iguais |
 | ci_t por continente (p) | 0,087 (ajustado 0,092) | **0,084 (ajustado 0,088)** |
 | ci_t Europa / Ásia / Am. Norte / Am. Sul / Oceania / África | 0,172 / 0,195 / 0,229 / 0,225 / 0,210 / 0,231 | **0,173 / 0,196 / 0,230 / 0,226 / 0,214 / 0,231** |
+
+## 14. Revisão F77-b — reciclado com a definição ampla (07/12/2026)
+
+> Decisão da Kiê (07/12/2026): «Adota a nova. Escória de alto forno e cinza entra como reciclado.» O campo «reciclado» passa a ser qualquer resíduo no traço — agregado ou fibra reciclados, mas também cinza, escória, sílica ativa e outros resíduos a substituir cimento ou como precursor álcali-ativado (`reciclado_amplo` em `f67_campos_composicao.csv`, 730 sim / 768 não; F77-a). Mesmos modelos da secção 9 (`composicao_F77b.R`, `regiao_F77b.R`, `vies_F77b.R`; resultados `resultados/f77b_*.csv`). **Não altera nenhum número das secções 1–8, 12 e 13;** substitui a secção 9 e os dois valores ajustados das secções 10 e 11.
+
+### 14.1. Efeito de cada campo (modelo aditivo, referência Convencional · Portland · sem reciclado)
+
+| Termo | ci [IC 95 %] | p | CO₂ por m³ [IC 95 %] | p |
+|---|---|---|---|---|
+| Intercepto (referência) | 12,21 [11,49–12,93] | < 0,001 | 406,8 [383,1–430,4] | < 0,001 |
+| Família HPC | −1,77 [−2,39 a −1,14] | < 0,001 | +67,3 [+23,2 a +111,5] | 0,003 |
+| Família UHPC | −3,84 [−6,29 a −1,38] | 0,002 | +472,6 [+227,5 a +717,8] | < 0,001 |
+| Ligante Portland com adições | −1,58 [−2,34 a −0,81] | < 0,001 | −37,2 [−71,5 a −3,0] | 0,033 |
+| Ligante álcali-ativado | −5,73 [−7,19 a −4,27] | < 0,001 | −84,9 [−146,3 a −23,4] | 0,007 |
+| Ligante alternativo | +0,67 [−2,57 a +3,91] | 0,686 | +73,6 [−53,5 a +200,8] | 0,256 |
+| Reciclado amplo (sim) | −0,45 [−1,13 a +0,23] | 0,194 | −44,4 [−76,7 a −12,1] | 0,007 |
+
+### 14.2. Importância relativa de cada campo
+
+| Desfecho | Campo | QM (gl) | p | ΔAIC ao retirar (ML) | R² marginal exclusivo / sozinho |
+|---|---|---|---|---|---|
+| ci | Família | 38,67 (2) | < 0,001 | 34,4 | 4,2 % / 3,6 % |
+| ci | Ligante | 63,41 (3) | < 0,001 | 50,8 | 12,8 % / 15,8 % |
+| ci | Reciclado amplo | 1,68 (1) | 0,194 | −0,3 | 0,0 % / 2,0 % |
+| CO₂/m³ | Família | 22,74 (2) | < 0,001 | 18,8 | 10,0 % / 11,7 % |
+| CO₂/m³ | Ligante | 11,31 (3) | 0,010 | 5,3 | 1,0 % / 6,2 % |
+| CO₂/m³ | Reciclado amplo | 7,26 (1) | 0,007 | 5,3 | 0,5 % / 4,5 % |
+
+R² marginal do modelo completo: ci 19,9 %; CO₂ por m³ 16,5 %. Sem armadura (k 1.031): ΔAIC ci ligante 45,1, família 34,4, reciclado −0,7. Leitura: no `ci` o ligante continua a pesar mais pelas duas medidas e o reciclado amplo não acrescenta informação; no CO₂ por m³ a família passa à frente pelas duas medidas e o reciclado amplo conta (p = 0,007).
+
+### 14.3. Combinações com ≥ 10 pares de ≥ 3 estudos (ci, ordem crescente)
+
+| Família · ligante · reciclado | Pares | Estudos | ci [IC 95 %] | CO₂ por m³ [IC 95 %] |
+|---|---|---|---|---|
+| HPC · álcali-ativado · sim | 75 | 19 | 4,58 [2,89–6,27] | 345,4 [267,1–423,8] |
+| Convencional · álcali-ativado · sim | 67 | 26 | 5,49 [4,11–6,86] | 291,0 [234,2–347,8] |
+| UHPC · Portland com adições · não | 11 | 6 | 7,19 [3,37–11,01] | 1.009,4 [645,3–1.373,4] |
+| Convencional · álcali-ativado · não | 10 | 9 | 7,31 [4,45–10,17] | 301,9 [172,4–431,5] |
+| HPC · álcali-ativado · não | 11 | 4 | 7,99 [5,23–10,76] | 378,8 [189,5–568,1] |
+| HPC · Portland com adições · sim | 43 | 20 | 8,53 [7,50–9,57] | 385,5 [331,3–439,8] |
+| HPC · Portland com adições · não | 23 | 12 | 8,65 [7,26–10,04] | 413,4 [300,2–526,6] |
+| HPC · Portland · sim | 15 | 9 | 9,36 [7,35–11,37] | 404,7 [265,6–543,8] |
+| HPC · Portland · não | 72 | 40 | 9,44 [8,43–10,46] | 463,3 [410,2–516,3] |
+| Convencional · Portland com adições · não | 74 | 29 | 9,80 [8,52–11,07] | 342,3 [289,4–395,2] |
+| Convencional · Portland com adições · sim | 188 | 57 | 9,83 [8,99–10,67] | 320,5 [284,6–356,4] |
+| Convencional · Portland · sim | 120 | 49 | 12,02 [11,03–13,02] | 367,2 [326,2–408,1] |
+| Convencional · Portland · não | 379 | 208 | 12,21 [11,54–12,88] | 406,4 [382,3–430,5] |
+
+Dados insuficientes: Convencional · alternativo · não (3 pares, 2 estudos), Convencional · alternativo · sim (8 pares, 3 estudos), HPC · alternativo · não (4 pares, 2 estudos), HPC · alternativo · sim (2 pares, 2 estudos), UHPC · álcali-ativado · sim (3 pares, 2 estudos), UHPC · Portland · não (2 pares, 2 estudos), UHPC · Portland com adições · sim (3 pares, 3 estudos).
+
+### 14.4. Na mesma resistência, o que reduz o ci?
+
+| Termo | Diferença na mesma fck [IC 95 %] | p | Reta (sensib.) | Curva log (sensib.) |
+|---|---|---|---|---|
+| Portland com adições | −12,0 % [−18,1 a −5,6] | < 0,001 | −1,32 (p < 0,001) | −1,26 (p < 0,001) |
+| Álcali-ativado | −50,3 % [−57,2 a −42,3] | < 0,001 | −5,44 (p < 0,001) | −5,33 (p < 0,001) |
+| Ligante alternativo | +21,0 % [−18,0 a +78,5] | 0,338 | +0,88 (p = 0,587) | +1,27 (p = 0,427) |
+| Reciclado amplo (sim) | −6,9 % [−12,6 a −0,9] | 0,024 | −0,56 (p = 0,094) | −0,73 (p = 0,028) |
+
+Expoente do log(fck): −0,669 [−0,758 a −0,581]. O reciclado amplo é significativo no modelo principal (potência) e na curva log, não na reta.
+
+### 14.5. Região e viés com o ajuste refeito
+
+Só mudam os valores ajustados por família + ligante + reciclado: região, ci p = 0,494 (era 0,514), ci_t p = 0,087 (era 0,088); viés, cinzenta − periódico ajustado p = 0,446 (era 0,447). Médias por continente, Egger e comparação sem ajuste não mudam. Ficheiros: `resultados/f77b_regiao_continente.csv`, `resultados/f77b_vies_publicacao.csv`.
