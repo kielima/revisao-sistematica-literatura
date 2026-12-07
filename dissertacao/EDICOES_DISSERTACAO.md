@@ -199,7 +199,15 @@ Escolhas da Kiê nessa sessão: números do funil como marcadores [N]; só decis
 - Fica como está a sensibilidade do cit com «vida útil média por família de material»: descreve o agrupamento que o código da F33 usa (`metanalise-export.py`, `medias_vida_familia`, categoria antiga). Se a Kiê quiser, a tarefa agendada pode só confirmar isto contra o código.
 - Script `dissertacao/scripts/aplicar_D049_familia.py`, 3 comentários (ids 621–623), aceito logo a seguir. Validador sem erro.
 
-md5 da v21 ao fim da execução: 786b06adbcbf9869c22b4cbe5734a2c1
+## D-050 — Tabela dos concretos com agregado natural e reciclado (#1932) — aplicado e aceito (2026-12-07)
+- **Pedido da Ana (11/11):** «Montar uma tabela com esses concretos e os consumos típicos dos materiais em cada um deles», escrito no texto do item Concreto Reciclado (4.3); trazido de volta pela Kiê a 07/12 («nada fica para depois da defesa»).
+- **No texto:** o marcador em maiúsculas saiu; entrou um parágrafo de leitura da tabela e a **Tabela 12 – Consumos de materiais por metro cúbico de concretos com agregado graúdo natural e reciclado** (7 linhas), com Fonte e Nota.
+- **Fontes (PDFs lidos na pasta de referências do Drive):** Buttler (2003) — traço 1 : 1,4 : 2,4 em massa, a/c 0,41 (p. 100); consumo teórico de cimento 475 / 441 / 430 / 438 / 430 kg/m³ (Tabela 5.10, p. 111); a/c 0,41 / 0,45 / 0,48 / 0,45 / 0,48 (Tabela 5.40, p. 137); fc28 44,5 / 47,7 / 45,3 / 49,2 / 42,5 MPa (Tabela 5.44, p. 145). Marinković et al. (2023, p. 15, Tabela 4): cimento 350, areia 800, graúdo 1.100 kg natural ou 925 kg reciclado (volume equivalente), plastificante 3,5 kg. Areia e graúdo de Buttler **calculados por nós** (traço × cimento), dito na Nota.
+- **Renumeração:** as Tabelas 12–21 passam a 13–22 (legendas por SEQ; a Lista de Tabelas atualiza ao abrir). As 11 remissões em texto simples foram corrigidas (Resultados e ACV paramétrica).
+- **Para a Kiê conferir (comentário no parágrafo):** se quer também HPC e UHPC nesta tabela ou só os reciclados.
+- Script `dissertacao/scripts/aplicar_D050_tabela_reciclados.py`, 12 comentários (ids 624–635), aceito logo a seguir (autorização da D-048). Validador sem erro; tabela vista no PDF (p. 94 no LibreOffice).
+
+md5 da v21 ao fim da execução: 7438316fb013b33db112cba25ce750b3
 
 ## Execução agendada «texto-dissertao» — 2026-12-07 (segunda-feira)
 
