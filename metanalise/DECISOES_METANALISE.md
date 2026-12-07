@@ -543,3 +543,8 @@ Script `metanalise/validar_a4.py` (só leitura) → `metanalise/transporte_a4_va
 - **Não muda:** ci principal 10,54, classes 11,02 / 9,16 / 6,07, ci_t, A2/A4, Egger e todas as secções 1–8, 12 e 13 dos resultados congelados.
 - **Dissertação:** aplicado na v21 em alterações controladas (D-045, `dissertacao/scripts/aplicar_D045_reciclado.py`).
 - ~~Por fazer no painel (tópico da página): o filtro «incluir concretos com reciclado» do controlo do A4 ainda lê a coluna `reciclado` antiga.~~ **Feito a 07/12/2026:** `exportar_a4_site.R` e `inserir_a4_site.py` passam a ler `reciclado_amplo`; `resultados/a4_site.json` refeito e inserido no `metanalise.js` do site. O A4 e o ci principal não mudam; só mudam os pares que o filtro do reciclado tira e as curvas do modelo com reciclado.
+
+## F78 — Pendências «por confirmar» da F58, #1832 e #1454 encerradas (2026-12-07, Claude, tópico «Metanálise»; Kiê pode reabrir)
+- **F58 (QA 1 → 0,5 e alerta no CO₂ de BAYKARA 3731 e RABIE 4696):** não aplicado. Mudaria o estrato de 2 estudos e os números congelados a 28/11 (F65), que só mudam por nova decisão da Kiê. Os 3 pares estão no grupo `incerto` do A4.
+- **24 pares retidos «aguarda #1832»:** ficam com a premissa de 2.400 kg/m³ (F43) no motor do A4, já declarada nas Limitações da dissertação; não afectam o `ci` congelado.
+- **#1454 (base de medição do fck como sensibilidade, sem conversão):** fechado; está no texto aceito da v21 (Método, 5.1.2, Limitações).
