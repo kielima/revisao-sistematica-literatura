@@ -172,6 +172,35 @@ Escolhas da Kiê nessa sessão: números do funil como marcadores [N]; só decis
 - **Não muda:** ci 10,54; classes 11,02 / 9,16 / 6,07; ci_t; A2/A4; Egger; Gráficos 7–13.
 - ⚠️ **Para a tarefa agendada:** não reverter para os números da F67 (secção 9 dos congelados, reciclado só agregado/fibra). Os valores certos são os da secção 14.
 
+## D-046 — D-013 aplicada: viés de relato nas Limitações e fonte do limiar de 20 MPa (#1331, #1332) — aplicado e aceito (2026-12-07)
+- **Limitações (2.º parágrafo):** frase nova sobre o viés de relato da Etapa 2 — os 1.643 excluídos por ausência de dado podem diferir dos incluídos; é plausível que resultados favoráveis sejam quantificados com mais frequência (subestimaria a pegada média); a direção não foi testada; o Egger (F71) não o alcança. O Método (Triagem) já prometia essa discussão nas Limitações.
+- **Método, limiar de 20 MPa:** «(ABNT, 2023, p. 22)» depois de «a classe C20» (mesma fonte já citada no cap. 4); frase nova «Em contrapartida, um concreto C16/20, estrutural pelo Eurocódigo 2, fica fora do corpus.» O número do item na NBR 6118:2023 (o enunciado cita 8.2.1 da edição de 2014) não foi conferido, por isso só a página.
+- **Por fazer (S-07):** EN 1992-1-1 e ACI 318 continuam citados sem entrada nas Referências; pela regra de 25/11 falta o PDF na pasta 01_REFERÊNCIAS (comentário no parágrafo).
+- Checklist completo da D-013 (`dissertacao/D-013_ENUNCIADOS_1331_1332.md`): pontos 1, 2, 4 e 5 já estavam no texto (D-020, D-021, D-006/D-012); faltavam o ponto 3 da #1331 e os pontos 1–2 da #1332.
+
+## D-047 — S-03, S-05 e S-06 (TAREFAS_DISSERTACAO.md) — aplicado e aceito (2026-12-07)
+- **S-03 (Método no passado):** «alimentarão» → «alimentaram» (Buscas); «serão conduzidas» → «foram conduzidas» e «estarão disponíveis» → «estão disponíveis» (Análise estatística); «serão apresentados» → «foram apresentados» (forest plots). Não restou outro verbo no futuro entre Metodologia e o fim do capítulo 3.
+- **S-05 (frase sem fonte no Resumo e no Abstract):** «a produção de cimento Portland é a principal fonte de CO₂ do setor» → «a produção do cimento Portland, principal ligante do concreto, responde por cerca de 8% das emissões globais de CO₂» (o dado que o cap. 1 sustenta com Scrivener et al., 2018). Abstract em paralelo.
+- **S-06 (ABCIC × ABCP):** a ABCIC é a Associação Brasileira da Construção Industrializada de Concreto (coautora do CT-101); o setor cimenteiro é a ABCP. Trocado no título da seção 2.5, na Estrutura do Trabalho, no 1.º parágrafo da seção e na linha da Tabela 5 (síntese comparativa: «ABCP e SNIC», a meta de −33% é do Roadmap 2019). ABCIC fica onde a fonte a nomeia (CT-101, Lista de Abreviações).
+- **S-13:** ver D-049.
+- **Conferidos sem nada a fazer:** S-04 (Sterne não aparece), S-08 (EN 1990 não aparece), S-09 (Riley, Neville 2011, 101 observações, 174 estudos não aparecem; «Gráfico 9 – Cronograma Gantt» só na lista antiga, some ao atualizar), S-10 (código CAPES 001 nos agradecimentos), S-11 (Publicações é mesmo o capítulo 8), S-14 (a Hipótese já não tem «muito»), S-15 (a v21 não cita a data da defesa).
+- **Script:** `dissertacao/scripts/aplicar_D046_D047.py`, autor Claude, 13 comentários (ids 608–620). Diff de texto: só os 11 parágrafos previstos mudaram; tabelas 26, imagens 31, campos SEQ 49 iguais; validador da skill docx sem erro. md5 9a653548… → 2b5d832b….
+
+## D-048 — Alterações controladas do Claude aceitas na v21 (2026-12-07)
+- **Autorização da Kiê (07/12/2026):** «Pode aprovar tudo, se a gente conversou sobre isso é pq já são pra serem aceitas, só se tiver algo realmente que precisa da minha decisão ou algo que tem mudança mais significativa do escopo ou que vá interferir nos prazos ai vc pergunta, fora isso pode aprovar direto.»
+- **Feito:** aceitas todas as revisões da v21 (D-042, D-043, D-045, D-046, D-047; 308 marcas; todas de autor Claude, não havia revisões de outros autores) com `aceitar_revisoes_ate.py z 2026-12-08 --manter <todos os ids>`. **Os 51 comentários ficaram** (trazem a fonte de cada mudança; a Kiê apaga quando quiser). Texto final idêntico ao texto visível antes de aceitar (diff vazio, 1.673 parágrafos).
+- **Listas e sumário (#1944, S-01):** as legendas já estão em sequência (Figuras 1–15, Tabelas 1–21, Gráficos 1–13, todas com campo SEQ); as remissões no texto batem. O que estava errado eram só os campos das listas (sumário, Lista de Figuras, de Gráficos e de Tabelas), com o conteúdo antigo. Foi ligado `w:updateFields` no settings.xml: **ao abrir no Word aparece a pergunta «atualizar os campos?» — responder Sim** e as listas ficam certas. A Lista de Equações é texto fixo (páginas a conferir depois de atualizar).
+- **Ficha catalográfica:** continua com «A definir : A definir», 2025, «50 v.il.», «Orientador: . Coorientador: Prof. Dr. Ana…» e «I. , .». Tem de ser refeita pelo gerador de fichas da PUC-Campinas (título, 2026, número de folhas, orientadora) — tarefa da Kiê. O PDF gerado pelo LibreOffice tem 132 páginas (o Word pode dar outro número).
+- **Backups:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_backup_2026-12-07_1745.docx` (antes da D-046/D-047) e `…_1800_antes_de_aceitar.docx`. md5 final da v21: a1d0c62aae43701fab0e27a3006a2d5d.
+- **Para a tarefa agendada de 10/12:** D-013 e S-03…S-15 já tratados (ver D-046/D-047); não repetir. Continuam para ela: referências em falta (S-07: USGS 2025, EN 1992-1-1, ACI 318, EN 206, EHE-08, NBR 8953, EN 15804), verificação de referências (#1122, começa em ANDREASI BASSI), páginas das citações (#0439). O tópico «Fechar a escrita da v21» trata da #1932 (tabela dos reciclados) e da #1239 (checklist PRISMA 2020).
+
+## D-049 — S-13: «família de material» no sentido antigo (2026-12-07, aplicado e aceito pela autorização da D-048)
+- Desde a F67/D-016, «família» é a família de resistência (Convencional, HPC, UHPC). Três restos do sentido antigo corrigidos: Estrutura do Trabalho (Capítulo 5) e Método (frentes metodológicas) «por família de material» → «por família de resistência»; Metanálise (aplicabilidade) «como a família do material» → «como a família de resistência e o tipo de ligante».
+- Fica como está a sensibilidade do cit com «vida útil média por família de material»: descreve o agrupamento que o código da F33 usa (`metanalise-export.py`, `medias_vida_familia`, categoria antiga). Se a Kiê quiser, a tarefa agendada pode só confirmar isto contra o código.
+- Script `dissertacao/scripts/aplicar_D049_familia.py`, 3 comentários (ids 621–623), aceito logo a seguir. Validador sem erro.
+
+md5 da v21 ao fim da execução: 786b06adbcbf9869c22b4cbe5734a2c1
+
 ## Execução agendada «texto-dissertao» — 2026-12-07 (segunda-feira)
 
 Último commit processado: e922b04dcd480b2a0f27004b7fd0d17751fbb8ab
