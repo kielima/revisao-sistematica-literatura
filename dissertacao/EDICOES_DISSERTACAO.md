@@ -244,6 +244,14 @@ Escolhas da Kiê nessa sessão: números do funil como marcadores [N]; só decis
 
 md5 da v21 ao fim da execução: 4b61d4be47d76f8c74859098f79306f2
 
+## D-055 — Gralha «CO²» → «CO₂» (1.4 Hipótese) — aplicado e aceito (2026-12-09)
+- Parágrafo logo a seguir ao da hipótese (1.4): «o segundo fator de maior emissão de CO² e como o UHPC…» → «…de CO₂ e como o UHPC…». Era a única ocorrência de «CO²» no documento.
+- Achado ao conferir as pendências #1922/#1936 (09/12); aplicado direto pela regra da Kiê de 07/12 (correções sobre o que já foi conversado são aceitas sem revisão dela, com backup antes). Sem comentário no Word.
+- Na mesma conferência: a v21 não tem nenhuma alteração controlada aberta e nenhum dos 31 comentários antigos da v20; os 79 comentários são do Claude (D-xxx de 29/11 a 07/12). #1922 e #1936 marcadas como feitas em `TAREFAS_DISSERTACAO.md`.
+- Backup `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_backup_2026-12-09_0955_antes_D055.docx` (md5 4b61d4be47d76f8c74859098f79306f2).
+
+md5 da v21 ao fim da execução: 146c6129383af2ec6c5444ea6bb58867
+
 ## Execução agendada «texto-dissertao» — 2026-12-07 (segunda-feira)
 
 Último commit processado: e922b04dcd480b2a0f27004b7fd0d17751fbb8ab
