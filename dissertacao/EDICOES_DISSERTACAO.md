@@ -280,3 +280,47 @@ md5 da v21 ao fim da execução: 146c6129383af2ec6c5444ea6bb58867
 - Estados da tabela «Pendentes do congelamento» actualizados: D-001, D-012, D-013 e D-018 já estavam aplicados na v21 (conferido no texto); D-004 superado pelas D-015/D-016/D-045.
 - F75/F76 (painel do A4 por volume da obra e filtros): frase proposta passada à tarefa agendada de edições (`TAREFAS_DISSERTACAO.md`, secção 0), sem mudança de números.
 - F58 (BAYKARA/RABIE) e os 24 pares «aguarda #1832»: encerrados sem alteração por causa do congelamento F65 (ver `metanalise/DECISOES_METANALISE.md`). #1454 fechado pelo texto aceito da v21.
+
+## D-056 — Matrizes esparsas, versões do software e versão congelada (matriz #13, #22, #23) — aplicado e aceito (2026-12-10)
+- 3.1.8 (modelo multinível): depois de «(estrutura aleatória ~ 1 | estudo/formulação)», «, ajustado com álgebra de matrizes esparsas (argumento sparse = TRUE), que reduz o tempo de cálculo sem alterar as estimativas». Fonte: F64 (`DECISOES_METANALISE.md`), `funcoes_modelo.R:48-59`.
+- Análise estatística: «no ambiente R, versão 4.3.3 (R CORE TEAM, 2024), com o pacote metafor, versão 4.4-0 (Viechtbauer, 2010)» (sessionInfo em `metanalise/resultados/modelo_principal.txt:21,39`); depois de «na pasta metanalise»: «; a versão usada nesta dissertação está preservada na versão marcada metanalise-congelada-2026-11-28 do mesmo repositório. A preparação dos dados e as conversões foram feitas em scripts Python, na mesma pasta». DOI Zenodo (#1970) ainda não existe.
+
+## D-057 — Frase do painel do A4 (F75/F76, TAREFAS_DISSERTACAO.md secção 0) — aplicado e aceito (2026-12-10)
+- Fim do parágrafo «A contribuição do transporte até a obra foi calculada…»: a frase proposta no fecho do tópico Metanálise (07/12), sem mudança de números.
+
+## D-058 — Extração por par (matriz #6) e sigla GRADE (S-17e) — aplicado e aceito (2026-12-10)
+- 3.1.5: parágrafo novo depois da lista das nove variáveis (B a J), descrevendo a extração por par usada na metanálise (aba `dados_fck`: resistência e idade, corpo de prova, CO₂ publicado com unidade e local, conversão para kg/m³, com e sem créditos, A1–A4, vida útil e origem, dispersão, ligante; leitura integral em lotes de agentes de IA, trecho de origem registrado, auditoria dos casos incomuns). Comentário pergunta à Kiê se prefere reescrever o parágrafo das nove variáveis em vez de manter os dois.
+- Lista de abreviaturas: «GRADE – [verificar definição]» → «GRADE – Grading of Recommendations Assessment, Development and Evaluation».
+
+## D-059 — Referências das normas do Método (S-07) e página do USGS (#0439) — aplicado e aceito (2026-12-10)
+- Citações acrescentadas: EN 1992-1-1 (CEN, 2004) e ACI 318 (ACI, 2019c) no limiar de 20 MPa; EN 206 (CEN, 2021) e EHE-08 (ESPAÑA, 2008) na hierarquia da idade; NBR 8953 (ABNT, 2015) nas famílias; EN 15804:2012+A2:2019 (CEN, 2019) na ACV paramétrica; (USGS, 2025) → (USGS, 2025, p. 99).
+- Sete entradas novas nas Referências (ABNT NBR 8953:2015; ACI 318-19; ESPAÑA RD 1247/2008, BOE n. 203, p. 35176-35178; CEN EN 1992-1-1:2004, EN 15804:2012+A2:2019, EN 206:2013+A2:2021; USGS Mineral commodity summaries 2025, DOI 10.3133/mcs2025).
+- Conferência: USGS no PDF oficial (p. 99, «between 330 million and 390 million tons») e DOI no Crossref; EN 206 e EN 15804 nos catálogos da NSAI/BSI/DIN; EHE-08 no BOE (revogada pelo Código Estructural, mas é a norma das classes HA-xx); NBR 8953:2015 (confirmada em 2025) em catálogo de normas; EN 1992-1-1:2004 (C12/15 a C90/105) em material do JRC — a edição de 2023 existe, mas a tabela de classes dela não foi conferida; ACI 318-19 (f′c mínimo 2.500 psi, Tabela 19.2.1.1) em fonte secundária — a ACI CODE-318-25 existe, valor não conferido nela. Nenhuma das normas tem PDF na pasta 01_REFERÊNCIAS nem no Drive (busca de 10/12): fica para a Kiê pela regra de 25/11 (S-07).
+
+## D-060 — Verificação de referências, lote 1 (#1122/#1301) — aplicado e aceito (2026-12-10)
+- Lote 1 = as 40 primeiras entradas a partir de ANDREASI BASSI (inclui as 4 novas da D-059 que caem nesse trecho), conferidas no Crossref, no doi.org e no arXiv.
+- Corrigidas: BALDIVIEZO et al. (2026) — v. 27, n. 5, p. 7667-7679; BONI, SILVA e HELENE (2024) — revista «Concreto & Construções», ano LI, n. 114, DOI acrescentado; CHEN et al. (2025) — preprint do arXiv publicado na *Patterns*, v. 6, n. 6, 101260 (cita-se a versão publicada; citação no texto inalterada); DE SCHEPPER et al. (2014) — título «…completely recyclable concrete» e p. 6010-6027; DERSIMONIAN e LAIRD (1986) e EGGER et al. (1997) — DOI acrescentado.
+- Conformes no Crossref: BURNHAM e ANDERSON (2004), CAO et al. (2020), CHEUNG (2014), CHIPPAGIRI et al. (2023), CORDOBA e IRASSAR (2023), DAMINELI et al. (2010), DI SUMMA et al. (2023), EKVALL e WEIDEMA (2004), BACKES et al. (2023). DOIs da Publications Office da UE resolvem (ANDREASI BASSI 2023, CRIPPA 2025, ILCD 2010). Normas, leis e documentos sem DOI conferidos só no formato.
+- Achado para o próximo lote: «XI, F. et al.» está fora da ordem alfabética (entre VIECHTBAUER e VISINTIN).
+- **Próximo lote começa em:** EUROPEAN UNION. Directive (EU) 2024/1275 (41.ª entrada a partir de ANDREASI BASSI).
+- Scripts (guardados nos arquivos do projeto, `dissertacao/scripts_tarefa_agendada/`, porque o PR desta tarefa só pode levar o registro e a matriz): `aplicar_D056_D059.py` (20 comentários, ids 649–668) e `aplicar_D060_referencias_lote1.py` (7 comentários, ids 669–675); validador da skill docx sem erro; tabelas 28, imagens 31, campos SEQ 52 iguais; texto aceito = texto visível antes de aceitar. Aceitas logo a seguir (regra da Kiê de 07/12), comentários mantidos (106 no total).
+- Backups: `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_backup_2026-12-10_0652_antes_D056.docx` e `…_0654_antes_D060.docx`.
+
+md5 da v21 ao fim da execução: 292e622693aaa89f06aa8c70a0fcaadf
+
+## Execução agendada «Edições contínuas da dissertação» — 2026-12-10 (quinta-feira, primeira na nuvem)
+
+Último commit processado: 5453d34b3ba96284deb9c9a9b9883c214fa90b96
+
+- md5 da v21 no início = 146c6129… (igual ao fim da D-055): ninguém gravou a v21 desde 09/12. Nenhum .docx novo em `uploads/`. Arquivo íntegro (52 campos SEQ, ficha catalográfica, 79 comentários, nenhuma revisão aberta).
+- Commits desde e922b04: F77-b e D-045 (#394, #395), D-046 a D-055 (#396–#399, #405), fecho do tópico Metanálise e F78 (#401–#403: QA da BAYKARA, números inalterados), forest por ligante no painel (#400) e figuras para slides (#404). Nenhum muda número da dissertação.
+
+### Relatório da execução de 2026-12-10
+1. **Conformidade (auditoria completa, agora na v21):** 25 conformes, 0 divergentes, 0 ausentes, 0 sem respaldo, 2 em aberto no repositório (#12 B1–B4/B7 «por confirmar»; #14 I² multinível sem decisão). Mudou desde 07/12: 9 elementos passaram a conformes (#3, #6, #11, #13, #18, #22, #23, #24, #25) e entraram #26 (painel do A4) e #27 (F78).
+2. **Aplicado:** D-056 (3.1.8, modelo e Análise estatística), D-057 (3.2, transporte até a obra), D-058 (3.1.5 e Lista de Abreviaturas), D-059 (3.1.1, hierarquia da idade, famílias, 4.x ACV paramétrica, Etapa 3 e Referências), D-060 (Referências, lote 1).
+3. **Em `TAREFAS_DISSERTACAO.md` como «aplicado, aguarda OK da Kiê»:** F75/F76, S-07, #1122/#1301 (lote 1), S-17 (item e), #0439 (só USGS).
+4. **Commits e PR:** ver o PR desta execução (só este registro e a matriz).
+5. **Repositório desde a última execução:** ver acima.
+6. **Possíveis problemas no repositório:** os mesmos de 07/12 — (a) B1–B4, B5–B7 ainda «[IMPLEMENTAÇÃO — por confirmar]» no DECISOES; (b) `CRITERIOS_E_NUANCES_RSL.md` (Etapa 2) ainda fala em «todas as unidades aceites» e em conversão cubo/cilindro; (c) I² multinível em `funcoes_modelo.R` sem decisão registrada.
+7. **Bloqueado:** D-043 (leva corrigida de figuras); #1970 (DOI Zenodo); PDFs das normas na pasta 01_REFERÊNCIAS (S-07, da Kiê); ficha catalográfica (#1944, gerador da PUC, da Kiê); S-16 (Apêndice III vazio) e S-17 b–d dependem de decisão da Kiê.
+8. **Perguntas abertas:** (1) B1–B4 e B7 podem ser marcadas como fechadas no DECISOES, já que o texto aprovado as descreve?; (2) idem para o I² multinível; (3) Apêndice III (bibliometria) — preencher ou tirar? (S-16); (4) item 26 do PRISMA (conflito de interesses) e número de revisores (S-17 b–c); (5) manter o parágrafo das nove variáveis junto do novo (D-058) ou reescrever?; (6) PDFs das 6 normas da D-059 na pasta ou aceitar sem PDF?
