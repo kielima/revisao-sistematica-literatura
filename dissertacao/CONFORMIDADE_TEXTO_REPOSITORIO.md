@@ -8,6 +8,7 @@ ultima_atualizacao: 2026-12-10
 
 # Matriz de conformidade — texto × repositório
 
+- **Última verificação:** 2026-12-13 (parcial: nenhum commit novo de metanálise desde 10/12; v21 md5 `12e4734b…` depois da D-062, só Referências).
 - **Última auditoria completa:** 2026-12-10 (primeira execução na nuvem, sobre a v21). A anterior, de 2026-12-07, foi feita na v20 do PC.
 - **Repositório:** `origin/main` em `5453d34` (D-055, 09/12/2026).
 - **Texto auditado:** `/mnt/project-files/dissertacao/DISSERTAÇÃO_KIÊ_v21.docx` (versão oficial, D-044), md5 `146c6129…` no início da execução de 10/12/2026 e `292e6226…` depois da D-056 a D-060. Sem alterações controladas abertas; lida em texto (pandoc). Os «§NNN» das linhas antigas são índices da v20 e ficam só como histórico; as linhas novas citam a seção.
