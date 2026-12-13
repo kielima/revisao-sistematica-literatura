@@ -362,3 +362,12 @@ md5 da v21 ao fim da execução: 12e4734b088a27f7e5ed24f3f1247a54
 6. **Possíveis problemas no repositório:** os mesmos de 10/12 (B1–B7 «por confirmar» no DECISOES; Etapa 2 de `CRITERIOS_E_NUANCES_RSL.md` com «todas as unidades aceites» e conversão cubo/cilindro; I² multinível sem decisão).
 7. **Bloqueado:** D-043 (leva corrigida de figuras); #1970 (DOI Zenodo); PDFs das normas (S-07); S-16 e S-17 b–d (decisão da Kiê); S-02 (PDF de Heath e Mann).
 8. **Perguntas abertas:** (1) B1–B4 e B7 podem ser marcadas como fechadas no DECISOES?; (2) idem para o I² multinível; (3) Apêndice III — preencher ou tirar? (S-16); (4) item 26 do PRISMA e número de revisores (S-17 b–c); (5) parágrafo das nove variáveis (D-058); (6) PDFs das 6 normas da D-059; (7) Gutiérrez → Sagastume Gutiérrez?; (8) grafia do título (Eco-eficiência/Meta-análise × ecoeficiência/metanálise, D-061).
+
+## D-063 — Gutiérrez → Sagastume Gutiérrez (#1301) — aplicado e aceito (2026-12-13)
+- Decisão da Kiê (13/12/2026, resposta à pergunta da rodada das 6h53): pela NBR 6023, o sobrenome composto do primeiro autor entra inteiro (Crossref: «Alexis Sagastume Gutiérrez», 10.1016/j.jclepro.2017.09.007).
+- Citação no texto (seção da unidade funcional): «(Gutiérrez et al., 2017; …)» → «(Sagastume Gutiérrez et al., 2017; …)». É a única citação dessa obra.
+- Referências: «GUTIÉRREZ, A. et al.» → «SAGASTUME GUTIÉRREZ, A. et al.», movida para antes de SAMEER. O comentário da D-062 seguiu com a entrada.
+- Script `/mnt/project-files/dissertacao/scripts_tarefa_agendada/aplicar_D063_sagastume.py` (2 comentários, ids 687–688). Validador sem erro; tabelas, imagens e SEQ iguais; diff de texto só nesses dois parágrafos. Revisões aceitas logo a seguir (regra de 07/12); 119 comentários.
+- Backup: `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_backup_2026-12-13_1057_antes_D063.docx` (md5 12e4734b…).
+
+md5 da v21 ao fim da execução: 527b4886299bf791fc6b6a2e3d8dec40
