@@ -397,3 +397,11 @@ md5 da v21 ao fim da execução: 527b4886299bf791fc6b6a2e3d8dec40
 - **Fica com a Kiê:** #1092/#1120 (traduções): Gráfico 3 (Groenlândia, IMBIE) tem rótulos em inglês; Figura 10 (nuvem de palavras do VOSviewer) tem os termos em inglês — sugestão: manter e dizer na Fonte que estão no idioma dos artigos. Sumário e listas: «Atualizar índice inteiro» no Word. A Figura 11 (fluxograma PRISMA) ainda é a da cascata antiga (#1336).
 
 md5 da v21 ao fim da execução: 7d4fd685e473d67d5864e42e88f8e135
+
+## D-067 — Ano do TERÁN-CUADRADO: 2026 (#1301) — aplicado e aceito (2026-12-13)
+- Decisão da Kiê (13/12/2026, por voz): «Coloca o ano do fascículo.» O artigo saiu online em 2024 e o fascículo (Materials Today: Proceedings, v. 133, p. 1979-1985) é de 2026.
+- 4 ocorrências mudaram de 2024 para 2026: a entrada nas Referências e as 3 citações (seção 3.1.x da unidade funcional «Terán-Cuadrado et al. (2026), em análise de colunas»; seção da UF na Metodologia «(Panesar et al., 2017; Terán-Cuadrado et al., 2026)»; Discussão «Terán-Cuadrado et al. (2026) mostraram»). O «2024» do DOI (matpr.2024.04.079) fica.
+- Script `/mnt/project-files/dissertacao/scripts_tarefa_agendada/aplicar_D067_teran_2026.py` (comentários 718–721). Revisões aceitas; tabelas 28, imagens 31, SEQ 52, 0 revisões abertas, 152 comentários com âncoras completas; diff de texto só nesses 4 parágrafos.
+- Backup: `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_backup_2026-12-13_1950_antes_D067.docx` (md5 7d4fd685…).
+
+md5 da v21 ao fim da execução: b362714129680aa11ae4732716220308
