@@ -333,3 +333,32 @@ md5 da v21 ao fim da execução: 292e622693aaa89f06aa8c70a0fcaadf
 - Script `dissertacao/scripts/aplicar_D061_numeracao_ficha.py <pasta> 139` (2 comentários do Claude, ids 676–677; revisões aceites logo a seguir pela regra de 07/12, comentários mantidos). Diff de texto: só as linhas acima. PDF do LibreOffice: 139 páginas, ficha inteira visível na p. 5.
 - Backup: `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_backup_2026-12-12_1950_antes_D061.docx` (md5 292e6226…). md5 da v21 depois: 371d0f9793b7ca05d38a5963284504a0.
 - **Por decidir (Kiê):** o título usa «Eco-eficiência» e «Meta-análise», e o corpo usa «ecoeficiência» e «metanálise» (grafia do VOLP). A ficha repete o título da folha de rosto; se o título mudar, mudar nos três lugares (capa, folha de rosto, ficha). O checklist PRISMA-P 2015 do Apêndice I é uma tabela sem legenda «Tabela n».
+
+## D-062 — Verificação de referências, lote 2 (#1122/#1301) — aplicado e aceito (2026-12-13)
+- Lote 2 = as 40 entradas de EUROPEAN UNION (Diretiva 2024/1275) a JUENGER (2025), conferidas no Crossref e no doi.org.
+- Corrigidas: FAN et al. (2025) — v. 343, 121029; FORSTER et al. (2021) — título sem vírgula antes de «and»; FURBERG, ARVIDSSON e MOLANDER (2021) — n. 3, p. 718-730 (era 718–735; ano 2021 mantido, como na citação); GALLI e SURANENI (2025) — n. 9, 310; GRANT e BOOTH (2009) e HIGGINS e THOMPSON (2002) — DOI acrescentado; IPCC (2023b) — «Chapter 11: Industry», Cambridge University Press, p. 1161-1244.
+- Ordem alfabética: XI, F. (2016) saiu de entre VIECHTBAUER e VISINTIN e passou para antes de XI, Zhiheng (achado do lote 1).
+- Só comentário (sem mudança): GUTIÉRREZ et al. (2017) — o primeiro autor no Crossref é «Sagastume Gutiérrez»; pela NBR 6023 a entrada seria SAGASTUME GUTIÉRREZ, com citação e ordem mudando juntas. Fica para a Kiê decidir.
+- Conformes no Crossref: FELIX e POSSAN (2018), FERREIRA e PATINO (2015), FINNVEDEN et al. (2009), GLANZ et al. (2023), HABERT et al. (2012 e 2020), HAMAD et al. (2021), IGE et al. (2021), IPCC (2023a), JAYASINGHE et al. (2021), JOACHIM e OETTEL (2024). DOI do FHWA (2022a) resolve. HEATH e MANN (2012): o Crossref não dá páginas (S-02 continua com a Kiê). Relatórios, manuais e páginas da FHWA, fib, GCCA, SIDAC, Cochrane e ACI sem DOI conferidos só no formato.
+- **Próximo lote começa em:** KABLE, A.; PICH, J.; MASLIN-PROTHERO, S. (2012).
+- Script: `/mnt/project-files/dissertacao/scripts_tarefa_agendada/aplicar_D062_referencias_lote2.py` (9 comentários, ids 678–686). Validador da skill docx sem erro; tabelas 28, imagens 31, campos SEQ 52 iguais; diff de texto só nas 8 entradas acima; PDF do LibreOffice com 139 páginas. Revisões aceitas logo a seguir (regra da Kiê de 07/12), comentários mantidos (117 no total).
+- Backup: `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_backup_2026-12-13_0652_antes_D062.docx` (md5 371d0f97…).
+
+md5 da v21 ao fim da execução: 12e4734b088a27f7e5ed24f3f1247a54
+
+## Execução agendada «Edições contínuas da dissertação» — 2026-12-13 (domingo)
+
+Último commit processado: b33ad417ce797d8490b3ba16563c0f065e2f3f8b
+
+- md5 da v21 no início = 371d0f97… (igual ao fim da D-061): ninguém gravou a v21 desde 12/12. Nenhum .docx novo em `uploads/`. Arquivo íntegro (52 campos SEQ, ficha catalográfica, 108 comentários, nenhuma revisão aberta).
+- Commits desde 5453d34: só #406 (registro da execução de 10/12) e #407 (D-061). Nenhum mexe em código, dados ou decisões da metanálise.
+
+### Relatório da execução de 2026-12-13
+1. **Conformidade (auditoria parcial; a completa de 10/12 tem 3 dias):** sem commits novos de metanálise, nada a reauditar. Continua 25 conformes, 0 divergentes, 0 ausentes, 0 sem respaldo, 2 em aberto (#12 B1–B4/B7; #14 I² multinível).
+2. **Aplicado:** D-062 (Referências, lote 2, e ordem de XI, F.).
+3. **Em `TAREFAS_DISSERTACAO.md` como «aplicado, aguarda OK da Kiê»:** #1122 e #1301 (lote 2).
+4. **Commits e PR:** ver o PR desta execução (só este registro e a matriz).
+5. **Repositório desde a última execução:** ver acima.
+6. **Possíveis problemas no repositório:** os mesmos de 10/12 (B1–B7 «por confirmar» no DECISOES; Etapa 2 de `CRITERIOS_E_NUANCES_RSL.md` com «todas as unidades aceites» e conversão cubo/cilindro; I² multinível sem decisão).
+7. **Bloqueado:** D-043 (leva corrigida de figuras); #1970 (DOI Zenodo); PDFs das normas (S-07); S-16 e S-17 b–d (decisão da Kiê); S-02 (PDF de Heath e Mann).
+8. **Perguntas abertas:** (1) B1–B4 e B7 podem ser marcadas como fechadas no DECISOES?; (2) idem para o I² multinível; (3) Apêndice III — preencher ou tirar? (S-16); (4) item 26 do PRISMA e número de revisores (S-17 b–c); (5) parágrafo das nove variáveis (D-058); (6) PDFs das 6 normas da D-059; (7) Gutiérrez → Sagastume Gutiérrez?; (8) grafia do título (Eco-eficiência/Meta-análise × ecoeficiência/metanálise, D-061).
