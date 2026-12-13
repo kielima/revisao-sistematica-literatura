@@ -371,3 +371,29 @@ md5 da v21 ao fim da execução: 12e4734b088a27f7e5ed24f3f1247a54
 - Backup: `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_backup_2026-12-13_1057_antes_D063.docx` (md5 12e4734b…).
 
 md5 da v21 ao fim da execução: 527b4886299bf791fc6b6a2e3d8dec40
+
+## D-064 — Correções da banca: lacuna na Discussão e na Conclusão (#1110), Estrutura do Trabalho (#1941), banco de dados (#1928 b), citações × referências (#1123) — aplicado e aceito (2026-12-13)
+- Pedido da Kiê (13/12/2026, via coordenador): conferir as correções da banca (#0678 e filhas) e aplicar direto na v21 o que faltava; também #1941 e #1928. Limites: o título não muda; a 5.2, as Tabelas 21/22 e o pilar dos 79 % ficam até a S-39; a teoria de ACV fica (S-38).
+- Estado conferido no Supabase/TAREFAS: das 41 correções da banca, 36 já estavam fechadas (ago.–nov.). Abertas: #1092 e #1120 (traduções, a Kiê faz), #1110, #1122, #1123.
+- **#1110:** parágrafo novo logo depois do título da DISCUSSÃO, que retoma a lacuna da seção 1.3 (falta de métrica única que integre resistência, durabilidade e emissões) e diz como o ci e o cit a respondem (1.498 pares de 398 estudos); parágrafo novo depois do 1.º parágrafo da CONCLUSÃO dizendo que a lacuna foi respondida para resistência e emissões e fica em parte aberta para a durabilidade (vida útil quase sempre premissa).
+- **#1941 (S-38):** Estrutura do Trabalho reescrita para os capítulos finais: Cap. 3 com os fundamentos de ACV usados na harmonização (UF, fronteira, alocação); Cap. 5 com sensibilidade, moderadores (ligante, reciclado, região), cit e viés de publicação (comentário: a 5.2 fica até a S-39); Cap. 6 interpreta os resultados à luz da lacuna; Cap. 8 cita o artigo de metanálise em preparação; Publicações sem expectativa da qualificação. O corpo já não tinha «Próximos passos» nem Gantt; o sumário e as listas só mudam no Word («Atualizar índice inteiro», #1944).
+- **#1928:** (a) a justificativa da metanálise já estava na 3.1.8; (c) data das buscas mantida em 15/04/2025 (Kiê, 22/11); (b) acrescentado ao parágrafo da Tabela 8 que os resultados do banco estão no Capítulo 5.
+- **#1086 (resto):** «dos dois eixos» → «dos três eixos».
+- **#1123:** conferência completa citações × referências: «(Kable, Pich e Maslin-Prothero, 2012» → «(Kable; Pich; Maslin-Prothero, 2012»; «RILEM (Toulouse, 2024)» → «RILEM, em Toulouse, em 2024»; entrada MME/CBCS com as siglas; WILLE et al. (2012, Materials and Structures) retirada por não ser citada. Remissões internas (seções 3.1.4–3.1.8, 5.1.1–5.1.2, capítulos) e letras de ano (ABNT, ACI, FHWA, FIB, IPCC) conferidas: coerentes.
+- Script `/mnt/project-files/dissertacao/scripts_tarefa_agendada/aplicar_D064_banca.py` (comentários 688–701). Revisões aceitas (regra de 07/12), comentários mantidos.
+- Backup: `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_backup_2026-12-13_1730_antes_D064.docx` (md5 527b4886…).
+
+## D-065 — Verificação de referências, lote 3 (#1122/#1301) — aplicado e aceito (2026-12-13)
+- Entradas de KABLE ao fim conferidas no Crossref. Corrigidas: KITCHENHAM (relatório técnico EBSE-2007-01, Keele/Durham); LOPES («DOI:» antes do endereço); MARVILA, VIECHTBAUER, WANG D. e YU (DOI); NAKAGAWA, PANESAR e XI (número do fascículo); TERÁN-CUADRADO (título do Crossref, v. 133, p. 1979-1985; ano 2024 mantido, o fascículo saiu em 2026 — por confirmar pela Kiê); MORA passou para antes de MOUTIK. Só comentário: MARINKOVIĆ 2023 (paginação da versão antecipada, usada nas citações) e PNUMA/GlobalABC 2024 (título no Crossref começa por «2023»).
+- Conformes sem mudança: KABLE, KALOTA, KANG, KHOZIN, KONSTANTOPOULOS, KRAVANJA, LARSEN, MARINKOVIĆ 2021, MOUTIK, PAGE, RAI, RIPPLE, SAGASTUME GUTIÉRREZ, SAMEER, SCRIVENER, SOHAIL, TAYEH, THE IMBIE TEAM, USGS, VAN ECK, VISINTIN, WANG R.
+- Script `aplicar_D065_referencias_lote3.py` (comentários 702–714). Revisões aceitas.
+
+## D-066 — Ordem alfabética do início das Referências (#1122/#1301) — aplicado e aceito (2026-12-13)
+- Início da lista (ABBAS a ALSALMAN) conferido no Crossref: conforme. ANDREASI BASSI (DOI da EU Publications) não está no Crossref; o lote 1 já o tinha conferido em doi.org.
+- ASSINK e ABCP (estavam entre ABDAL e AÏTCIN) → depois de ANDREASI BASSI; ABNT NBR ISO 14040 e 14044 (2009a/b) → fim das entradas da ABNT, depois da NBR 8953; ACI 318-19 → depois do ACI 130R-19.
+- Script `aplicar_D066_ordem_referencias.py` (comentários 715–717). Revisões aceitas.
+- Validação final (D-064 a D-066): tabelas 28, imagens 31, campos SEQ 52, 0 revisões abertas, 148 comentários com âncoras completas; diff de texto só nos trechos acima; python-docx abre; PDF do LibreOffice com 140 páginas (eram 139).
+- Backup antes da D-066: `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_backup_2026-12-13_1945_antes_D066.docx` (md5 5ae095db…).
+- **Fica com a Kiê:** #1092/#1120 (traduções): Gráfico 3 (Groenlândia, IMBIE) tem rótulos em inglês; Figura 10 (nuvem de palavras do VOSviewer) tem os termos em inglês — sugestão: manter e dizer na Fonte que estão no idioma dos artigos. Sumário e listas: «Atualizar índice inteiro» no Word. A Figura 11 (fluxograma PRISMA) ainda é a da cascata antiga (#1336).
+
+md5 da v21 ao fim da execução: 7d4fd685e473d67d5864e42e88f8e135
