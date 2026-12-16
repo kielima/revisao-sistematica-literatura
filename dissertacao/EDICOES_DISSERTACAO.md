@@ -405,3 +405,33 @@ md5 da v21 ao fim da execução: 7d4fd685e473d67d5864e42e88f8e135
 - Backup: `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_backup_2026-12-13_1950_antes_D067.docx` (md5 7d4fd685…).
 
 md5 da v21 ao fim da execução: b362714129680aa11ae4732716220308
+
+## D-068 — Apêndice III (Bibliometria) preenchido (S-16) — aplicado e aceito (2026-12-16)
+- Decisão da Kiê (11/12/2026): «o Apêndice III fica e vai ser preenchido». O marcador «Descrever a bibliometria das referências explicar as diferenças dela para a RSL. INSERIR O GRÁFICO DA BIBLIOMETRIA AQUI.» foi lido como: indicadores bibliométricos dos 466 artigos incluídos e a diferença entre bibliometria e RSL (comentário no Word pede à Kiê que avise se a ideia era a bibliometria das referências da própria dissertação).
+- Texto novo (6 parágrafos): bibliometria × RSL (e a análise exploratória de termos no VOSviewer, Figura 10, anterior à triagem); artigos por ano (2012–2025; 287 = 61,6% de 2022 em diante; 2025 só até 15/04); tipos de documento (361 artigos de periódico, 24 de congresso, 6 revisões, 23 teses/dissertações da BDTD, 52 sem tipo na base); 131 periódicos e anais, cinco com 188 artigos (40%); 59 países, cinco com 202 (43%), Brasil 36 dos quais 23 da BDTD; 560 citações entre incluídos, 188 citados, 122 isolados; mais citados no conjunto Celik et al. (2015) 32, Teh et al. (2017) 21, Marinković et al. (2017) 17; Crossref (444 com DOI, mediana 19): Maddalena, Roberts e Hamilton (2018) 515, Celik 429, Teh 350.
+- **Tabela 24** (artigos por ano e acumulado), legenda com campo SEQ (copiada da Tabela 23). Não entrou gráfico novo: as figuras só podem vir da página (`metanalise/figuras_pagina/`) e as duas bibliométricas que ela exporta já são os Gráficos 12 e 13 (comentário no Word).
+- Referências novas, conferidas no Crossref: CELIK et al. (2015), MADDALENA, ROBERTS e HAMILTON (2018), MARINKOVIĆ et al. (2017), TEH et al. (2017) — artigos do corpus (linhas 3055, 3372, 3363, 3360 de `articles_final.xlsx`).
+- 7.2 Trabalhos futuros: «…e os grupos de pesquisa da área» + «; uma primeira descrição bibliométrica do conjunto está no Apêndice III».
+- Fonte dos números: `articles_final.xlsx` (status Elegível), `lotes_paises/crossref.json` e `ligacoes_extra.csv`, regra de `metanalise-export-mapa.py` (commit e63b123).
+- Scripts: `/mnt/project-files/dissertacao/scripts_tarefa_agendada/aplicar_D068_apendice3.py` (comentários 722–729) e `aceitar_D068.py` (aceita só as revisões do Claude com a data da D-068). Validador da skill docx sem erro (antes e depois de aceitar); texto aceito = texto com revisões aceitas no pandoc; tabelas 28 → 29, SEQ 52 → 53, imagens iguais, 0 revisões abertas, 160 comentários com âncoras completas; python-docx abre; PDF do LibreOffice com 142 páginas (eram 140), Apêndice III nas p. 141–142.
+- Backup: `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_backup_2026-12-16_0745_antes_D068.docx` (md5 b3627141…).
+
+md5 da v21 ao fim da execução: 41b467bfefa9efa40064cec38bff7494
+
+## Execução agendada «Edições contínuas da dissertação» — 2026-12-16 (quarta-feira)
+
+Último commit processado: e63b123afbfffb7704817cd0a3864f34d484fb89
+
+- md5 da v21 no início = b3627141… (igual ao fim da D-067): ninguém gravou a v21 desde 13/12. Nenhum .docx novo em `uploads/`. Arquivo íntegro (52 campos SEQ, ficha catalográfica, 152 comentários, nenhuma revisão aberta).
+- Commits desde b33ad41: só #408–#411 (registros das D-062 a D-067). Nenhum mexe em código, dados ou decisões da metanálise.
+- Fato novo na lista de tarefas (13/12): a ACV própria saiu da dissertação (S-38) e a origem dos resultados da 5.2 está sob investigação (S-39). O plano ajustado da S-38 espera o sim da Kiê no tópico «Tirar a ACV da dissertação»; por isso esta execução não mexeu nas partes de ACV.
+
+### Relatório da execução de 2026-12-16
+1. **Conformidade (auditoria parcial; a completa de 10/12 tem 6 dias):** 26 conformes, 0 divergentes, 0 ausentes, 0 sem respaldo, 2 em aberto (#12 B1–B4/B7; #14 I² multinível). Novo: #28 (bibliometria, D-068).
+2. **Aplicado:** D-068 (Apêndice III inteiro, Tabela 24, 4 referências, remissão na 7.2).
+3. **Em `TAREFAS_DISSERTACAO.md` como «aplicado, aguarda OK da Kiê»:** S-16.
+4. **Commits e PR:** ver o PR desta execução (só este registro e a matriz).
+5. **Repositório desde a última execução:** só registros da dissertação.
+6. **Possíveis problemas no repositório:** os mesmos de 10/12 (B1–B7 «por confirmar» no DECISOES; Etapa 2 de `CRITERIOS_E_NUANCES_RSL.md` com «todas as unidades aceites» e conversão cubo/cilindro; I² multinível sem decisão).
+7. **Bloqueado:** S-38 (plano ajustado à espera do sim da Kiê) e S-39 (investigação ainda «a fazer», ninguém começou; a 5.2 fica no Word até ela); D-043 (leva corrigida de figuras); #1970 (DOI Zenodo, só no fim); PDFs das normas (S-07); S-17 b–d e S-12 (decisão da Kiê); S-02 (PDF de Heath e Mann). Nota: as listas de tabelas, figuras e gráficos continuam com o conteúdo antigo em cache (ex.: «Gráfico 9 – Cronograma Gantt»); só o Word as refaz («Atualizar o índice inteiro»).
+8. **Perguntas abertas:** (1) o plano ajustado da S-38 pode ser aplicado já, deixando a 5.2 e o pilar de −79% para depois da S-39?; (2) B1–B4 e B7 podem ser marcadas como fechadas no DECISOES?; (3) idem para o I² multinível; (4) item 26 do PRISMA e número de revisores (S-17 b–c); (5) parágrafo das nove variáveis (D-058); (6) PDFs das 6 normas da D-059; (7) grafia do título (Eco-eficiência/Meta-análise × ecoeficiência/metanálise, D-061); (8) o Apêndice III deve tratar do corpus da RSL (como ficou) ou das referências da própria dissertação?

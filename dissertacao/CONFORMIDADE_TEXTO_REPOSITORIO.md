@@ -3,16 +3,18 @@ titulo: Matriz de conformidade — texto da dissertação × repositório da met
 descricao: Uma linha por elemento metodológico; o que o repositório faz, o que a dissertação diz, status e ação. Mantida pela tarefa agendada «texto-dissertao».
 tags: [academico-e-pesquisa, dissertacao, auditoria, meta-analise]
 status: em-andamento
-ultima_atualizacao: 2026-12-10
+ultima_atualizacao: 2026-12-16
 ---
 
 # Matriz de conformidade — texto × repositório
 
-- **Última verificação:** 2026-12-13 (parcial: nenhum commit novo de metanálise desde 10/12; v21 md5 `527b4886…` depois da D-062 e D-063, só Referências e uma citação).
+- **Última verificação:** 2026-12-16 (parcial: nenhum commit novo de metanálise desde 10/12, só registros da dissertação #408–#411; v21 md5 `b3627141…` no início e `41b467bf…` depois da D-068). Entrou o elemento #28 (bibliometria do corpus, Apêndice III).
 - **Última auditoria completa:** 2026-12-10 (primeira execução na nuvem, sobre a v21). A anterior, de 2026-12-07, foi feita na v20 do PC.
-- **Repositório:** `origin/main` em `5453d34` (D-055, 09/12/2026).
+- **Repositório:** `origin/main` em `e63b123` (D-067, 13/12/2026); a metanálise continua como em `5453d34`.
 - **Texto auditado:** `/mnt/project-files/dissertacao/DISSERTAÇÃO_KIÊ_v21.docx` (versão oficial, D-044), md5 `146c6129…` no início da execução de 10/12/2026 e `292e6226…` depois da D-056 a D-060. Sem alterações controladas abertas; lida em texto (pandoc). Os «§NNN» das linhas antigas são índices da v20 e ficam só como histórico; as linhas novas citam a seção.
 - **Status possíveis:** conforme · divergente · ausente no texto · texto sem respaldo no repositório · em aberto no repositório.
+
+**Resumo (2026-12-16):** 26 conformes · 0 divergentes · 0 ausentes no texto · 0 sem respaldo · 2 em aberto no repositório (28 elementos; #12 e #14). Novo: #28 (D-068).
 
 **Resumo (2026-12-10):** 25 conformes · 0 divergentes · 0 ausentes no texto · 0 sem respaldo · 2 em aberto no repositório (27 elementos; #12 e #14). Desde 07/12: #3, #11, #18, #24 resolvidos pelas D-046/D-049 (tópico «Fechar a escrita da v21»); #6, #13, #22, #23, #25 pelas D-056 a D-059 desta execução; #26 e #27 novos.
 
@@ -47,3 +49,4 @@ ultima_atualizacao: 2026-12-10
 | 25 | Referências das normas e fontes do Método | USGS 2025, EN 1992-1-1, ACI 318, EN 206, EHE-08, NBR 8953, EN 15804 | Citações (CEN, 2004/2019/2021), (ACI, 2019c), (ESPAÑA, 2008), (ABNT, 2015), (USGS, 2025, p. 99) e 7 entradas novas nas Referências | conforme | D-059 (10/12). Edições conferidas em catálogos oficiais (CEN/BSI/NSAI, BOE, ABNT) e no PDF do USGS; sem PDF na pasta 01_REFERÊNCIAS (fica para a Kiê, S-07) | 2026-12-10 |
 | 26 | Painel do A4 (F75/F76) | superfície por volume da obra × distância e filtros por família/ligante no painel; sem mudança de números (`TAREFAS_DISSERTACAO.md` secção 0) | 3.2 Normalização: frase no fim do parágrafo do transporte até a obra | conforme | D-057 (10/12) | 2026-12-10 |
 | 27 | QA da BAYKARA (F78) | QA 1 → 0,5 e alerta no CO₂ de BAYKARA/RABIE; estrato e números inalterados (bc3b54d, 3044695) | nada a dizer no texto (o estudo não é citado nominalmente; números congelados) | conforme | nenhuma | 2026-12-10 |
+| 28 | Bibliometria do corpus (Apêndice III) | 466 Elegíveis em `articles_final.xlsx` (year, document_type, journal, source, pais_correspondencia); citações entre incluídos por `metanalise-export-mapa.py:71-104` (crossref.json + ligacoes_extra.csv) = 560 ligações; `is_referenced_by_count` em `lotes_paises/crossref.json` (e63b123) | Apêndice III: bibliometria × RSL, Tabela 24 (ano), tipos, 131 veículos, 59 países, 560 citações internas, mais citados; 7.2 remete ao apêndice | conforme | D-068 (16/12) | 2026-12-16 |
