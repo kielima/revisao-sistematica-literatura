@@ -496,3 +496,13 @@ md5 da v21 ao fim da execução: 3066f53708df33ad95f073bb5f1fe858
 - Backup: `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_backup_2026-12-19_2226_antes_D072.docx` (md5 3066f537…).
 
 md5 da v21 ao fim da execução: 9da933cfaa9901a827ae5b034645d43c
+
+## D-073 — Sigla ARCO (NBR 15116:2021) na lista de siglas e no texto (19/12/2026)
+
+- **Pedido:** Kiê, pelo coordenador (19/12/2026): conferir se a lista de siglas tem ARCO; se não, incluir; a primeira ocorrência no texto deve vir por extenso, «agregado reciclado de concreto (ARCO)»; ARCI e ARM só se o texto os usar.
+- **Encontrado:** a lista tinha «ARC – Agregado Reciclado de Concreto», e o texto usava as duas siglas (ARCO uma vez, na frase da D-072; ARC duas vezes, no parágrafo seguinte e em Publicações). A primeira ocorrência (marco regulatório) já estava por extenso: «agregado reciclado de concreto (ARCO)». ARCI e ARM não aparecem no texto (só num comentário da D-072), por isso não entraram na lista.
+- **Alterado (alterações controladas, aceitas):** lista de siglas «ARC –» → «ARCO –» (mesma posição alfabética, entre AICV e ASTM); «o agregado reciclado de concreto (ARC)» → «o ARCO» (sigla já definida no parágrafo anterior); Publicações «(ARC)» → «(ARCO)». Um comentário por mudança.
+- Script: `/mnt/project-files/dissertacao/scripts_tarefa_agendada/aplicar_D073_sigla_arco.py` (`NOACCEPT=1` para validar). Validador sem erro com `--author Claude` e depois; 6 revisões aceitas, 0 abertas; 221 comentários.
+- Backup: `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-19_2240_antes_D073.docx` (md5 9da933cf…).
+
+md5 da v21 ao fim da execução: 6e612cabede2d3101c66d1fc32778079
