@@ -1,6 +1,6 @@
 ---
-titulo: Caderno da PUC (ago/2025) — itens de aulas e palestras
-descricao: Registo histórico de anotações do caderno de ago–out/2025 e onde cada uma está (ou não) no projeto e na dissertação v21
+titulo: Caderno da PUC (ago/2025 a mar/2026) — itens de aulas, palestras e reuniões
+descricao: Registo histórico de anotações do caderno (ago/2025 a mar/2026) e onde cada uma está (ou não) no projeto e na dissertação v21
 tags: [academico-e-pesquisa, historico, dissertacao]
 status: arquivado
 ultima_atualizacao: 2026-12-19
@@ -77,6 +77,36 @@ Conferência feita a 19/12/2026 (texto da v21 e repositório).
 |---|---|---|---|
 | 25 | **Durabilidade = sustentabilidade; vida útil mínima, média e máxima (colocar na dissertação).** Sem marca de feito no caderno. | v21, secção 1.2.4 «Modelagem de vida útil e manutenção»: a NBR 15575-1 exige vida útil de projeto mínima de 50 anos para o sistema estrutural (Tabela 25), e o Anexo C indica os níveis intermediário (mínimo de 63 anos) e superior (mínimo de 75 anos) (Tabela C.5). Na metanálise, o indicador secundário `ci_t` divide o ci pela vida útil, ou seja, põe a durabilidade na conta das emissões (F22/F33/F73 em `metanalise/DECISOES_METANALISE.md`). A frase «durabilidade = sustentabilidade» não aparece escrita assim. | Já está na v21 (níveis mínimo, intermediário e superior). Não virou tarefa. |
 | 26 | **O Eurocode (2010) está sendo usado como referência para o UHPC.** | v21: a francesa NF P 18-710 (AFNOR, 2016) é citada como complemento nacional ao Eurocode 2 para o UHPFRC, e a EN 1992-1-1 (Eurocode 2) está nas referências com a data de 2004. A data «2010» do caderno não bate com nenhuma das duas. Na metanálise, a EN 1990 foi retirada como fonte de vida útil (F73). | Parcial: o papel do Eurocode 2 para o UHPC já está na v21. A data de 2010 fica registada aqui só como anotação do caderno, por conferir. |
+
+## Reunião com a Ana — 10/03/2026
+
+Conferência feita a 19/12/2026 (v21, `dissertacao/TAREFAS_DISSERTACAO.md` e repositório). No caderno, caixas vazias são itens abertos e o que está riscado foi descartado: o item das fibras de polipropileno e o cronograma estão riscados e ficam fora.
+
+| # | Anotação do caderno | Onde está no projeto (19/12/2026) | Situação |
+|---|---|---|---|
+| 27 | Incluir o alto consumo de cimento no parágrafo do UHPC na introdução. | v21, introdução: «apesar de apresentar alto consumo de cimento por m3 o Concreto de Ultra Alto Desempenho (UHPC) adquire relevância…»; e na 1.2 («alta quantidade de cimento»). | Feito na v21. |
+| 28 | Incluir o trade-off da distância da usina do UHPC. | v21: Método do A4 (fatores SIDAC, distâncias de 50 a 300 km como cenário) e Resultados, Tabela 14 (a 100 km o ci sobe 2,5 %, para 10,80; no pior caso, 300 km × 2,5, chega a 12,42). Na 1.2.5, os insumos do UHPC com poucos fornecedores globais e as dificuldades logísticas. | Feito na v21. |
+| 29 | Estrutura: «1, 2, 3, 6, 11», com o 5 a entrar no 3. | A estrutura de março foi substituída pela estrutura final dos capítulos (#1941, D-064, 13/12/2026), que segue a S-38. Não é possível saber a que capítulos os números se referiam. | Registado só como histórico; superado pela estrutura final. |
+| 30 | Saber se vamos ficar só no convencional (concreto de alta resistência, fibras, reciclado). | Decidido: a metanálise não fica só no convencional. As famílias são Convencional (≤ 50 MPa), HPC (50–100 MPa) e UHPC (> 100 MPa), pela NBR 17246-1 (F66/F67, 28/11/2026, `metanalise/DECISOES_METANALISE.md`); reciclado e ligante são campos à parte (F67, F77-b); concreto armado é marca de fronteira. | Decidido (F66/F67). |
+| 31 | Metodologia (1.5): RSL e metanálise + ferramentas. | v21, Capítulo 3 (Metodologia): 3.1 RSL (protocolo, strings, bases, triagem por n8n, extração com o Claude, controle de qualidade, PRISMA) e 3.1.8 Meta-análise. Na v21, a 1.5 é o Objetivo. | Feito na v21 (no Capítulo 3). |
+| 32 | Reduzir mudanças climáticas. | v21, 1.1.1 «Emergência Climática»: cerca de 760 palavras e os Gráficos 1 a 4 (temperatura, emissões de 2024, gelo da Groenlândia, mapa de eventos). Não há registo de que tenha sido reduzida depois de março. | Sem sinal de conclusão → tarefa S-47. |
+| 33 | Banca: Lia Pimentel, Fernanda, Renata Monte; suplente: Betânia; Glaucia (São Carlos); «suplentes». | No projeto só aparecem Lia Pimentel e Renata Monte (avaliadoras da qualificação; S-18; pauta de 16/12/2026: «Confirmar a banca: Lia Pimentel e Renata Monte»). Fernanda, Betânia e Glaucia não aparecem. | Registado aqui pela primeira vez. Composição final por confirmar → tarefa S-48. |
+
+## Disciplina de infraestrutura verde — 10/03/2026
+
+Notas de aula, sem relação com a dissertação. Ficam só como histórico. No projeto há dois trabalhos ligados ao tema: o artigo «Avaliação da infraestrutura verde urbana sob a ótica da regra 3/30/300» (Marini et al., Sustentare & WIPIS 2026; `relatorio_2S2026/LATTES_O_QUE_ATUALIZAR.md`) e o artigo submetido à *Sociedade & Natureza* a 15/10/2026 (S-RS2c). O texto desses artigos não está neste projeto; o projeto só guarda o título do primeiro e a data de submissão do segundo.
+
+| # | Anotação do caderno | Situação |
+|---|---|---|
+| 34 | **Arborização urbana**: Plano Nacional de Arborização Urbana, 30 % do bairro arborizado; regra 3-30-300 (3 árvores visíveis de casa, 30 % de cobertura arbórea no bairro, até 300 m de uma área verde); «3 árvores no terreno»; 2 a 3 páginas sobre o tema na introdução. | Registado aqui pela primeira vez. |
+| 35 | **Estudo de caso**: a APA de Campinas permite urbanização, prevê lotes acima de 1.000 m² e expulsa a população de lá. | Registado aqui pela primeira vez. |
+| 36 | **Infraestrutura verde em formato PICO**: P = comunidades e bairros de baixa renda; I = infraestrutura verde; C = comunidades de baixa renda sem infraestrutura verde; O = gentrificação; C (contexto) = emergência climática. Alternativa: as que tiveram infraestrutura verde e não tiveram gentrificação. | Registado aqui pela primeira vez. |
+| 37 | **Tipologias**: degradação (perda da capacidade de cumprir as funções) × desflorestamento (corte raso); ocupação em áreas inclinadas. | Registado aqui pela primeira vez. |
+| 38 | **Ideia**: usar as edificações para aumentar a área verde e a infiltração é benéfico? → retenção a montante. | Registado aqui pela primeira vez. |
+| 39 | **Triângulo**: CIM (?), gentrificação, autonomia (?), arborização. | Registado aqui pela primeira vez (as interrogações são do caderno). |
+| 40 | **«10 art.»**: quanto mais circular a área, mais se preserva o miolo; quanto mais linear, mais suscetível a perder a função. | Registado aqui pela primeira vez. |
+| 41 | **Itens abertos da disciplina**: focar em Campinas; deixar claro por que evitar a gentrificação; visita em abril. | Registado aqui pela primeira vez. São pendências do trabalho da disciplina ou do artigo, não da dissertação; não entraram na lista da dissertação. |
+| 42 | **Tipos de áreas verdes (12)**: praça, parque, bosque, parque linear, jardim de chuva, APP, UC (unidade de conservação), APA, corredores ecológicos, microfloresta urbana. | Registado aqui pela primeira vez (o caderno lista 10 dos 12). |
 
 ## Fontes consultadas
 
