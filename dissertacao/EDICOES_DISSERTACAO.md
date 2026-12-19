@@ -506,3 +506,14 @@ md5 da v21 ao fim da execução: 9da933cfaa9901a827ae5b034645d43c
 - Backup: `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-19_2240_antes_D073.docx` (md5 9da933cf…).
 
 md5 da v21 ao fim da execução: 6e612cabede2d3101c66d1fc32778079
+
+## D-074 — NBR 15116:2021: subclasses ARCO/ARCI/ARM e referência (19/12/2026)
+
+- **Pedido:** Kiê, pelo coordenador (19/12/2026): usar o texto da norma («/Normas/ABNT NBR 15116, 2021.md» no Dropbox, transcrito pelo Duet e conferido contra o PDF) para fechar os dois comentários da D-072.
+- **Conferido no arquivo:** capa com «Segunda edição, 24.06.2021», 16 páginas, título «Agregados reciclados para uso em argamassas e concretos de cimento Portland — Requisitos e métodos de ensaios». Subclasses: ARCI (3.6), ARCO (3.7) e ARM (3.8), p. 2; usos na seção 5.2, p. 8–9.
+- **Alterado (alterações controladas, aceitas):** os Tipos A, B e C (da edição de 2004) foram trocados pelas três subclasses definidas por extenso, com sigla, na primeira ocorrência (ABNT, 2021, p. 2). A frase seguinte passa a usar «o ARCO», e o uso não estrutural passa a citar as três subclasses (até 100% da massa de agregados naturais, p. 9). Na referência, o subtítulo de 2004 foi trocado pelo título de 2021 e foi acrescentado «2. ed.» (NBR 6023). Na lista de siglas entraram ARCI e ARM, em ordem alfabética, porque o texto passou a usá-las. Os dois comentários da D-072 ficaram marcados como resolvidos.
+- **Observação:** a frase cita «ABNT NBR 6118:2014» porque é a edição datada pela NBR 15116; a lista de referências tem a NBR 6118 de 2023. Não foi alterado.
+- Script: `/mnt/project-files/dissertacao/scripts_tarefa_agendada/aplicar_D074_nbr15116_texto.py` (`NOACCEPT=1` para validar). Validador sem erro com `--author Claude` e depois; 12 revisões aceitas, 0 abertas; python-docx abre.
+- Backup: `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-19_2255_antes_D074.docx` (md5 6e612cab…).
+
+md5 da v21 ao fim da execução: 590b6eba45cca33375b4529ca1cd5cb6
