@@ -37,11 +37,13 @@ Conferência feita a 19/12/2026, pelo mesmo método (texto da v21 e repositório
 | 13 | **Propriedades** (26/08): compressão, tração, módulo de elasticidade (volta ao normal), ductilidade (deforma e não volta; qualitativa), tenacidade (quantitativa), custo e moldabilidade. | v21: compressão e tração definem o UHPC (NBR 17246-1); o módulo de elasticidade aparece no HPC (Marvila et al., 2021); «dúctil à tração» na definição do UHPC; tenacidade uma vez (orientação das fibras); custo do UHPC tratado; «moldável» é critério da Etapa 1 da RSL. As definições do caderno (elástico × dúctil, qualitativa × quantitativa) não aparecem. | Parcial. As definições registadas aqui pela primeira vez. |
 | 14 | **09/09/2025**: projetistas e tecnologistas (profissão nova); fibras históricas: amianto, fibras vegetais, pelos de animais, palha, joão-de-barro. | v21: «projetistas» aparece só sobre a falta de normas do UHPC; «tecnologista» não aparece. As fibras históricas também não (na v21 só há fibras de aço). No repositório, o amianto só surge como resíduo de telha de cimento-amianto num artigo (linha 2790), não como fibra histórica. Na RSL, a regra C6 trata fibras naturais (sisal, juta etc.) e terra/palha como materiais. | Registado aqui pela primeira vez. |
 
-### Pendências que o próprio caderno anotou (por decidir, não entram na dissertação sem a Kiê)
+### Pendências que o próprio caderno anotou (em aberto)
 
-- Química da produção do aço e da corrosão (item 8).
-- Resistência do UHPC ao fogo (item 9).
-- Secção sobre empacotamento de partículas (item 11).
+A Kiê, a 19/12/2026: «Como eu não lembro, deixe como tarefa pendente pra fazer. Considere em aberto ainda.» Conferido no mesmo dia que nenhuma existe ainda no repositório nem na v21; entraram na lista de tarefas da dissertação (`dissertacao/TAREFAS_DISSERTACAO.md`, nos arquivos do projeto):
+
+- S-40: química da produção do aço e da corrosão (item 8).
+- S-41: resistência do UHPC ao fogo (item 9).
+- S-42: secção sobre empacotamento de partículas, que antes ficava no Obsidian (item 11).
 
 ## Fontes consultadas
 
