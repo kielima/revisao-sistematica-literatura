@@ -487,3 +487,12 @@ md5 da v21 ao fim da execução: 26f0cc590c2684741c65ac82bf938d43
 - Backup: `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_backup_2026-12-19_1346_antes_D071.docx` (md5 26f0cc59…).
 
 md5 da v21 ao fim da execução: 3066f53708df33ad95f073bb5f1fe858
+
+## D-072 — NBR 15116:2021 permite uso estrutural do agregado reciclado — aplicado e aceito (2026-12-19)
+- Decisão da Kiê (19/12/2026, pelo Claude Duet: «Pode»), a partir da leitura do Duet da ABNT NBR 15116:2021, 2.ª ed. (24/06/2021), seção 5.2, p. 9, no PDF da pasta Normas do Dropbox: com função estrutural, só a subclasse ARCO, com substituição limitada a 20% da massa de agregados totais e a concretos das classes de agressividade I e II da NBR 6118:2014; sem função estrutural, ARCO, ARCI e ARM até 100%. Ponto do caderno PUC de ago/2025 (PR #418).
+- **Corrigido (três frases que descreviam a edição de 2004):** Estrutura do Trabalho, Capítulo 4 («perdas de resistência… que levam a ABNT NBR 15116:2021 a limitar seu uso estrutural»); seção do concreto reciclado, fim do parágrafo do marco regulatório («Em usos com função estrutural, a NBR 15116 admite apenas o agregado reciclado de concreto (ARCO), em substituição limitada a 20%… (ABNT, 2021, p. 9)»); parágrafo do balanço ambiental («limita o uso estrutural a 20% de agregado reciclado de concreto, e só nas classes de agressividade I e II (ABNT, 2021, p. 9)»).
+- **Só comentários (falta a norma à vista):** os Tipos A, B e C da mesma seção parecem ser da edição de 2004 (a de 2021 usa ARCO, ARCI e ARM); o subtítulo da referência da NBR 15116 («utilização em pavimentação e preparo de concreto sem função estrutural») também é o de 2004 e falta «2. ed.» (NBR 6023). O PDF tem 6,1 MB e o conector do Dropbox lê até 5 MB; a Kiê pediu ao Duet uma tarefa para ter o PDF em texto.
+- Script: `/mnt/project-files/dissertacao/scripts_tarefa_agendada/aplicar_D072_nbr15116.py` (`NOACCEPT=1` para validar). Validador sem erro com `--author Claude` e depois; 6 revisões aceitas, 0 abertas; 26 tabelas; SEQ Tabela 1–21; 218 comentários, todos ancorados; python-docx abre.
+- Backup: `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_backup_2026-12-19_2226_antes_D072.docx` (md5 3066f537…).
+
+md5 da v21 ao fim da execução: 9da933cfaa9901a827ae5b034645d43c
