@@ -1,6 +1,6 @@
 ---
-titulo: Caderno da PUC (ago/2025 a mar/2026) — itens de aulas, palestras e reuniões
-descricao: Registo histórico de anotações do caderno (ago/2025 a mar/2026) e onde cada uma está (ou não) no projeto e na dissertação v21
+titulo: Caderno da PUC (ago/2025 a jun/2026) — itens de aulas, palestras e reuniões
+descricao: Registo histórico de anotações do caderno (ago/2025 a jun/2026) e onde cada uma está (ou não) no projeto e na dissertação v21
 tags: [academico-e-pesquisa, historico, dissertacao]
 status: arquivado
 ultima_atualizacao: 2026-12-19
@@ -107,6 +107,19 @@ Notas de aula, sem relação com a dissertação. Ficam só como histórico. No 
 | 40 | **«10 art.»**: quanto mais circular a área, mais se preserva o miolo; quanto mais linear, mais suscetível a perder a função. | Registado aqui pela primeira vez. |
 | 41 | **Itens abertos da disciplina**: focar em Campinas; deixar claro por que evitar a gentrificação; visita em abril. | Registado aqui pela primeira vez. São pendências do trabalho da disciplina ou do artigo, não da dissertação; não entraram na lista da dissertação. |
 | 42 | **Tipos de áreas verdes (12)**: praça, parque, bosque, parque linear, jardim de chuva, APP, UC (unidade de conservação), APA, corredores ecológicos, microfloresta urbana. | Registado aqui pela primeira vez (o caderno lista 10 dos 12). |
+
+## Sustentare — 02/06/2026
+
+Notas sem relação com a dissertação, guardadas só como histórico. Conferido a 19/12/2026: nenhum destes temas (XGBoost, Sentinel, queda de árvores) aparece na v21 nem noutro arquivo do projeto. Pelo conteúdo, a página combina mais com o artigo «Arquitetura IoT e aprendizado de máquina para apoio à estimativa de risco de queda de árvores urbanas: uma proposta técnico-metodológica para Campinas-SP» (Brum Junior et al., Sustentare & WIPIS 2026). A imagem de satélite também pode servir ao artigo «Avaliação da infraestrutura verde urbana sob a ótica da regra 3/30/300» (Marini et al., aceite a 07/10/2026). Nenhum dos dois textos está no projeto. Do primeiro, há só o registo em `relatorio_2S2026/LATTES_O_QUE_ATUALIZAR.md`. Do segundo, há esse registo e a carta de aceite em `relatorio_2S2026/comprovantes/Sustentare2026_aceite_Nicolas_3-30-300.pdf`.
+
+| # | Anotação do caderno | Situação |
+|---|---|---|
+| 43 | Risco de queda de árvores (abordagem anterior): temperatura, precipitação e umidade como variáveis. | Registado aqui pela primeira vez. |
+| 44 | XGBoost: o que é? Anotado como anterior às redes neurais. | Registado aqui pela primeira vez. Nota: o XGBoost (Chen e Guestrin, 2016) é um método de *gradient boosting* com árvores de decisão. Não é anterior às redes neurais, que existem desde os anos 1950–1980; o que a anotação provavelmente queria dizer é que é aprendizado de máquina «clássico», não aprendizado profundo. |
+| 45 | Arquitetura proposta. | Registado aqui pela primeira vez (sem detalhe no caderno). |
+| 46 | Ver se dá para obter dados de queda de árvores. | Registado aqui pela primeira vez. Pendência do artigo, não da dissertação. |
+| 47 | Rastrear dados de satélite: Sentinel, 10 m. | Registado aqui pela primeira vez. As bandas visíveis e do infravermelho próximo do Sentinel-2 têm 10 m de resolução. |
+| 48 | Deep learning → CNN (neurónios); machine learning → classificação, cluster (ex.: XGBoost). | Registado aqui pela primeira vez. |
 
 ## Fontes consultadas
 
