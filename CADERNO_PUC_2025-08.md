@@ -69,6 +69,15 @@ Pendências do caderno sem marca de feito. Conferidas a 19/12/2026 na v21, no re
 | 23 | Ler o guia do IBRACON. | A v21 usa o boletim técnico IBRACON/ABECE/ABCIC de 2024 (Belizario-Silva, «Quantificação das emissões de CO₂ incorporadas em materiais cimentícios e estruturas de concreto»), na secção do IBRACON e na Figura 13. É provável que seja o guia anotado, mas o caderno não diz o título. | Provavelmente feito. Fica como tarefa S-45 só para a Kiê confirmar que era este o guia. |
 | 24 | Mostrar o gráfico e as perguntas à Fernanda. | Os agradecimentos da v21 registam Fernanda Belizario Silva (ETH Zurich) «pela disponibilidade e contribuição em esclarecer dúvidas»; a v21 também usa a aula dela na PUC-Campinas de 04/11/2025. Não há registo de que o gráfico tenha sido mostrado. | Provavelmente feito (as dúvidas foram esclarecidas). Fica como tarefa S-46 para a Kiê confirmar se o gráfico foi mostrado. |
 
+## Construções Sustentáveis — 21/10/2025
+
+Conferência feita a 19/12/2026 (texto da v21 e repositório).
+
+| # | Anotação do caderno | Onde está no projeto (19/12/2026) | Situação |
+|---|---|---|---|
+| 25 | **Durabilidade = sustentabilidade; vida útil mínima, média e máxima (colocar na dissertação).** Sem marca de feito no caderno. | v21, secção 1.2.4 «Modelagem de vida útil e manutenção»: a NBR 15575-1 exige vida útil de projeto mínima de 50 anos para o sistema estrutural (Tabela 25), e o Anexo C indica os níveis intermediário (mínimo de 63 anos) e superior (mínimo de 75 anos) (Tabela C.5). Na metanálise, o indicador secundário `ci_t` divide o ci pela vida útil, ou seja, põe a durabilidade na conta das emissões (F22/F33/F73 em `metanalise/DECISOES_METANALISE.md`). A frase «durabilidade = sustentabilidade» não aparece escrita assim. | Já está na v21 (níveis mínimo, intermediário e superior). Não virou tarefa. |
+| 26 | **O Eurocode (2010) está sendo usado como referência para o UHPC.** | v21: a francesa NF P 18-710 (AFNOR, 2016) é citada como complemento nacional ao Eurocode 2 para o UHPFRC, e a EN 1992-1-1 (Eurocode 2) está nas referências com a data de 2004. A data «2010» do caderno não bate com nenhuma das duas. Na metanálise, a EN 1990 foi retirada como fonte de vida útil (F73). | Parcial: o papel do Eurocode 2 para o UHPC já está na v21. A data de 2010 fica registada aqui só como anotação do caderno, por conferir. |
+
 ## Fontes consultadas
 
 Item 2 (ODS 18):
