@@ -447,3 +447,31 @@ md5 da v21 ao fim da execução: 41b467bfefa9efa40064cec38bff7494
 - Backup: `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_backup_2026-12-16_2330_antes_D069.docx` (md5 41b467bf…).
 
 md5 da v21 ao fim da execução: c80f0f6c9fafbfe7fbf2b31a741b3c17
+
+## Execução agendada «Edições contínuas da dissertação» — 2026-12-19 (sábado)
+
+Último commit processado: 58b5ebac2708815bfa43f436cc6e6771618dd321
+
+- md5 da v21 no início = c80f0f6c… (igual ao fim da D-069): ninguém gravou a v21 desde 16/12. Nenhum .docx novo em `uploads/`. Arquivo íntegro (SEQ Figura 15, Gráfico 13, Tabela 23; ficha catalográfica; 180 comentários; nenhuma revisão aberta).
+- Commits desde e63b123: só #412 (D-068) e #413 (D-069), registros da dissertação. Nenhum mexe em código, dados ou decisões da metanálise.
+- Primeira execução a partir de 19/12 sem `LEITURA_CRITICA_BANCA.md`: feita a leitura crítica da v21 inteira no papel de banca (item 0.1 do prompt; #2002). Auditoria completa (a última era de 10/12).
+
+## D-070 — Leitura crítica no papel de banca (#2002) — aplicado e aceito (2026-12-19)
+- **Correções no texto (alteração controlada do Claude, aceita pela regra de 07/12; um comentário por mudança):** Introdução sem a ACV própria («Os fundamentos de ACV usados para ler e harmonizar os estudos… são apresentados no Capítulo 3»); Síntese do Cap. 2 sem o futuro «será avaliado» e com ABCP no lugar de ABCIC (como na D-051); 3.1 e 3.1.1 com a numeração das duas listas corrigida (estavam 1, 4, 5, 6 e 1, 7, 8, 9, 10; mudança de `numId`, com comentário); 3.1 «evidência existente», «a auditoria e a replicabilidade»; 3.1.5 «Nesse período» e a frase da acurácia remetida à auditoria dos casos incomuns (não à 3.1.6); 3.1.6 «O estrato de sensibilidade» no lugar de «O terço de menor pontuação»; fontes «Elaborado pela autora» (2) e «Autoria própria»; concordâncias («requer», «dependem»), aspa solta, «as os recortes», redundância «por metro cúbico produzido»; Trabalhos futuros sem dois «Por fim»; abreviatura EDC = Every Day Counts.
+- **Número corrigido:** Discussão (Confiabilidade) e 7.1 Limitações «vida útil foi premissa desta pesquisa em 81% dos pares» → «73% dos pares (808 de 1.113)». Fonte: `metanalise/dados_metanalise.csv` (b3e82cc), estrato principal sem desconto, `vida_fonte` norma_aplicacao 251 + norma_padrao 557. Os 81% (903 pares) são os pares com 50 anos, que incluem 128 declarados ou citados (119 + 9); o «903 (81%)» da 6.x fica.
+- **Só comentários (decisão da Kiê ou falta de fonte):** S-39 (5.2, −79%, 1.º parágrafo da Conclusão e a frase da 3.1.8 sobre a ACV paramétrica); Figura 10 ainda com o PRISMA da cascata antiga (#1336); parágrafo da Hipótese sobre o transporte (sem fonte, contrariado pelo A4 de 5.1.2, sobra da ACV própria); Acordo de Paris «45% até 2030» (é do IPCC); citações por domínio de site; «Outra pesquisa recente mostrou… 30–45%» sem citação; «835 kg» (535 + 330 = 865, conferir Khozin et al., 2020); HRT na lista de abreviaturas.
+- **Resumo para a Kiê:** `/mnt/project-files/dissertacao/LEITURA_CRITICA_BANCA.md` (o que mudou e por quê; o que depende dela, em ordem; perguntas prováveis da banca com respostas que o texto sustenta).
+- Script: `/mnt/project-files/dissertacao/scripts_tarefa_agendada/aplicar_D070_leitura_critica.py` (`NOACCEPT=1` para validar antes de aceitar; `docx_tracked_lib.py` copiado para a mesma pasta). Validador da skill docx sem erro com `--author Claude` (antes de aceitar) e depois; 40 revisões aceitas, 0 abertas; 28 tabelas; SEQ Figura 15, Gráfico 13, Tabela 23; 209 comentários (180 + 29), todos ancorados; diff do pandoc só nos parágrafos previstos; python-docx abre; PDF do LibreOffice com 136 páginas.
+- Backup: `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_backup_2026-12-19_0955_antes_D070.docx` (md5 c80f0f6c…).
+
+### Relatório da execução de 2026-12-19
+1. **Conformidade (auditoria completa):** 29 conformes, 0 divergentes, 0 ausentes, 1 sem respaldo (#31, 5.2 e −79%, S-39), 2 em aberto (#12 B1–B4/B7; #14 I² multinível). Novos: #30 (vida útil por premissa, corrigida na D-070), #31, #32 (Figura 10 PRISMA). Todos os números do texto conferidos com `RESULTADOS_CONGELADOS_2026-11-28.md`, secção 14 incluída: só o «81%» divergia.
+2. **Aplicado:** D-070.
+3. **Em `TAREFAS_DISSERTACAO.md`:** #2002 com a leitura crítica do Claude «aplicada, aguarda OK da Kiê».
+4. **Commits e PR:** ver o PR desta execução (só este registro e a matriz).
+5. **Repositório desde a última execução:** só registros da dissertação.
+6. **Possíveis problemas no repositório:** os mesmos de 10/12 e 16/12 (B1–B7 «por confirmar» no DECISOES; Etapa 2 de `CRITERIOS_E_NUANCES_RSL.md`; I² multinível sem decisão). Novo: `metanalise/figuras_pagina/` não tem o fluxograma PRISMA das 4 etapas (só o funil de 5 níveis), por isso a Figura 10 não tem de onde ser trocada sem a #1336.
+7. **Bloqueado:** S-39 (ninguém começou; a 5.2 fica até ela); #1336 (Figura 10); D-043 (leva corrigida de figuras); #1970 (Zenodo); S-07 (PDFs das normas); S-17 b–d e S-12 (decisão da Kiê); S-02; #1092/#1120 (traduções, a Kiê faz). As listas e o sumário continuam com o cache antigo; só o Word os refaz.
+8. **Perguntas abertas (uma por vez, nesta ordem):** (1) a 5.2 e o −79% saem do texto (ou vão para apêndice como exemplo)?; (2) retirar o parágrafo da Hipótese sobre o transporte?; (3) Acordo de Paris e citações por site; (4) B1–B4/B7 e I² multinível podem ser fechadas no DECISOES?; (5) S-17 b–c; (6) parágrafo das nove variáveis (D-058); (7) PDFs das 6 normas (D-059); (8) grafia do título (D-061).
+
+md5 da v21 ao fim da execução: 26f0cc590c2684741c65ac82bf938d43
