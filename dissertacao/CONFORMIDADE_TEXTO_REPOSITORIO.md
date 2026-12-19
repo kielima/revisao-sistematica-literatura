@@ -3,16 +3,18 @@ titulo: Matriz de conformidade — texto da dissertação × repositório da met
 descricao: Uma linha por elemento metodológico; o que o repositório faz, o que a dissertação diz, status e ação. Mantida pela tarefa agendada «texto-dissertao».
 tags: [academico-e-pesquisa, dissertacao, auditoria, meta-analise]
 status: em-andamento
-ultima_atualizacao: 2026-12-16
+ultima_atualizacao: 2026-12-19
 ---
 
 # Matriz de conformidade — texto × repositório
 
-- **Última verificação:** 2026-12-16 (parcial: nenhum commit novo de metanálise desde 10/12, só registros da dissertação #408–#411; v21 md5 `b3627141…` no início e `41b467bf…` depois da D-068). Entrou o elemento #28 (bibliometria do corpus, Apêndice III).
-- **Última auditoria completa:** 2026-12-10 (primeira execução na nuvem, sobre a v21). A anterior, de 2026-12-07, foi feita na v20 do PC.
-- **Repositório:** `origin/main` em `e63b123` (D-067, 13/12/2026); a metanálise continua como em `5453d34`.
-- **Texto auditado:** `/mnt/project-files/dissertacao/DISSERTAÇÃO_KIÊ_v21.docx` (versão oficial, D-044), md5 `146c6129…` no início da execução de 10/12/2026 e `292e6226…` depois da D-056 a D-060. Sem alterações controladas abertas; lida em texto (pandoc). Os «§NNN» das linhas antigas são índices da v20 e ficam só como histórico; as linhas novas citam a seção.
+- **Última verificação:** 2026-12-19 (auditoria completa, junto com a leitura crítica no papel de banca, D-070). Nenhum commit novo de metanálise desde 10/12; só registros da dissertação (#412, #413).
+- **Última auditoria completa:** 2026-12-19 (v21 inteira, todos os números conferidos com `RESULTADOS_CONGELADOS_2026-11-28.md`, secção 14 incluída, e as contagens da vida útil com `metanalise/dados_metanalise.csv`, b3e82cc). A anterior foi a de 2026-12-10.
+- **Repositório:** `origin/main` em `58b5eba` (D-069, 16/12/2026); a metanálise continua como em `5453d34`.
+- **Texto auditado:** `/mnt/project-files/dissertacao/DISSERTAÇÃO_KIÊ_v21.docx` (versão oficial, D-044), md5 `c80f0f6c…` no início da execução de 19/12/2026 e `26f0cc59…` depois da D-070. Sem alterações controladas abertas; lida em texto (pandoc). Os «§NNN» das linhas antigas são índices da v20 e ficam só como histórico; as linhas novas citam a seção.
 - **Status possíveis:** conforme · divergente · ausente no texto · texto sem respaldo no repositório · em aberto no repositório.
+
+**Resumo (2026-12-19, auditoria completa, depois da D-070):** 29 conformes · 0 divergentes · 0 ausentes no texto · 1 sem respaldo · 2 em aberto no repositório (32 elementos; #12, #14 em aberto; #31 sem respaldo). Novos: #30 (percentagem de vida útil por premissa: estava divergente, «81%» → «73% (808 de 1.113)», corrigida na D-070), #31 (5.2 e −79%, à espera da S-39) e #32 (Figura 10 PRISMA, conforme no texto da 3.1.7, mas a imagem é a da cascata antiga, #1336).
 
 **Resumo (2026-12-16, depois da D-069):** 27 conformes · 0 divergentes · 0 ausentes no texto · 0 sem respaldo · 2 em aberto no repositório (29 elementos; #12 e #14). Novo: #29 (Método sem ACV própria, S-38). A 5.2 (resultados da ACV paramétrica) e as comparações na Discussão e na Conclusão continuam no texto à espera da S-39 (origem dos números).
 
@@ -53,3 +55,6 @@ ultima_atualizacao: 2026-12-16
 | 27 | QA da BAYKARA (F78) | QA 1 → 0,5 e alerta no CO₂ de BAYKARA/RABIE; estrato e números inalterados (bc3b54d, 3044695) | nada a dizer no texto (o estudo não é citado nominalmente; números congelados) | conforme | nenhuma | 2026-12-10 |
 | 28 | Bibliometria do corpus (Apêndice III) | 466 Elegíveis em `articles_final.xlsx` (year, document_type, journal, source, pais_correspondencia); citações entre incluídos por `metanalise-export-mapa.py:71-104` (crossref.json + ligacoes_extra.csv) = 560 ligações; `is_referenced_by_count` em `lotes_paises/crossref.json` (e63b123) | Apêndice III: bibliometria × RSL, Tabela 24 (ano), tipos, 131 veículos, 59 países, 560 citações internas, mais citados; 7.2 remete ao apêndice | conforme | D-068 (16/12) | 2026-12-16 |
 | 29 | Escopo do Método: só a metanálise (S-38) | o repositório não tem ACV própria; só a metanálise (`metanalise/`); decisão da Kiê de 13/12 em `TAREFAS_DISSERTACAO.md` (S-38) | 3 Metodologia com uma frente; 3.2 como fundamentação de ACV; sem Figura 7 «duas frentes», pilar, Parametrização/Tabela 11 e SIN; Resumo, Abstract e Hipótese sem a ACV paramétrica | conforme | D-069 (16/12); 5.2 e Discussão/Conclusão esperam a S-39 | 2026-12-16 |
+| 30 | Vida útil por premissa (ci_t) | `metanalise/dados_metanalise.csv` (b3e82cc), estrato principal sem desconto: `vida_fonte` = norma_aplicacao 251 + norma_padrao 557 = 808 de 1.113 (72,6 %); 903 pares com 50 anos (81,1 %), dos quais 128 declarados ou citados pelo estudo (119 + 9) | Discussão (Confiabilidade) e 7.1 Limitações diziam «premissa desta pesquisa em 81% dos pares»; 6.x diz «903 (81%) ficaram com 50 anos» | conforme | D-070 (19/12): «81%» → «73% (808 de 1.113)» nas duas frases; o «903 (81%)» com 50 anos fica, porque está certo | 2026-12-19 |
+| 31 | Resultados da ACV paramétrica (5.2, Tabelas 20–21, −79% do pilar) | o repositório não tem ACV própria (S-38); origem dos números sob investigação (S-39, `TAREFAS_DISSERTACAO.md`) | 5.2 «ACV Paramétrica», Discussão e Conclusão (−79%; 1.º parágrafo da Conclusão «combinou… uma ACV paramétrica»); 3.1.8 «servem ainda de referência para a ACV paramétrica» | texto sem respaldo no repositório | só comentários (D-070); decisão da Kiê depois da S-39 | 2026-12-19 |
+| 32 | Figura 10 — fluxograma PRISMA | `00_REFERENCIAS/PRISMA/FLUXOGRAMA_PRISMA_2020_DOC.md` e `FUNIL_PRISMA.csv` (4 etapas, F56); `metanalise/figuras_pagina/funil_prisma.png` é só o funil de 5 níveis | 3.1.7 com os números certos; a imagem da Figura 10 ainda é a cascata C1–C8 | conforme (texto); imagem por trocar | comentário (D-070); troca da imagem fica na #1336 | 2026-12-19 |
