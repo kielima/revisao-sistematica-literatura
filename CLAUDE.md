@@ -355,6 +355,7 @@ Hierarquia recomendada:
 | Nota | Propósito |
 |---|---|
 | `CRITERIOS_E_NUANCES_RSL.md` | **⭐ Ler antes de qualquer triagem C1–C8.** Consolida num único arquivo o texto literal dos critérios + todos os refinamentos/decisões acumulados (RSL_PROGRESSO.md + CLAUDE.md + `claude/memoria/rsl-*.md`), o protocolo vigente de confirmação por PDF e o processo de extração para `meta_analysis_base.xlsx` (tarefa #7). Criado 2026-08-14. |
+| `ORIENTACAO_ANA_2025-08-11.md` | Registo histórico (19/12/2026) de 4 itens da orientação com a Ana de 11/08/2025 (critério de água, impacto ambiental, materiais já aplicados, meta de 500–1.000 artigos) e onde cada um ficou no protocolo. Não muda os critérios em vigor. |
 | `PROMPT_RETOMADA_AUDITORIA_COLISOES_PDF.md` | **⭐ PRIORITÁRIO (criado 2026-08-13).** Prompt para retomar a auditoria de colisões de PDF (67 linhas com ficheiro errado, 49 já com decisão tomada), as 7 linhas revistas à espera de confirmação, e só depois a triagem C2. Contém as regras novas da sessão de 2026-08-13. |
 | `AUDITORIA_COLISOES_2026-08-13.csv` | Veredito linha a linha das 131 afetadas por colisão: DOI do banco vs DOI realmente no PDF. Lista de trabalho da correção. |
 | `SOLTURA_PDF_OPCAOA_2026-08-16.csv` | **Registo da Opção A (2026-08-16).** As 73 linhas que ficaram sem PDF porque o ficheiro que reclamavam é de outra linha: número da linha, nome do ficheiro retirado, linha a que pertence, status. Cada uma tem também o motivo por extenso no carimbo (`comments`) do `articles_final.xlsx`. |
