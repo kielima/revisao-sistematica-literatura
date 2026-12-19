@@ -1,6 +1,6 @@
 ---
 titulo: Caderno da PUC (ago/2025) — itens de aulas e palestras
-descricao: Registo histórico de anotações do caderno de ago–set/2025 e onde cada uma está (ou não) no projeto e na dissertação v21
+descricao: Registo histórico de anotações do caderno de ago–out/2025 e onde cada uma está (ou não) no projeto e na dissertação v21
 tags: [academico-e-pesquisa, historico, dissertacao]
 status: arquivado
 ultima_atualizacao: 2026-12-19
@@ -44,6 +44,30 @@ A Kiê, a 19/12/2026: «Como eu não lembro, deixe como tarefa pendente pra faze
 - S-40: química da produção do aço e da corrosão (item 8).
 - S-41: resistência do UHPC ao fogo (item 9).
 - S-42: secção sobre empacotamento de partículas, que antes ficava no Obsidian (item 11).
+
+## Construções Sustentáveis — 06/09/2025
+
+Conferência feita a 19/12/2026 (texto da v21 e repositório).
+
+| # | Anotação do caderno | Onde está no projeto (19/12/2026) | Situação |
+|---|---|---|---|
+| 15 | **Fibras atuais no concreto**: metálicas, de vidro, poliméricas e naturais. | v21: a tabela de normas de materiais do UHPC (ABNT NBR 17246-1, seção 7) lista as fibras de aço (NBR 15530), de vidro álcali-resistente (NBR 16941) e poliméricas (NBR 16942). O texto trata só das fibras de aço. As fibras naturais não aparecem. | Parcial. Fibras naturais no concreto registadas aqui pela primeira vez. |
+| 16 | **Histórico**: pesquisas desde cerca de 1972, só estudos; no Brasil, escala comercial só nos anos 1990; norma estrutural só em 2021. | Não aparece na v21 nem no repositório. A norma de 2021 deve ser a ABNT NBR 16935:2021 (projeto de estruturas de concreto reforçado com fibras), que a v21 não cita. | Registado aqui pela primeira vez. Datas e número da norma por conferir antes de usar. |
+| 17 | **Fibras naturais** são complicadas pelo ambiente alcalino; o sisal é muito estudado pela alta resistência. | Não aparece na v21. Na RSL, a regra C6 trata as fibras naturais (sisal, juta, cânhamo etc.) caso a caso, e a fibra natural como reforço de concreto foi aceite (`CRITERIOS_E_NUANCES_RSL.md`). A degradação em meio alcalino não está registada. | Parcial. O motivo técnico (alcalinidade) e o sisal como referência de resistência registados aqui pela primeira vez. |
+| 18 | **Retração autógena**: as fibras ajudam a controlar a retração (expansão e retração na cura). | v21: a retração autógena elevada do UHPC aparece (baixíssimo a/ag; ensaio pela NBR 16834; classes de cura da NBR 17246). O papel das fibras no controle da retração não aparece. | Parcial. O efeito das fibras registado aqui pela primeira vez. |
+| 19 | **Referências em concreto com fibras**: Prof. Marco e Viviane. | Não aparecem na v21 nem no repositório. | Registado aqui pela primeira vez. Nomes completos por conferir. |
+| 20 | **Argamassa polimérica**. | Não aparece na v21 nem no repositório. | Registado aqui pela primeira vez. |
+
+## Congresso — artigo do Lucas (15/10/2025)
+
+Pendências do caderno sem marca de feito. Conferidas a 19/12/2026 na v21, no repositório, na lista de tarefas da dissertação, no histórico da RSL (`dissertacao/historico_rsl/`) e no Gmail da Kiê (busca por Lucas e por Fernanda/Belizario desde set/2025, sem resultados).
+
+| # | Pendência | Sinal encontrado | Situação |
+|---|---|---|---|
+| 21 | Juntar a RSL com o trabalho do Lucas. | A v21 cita Santos e Jacintho (2024), «Estado da arte do UHPC quanto à sua microestrutura…» (XXIX Encontro de Iniciação Científica da PUC-Campinas), só para a Figura 5 (MEV da microestrutura). Não há sinal de trabalho conjunto da RSL com o artigo de congresso de 2025. | Sem sinal de conclusão → tarefa S-43. |
+| 22 | Falar com o Lucas. | Nenhum registo (e-mail, nota ou tarefa). | Sem sinal de conclusão → tarefa S-44. |
+| 23 | Ler o guia do IBRACON. | A v21 usa o boletim técnico IBRACON/ABECE/ABCIC de 2024 (Belizario-Silva, «Quantificação das emissões de CO₂ incorporadas em materiais cimentícios e estruturas de concreto»), na secção do IBRACON e na Figura 13. É provável que seja o guia anotado, mas o caderno não diz o título. | Provavelmente feito. Fica como tarefa S-45 só para a Kiê confirmar que era este o guia. |
+| 24 | Mostrar o gráfico e as perguntas à Fernanda. | Os agradecimentos da v21 registam Fernanda Belizario Silva (ETH Zurich) «pela disponibilidade e contribuição em esclarecer dúvidas»; a v21 também usa a aula dela na PUC-Campinas de 04/11/2025. Não há registo de que o gráfico tenha sido mostrado. | Provavelmente feito (as dúvidas foram esclarecidas). Fica como tarefa S-46 para a Kiê confirmar se o gráfico foi mostrado. |
 
 ## Fontes consultadas
 
