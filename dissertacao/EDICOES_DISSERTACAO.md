@@ -555,3 +555,26 @@ md5 da v21 ao fim da execução: 7b0a8de20d288967c878027675c8eb58
 - Backup: `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_0945_antes_D078.docx` (md5 7b0a8de2…).
 
 md5 da v21 ao fim da execução: 834178083a12010bda99b9cee9ba9c1a
+
+## D-079 — Citações por domínio de site trocadas por fontes formais (21/12/2026)
+
+- **Origem:** sprint dos comentários, item 5 da `LEITURA_CRITICA_BANCA.md` (comentário D-070 n.º 19). Kiê pelo Duet, 21/12: «Pode trocar».
+- **1.1 (emergência climática), três parágrafos:**
+  - (constrain-eu.org; unfccc.int) → IPCC (2023c, p. 20), SPM B.6, conferido no PDF. A frase repetia o 43% e o zero líquido da D-078; ficou só a exigência de reduções «rápidas, profundas e, na maioria dos casos, imediatas».
+  - (unep.org) → PNUMA (2024), Emissions Gap Report 2024. O número foi corrigido de 2,6–2,8 °C para 2,6–3,1 °C neste século sem aumento de ambição nas novas NDCs.
+  - (climateemergencydeclaration.org) → Aidt (2025). O texto passou de «mais de 2.366 governos locais» para «2.366 jurisdições e governos locais de 40 países».
+  - (reuters.com) → ONU (2020), discurso de Guterres na Climate Ambition Summit, 12/12/2020.
+  - Os 11.258 signatários de 153 países passam a ser citados como Ripple et al. (2020). O texto dizia «mais de 14.000 de 158 até 2022»; passou a «cerca de 14.000 de 158 em 2021 (Ripple et al., 2021)».
+  - (news.oregonstate.edu) → Ripple et al. (2022), com «16 dos 35 sinais vitais».
+- **Global Status Report 2024:** as 3 citações «PNUMA, 2024» passam a «PNUMA; GlobalABC, 2024», os dois autores institucionais da referência, para não se confundirem com o Emissions Gap Report.
+- **Referências novas** (dados do Crossref ou da própria página):
+  - AIDT 2025
+  - ONU 2020
+  - PNUMA 2024 (EGR, DOI 10.59117/20.500.11822/46404)
+  - RIPPLE et al. 2020 (BioScience 70(1), DOI 10.1093/biosci/biz088)
+  - RIPPLE et al. 2022 (BioScience 72(12), DOI 10.1093/biosci/biac083)
+- O comentário D-070 n.º 19 foi marcado como resolvido.
+- **Script:** `/mnt/project-files/dissertacao/scripts_tarefa_agendada/aplicar_D079_citacoes_site.py` (`NOACCEPT=1` para validar). O validador passou sem erro com `--author Claude` e depois de aceitar; ficaram 0 revisões abertas (40 aceites).
+- **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_1010_antes_D079.docx` (md5 83417808…).
+
+md5 da v21 ao fim da execução: 85ff142204547a03d3c087134aa4149f
