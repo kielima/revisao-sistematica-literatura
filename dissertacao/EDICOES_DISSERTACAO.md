@@ -536,3 +536,12 @@ md5 da v21 ao fim da execução: 9be25970259cd1685010051c8c5e39e9
 - Backup: `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_0940_antes_D076.docx` (md5 9be25970…).
 
 md5 da v21 ao fim da execução: 2868d5f8c7f96090699671b333c0371e
+
+## D-077 — Sai o parágrafo do transporte depois da Hipótese (sprint de 21/12/2026)
+
+- **Pedido:** Kiê, 21/12/2026, pelo Duet: «Pode tirar» (item 3 da seção 2 da `LEITURA_CRITICA_BANCA.md`).
+- **Alterado (alteração controlada, aceita):** saiu o parágrafo «Ao longo da sua vida útil, o transporte do concreto até a obra é o segundo fator de maior emissão de CO₂…». Ele não tinha fonte, vinha da ACV própria (S-38/D-069) e a Tabela 14 o contradiz: o A4 soma cerca de 2,5% ao ci a 100 km. O comentário da D-070 que estava nele foi movido para o fim do parágrafo da Hipótese e marcado como resolvido. Há um comentário novo explicando a retirada.
+- Script: `/mnt/project-files/dissertacao/scripts_tarefa_agendada/aplicar_D077_transporte.py` (`NOACCEPT=1` para validar). O validador não deu erro com `--author Claude` nem depois; 0 revisões abertas.
+- Backup: `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_0930_antes_D077.docx` (md5 2868d5f8…).
+
+md5 da v21 ao fim da execução: 7b0a8de20d288967c878027675c8eb58
