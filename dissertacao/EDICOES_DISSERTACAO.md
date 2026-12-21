@@ -797,3 +797,23 @@ md5 da v21 ao fim da execução: bd57d172b059d2818eea78d03418ea70
 - **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_1945_antes_D097.docx` (md5 bd57d172…).
 
 md5 da v21 ao fim da execução: e1146ecfc4112191dd3c7915c2c0296a
+
+## D-098 — Origem dos 8% e diferença para os 2,75%, na 2.1 (item 13 da leitura crítica, 21/12/2026)
+
+- **Pedido:** a Kiê aprovou pelo Duet («Pode aplicar», 21/12, 11h19).
+- **Mudanças:** (1) a 1.ª frase da 2.1 passa a citar «(Olivier et al., 2016, p. 64-65)» no lugar de «(Scrivener et al., 2018)»; (2) «60% da calcinação (CO₂ de processo)» passa a «60% da descarbonatação do calcário (calcinação), o CO₂ de processo»; (3) entra um parágrafo novo depois de «(Crippa et al., 2025).» explicando que os 2,75% (só calcinação, sobre todos os GEE, EDGAR 2025) e os 8% (calcinação ≈ 4,0% do CO₂ fóssil de 2015 × 2, EDGAR 4.3.2) medem coisas diferentes, e que a base atual dá 7,54% (50/50) e cerca de 6,3% (60/40); (4) referência nova de Olivier et al. (2016).
+- **Fontes conferidas nos PDFs:** Olivier et al. (2016), p. 12 (36,2 Gt), 64 (4,0%) e 65 («approximately the same level… roughly 8%»); Lehne e Preston (2018), p. 1, nota 13; Marceau, Nisbet e VanGeem (2006, PCA SN2095b.02), p. i (553 kg, 60%; 365 kg, 39%) e Tab. 24a, p. 26 (927 kg/t). A divisão do ABCP Roadmap 2025 não foi encontrada. Números do EDGAR 2025 em github.com/kielima/emisses-cimento-edgar, pasta `reproducao_8pct` (PRs #1 e #2 desse repositório).
+- **Script:** `aplicar_D098_origem_8pct.py`. Validação sem erros, 0 revisões abertas. Item 13 marcado na LEITURA_CRITICA_BANCA.md.
+- **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_2000_antes_D098.docx` (md5 e1146ecf…).
+
+## D-099 — Normas sem PDF: saem EN 1992-1-1, ACI 318-19 e EN 206; EHE-08 conferida (S-07, 21/12/2026)
+
+- **Pedido:** a Kiê aprovou pelo Duet («Pode seguir assim», 21/12, 11h20), pela regra de 25/11 (nenhuma citação sem PDF na pasta).
+- **3.1.1 (limiar de 20 MPa):** sai a comparação com o Eurocódigo 2 (C12/15) e o ACI 318 (17 MPa) e a frase do C16/20; fica «A adoção desse limite assegura que todo material incluído seja estrutural segundo a norma brasileira de projeto. Em contrapartida, os concretos de classe inferior a C20 ficam fora do corpus.»
+- **Hierarquia da idade do ensaio:** os exemplos ficam só com a NBR 6118; a notação passa a «como as notações Cxx/yy e HA-xx, esta definida pela EHE-08 (ESPAÑA, 2008, p. 51)».
+- **Referências:** saem ACI 318-19, EN 1992-1-1 e EN 206. A da EHE-08 ganha o Suplemento do BOE n. 203 (p. 1-304) com o link, porque o texto da instrução (art. 39.2, p. 51: «resistencia característica especificada del hormigón a compresión a 28 días») está no suplemento, não nas p. 35176–35178. PDFs em `/mnt/project-files/dissertacao/referencias_normas/`.
+- **Comentários apagados:** 118, 119, 120, 159 e 160; texto guardado em `COMENTARIOS_APAGADOS_v21_2026-12-21.csv`. Ficam abertos o 165 (NBR 8953) e o 202 (EN 15804) até a Kiê mandar os PDFs pela PUC.
+- **Script:** `aplicar_D099_normas_sem_pdf.py`. Validação sem erros, 0 revisões abertas.
+- **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_2015_antes_D099.docx` (md5 4fba350a…).
+
+md5 da v21 ao fim da execução: 6efbe82070c43e2c49a8a43b49947388
