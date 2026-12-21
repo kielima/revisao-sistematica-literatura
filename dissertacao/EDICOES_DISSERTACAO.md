@@ -817,3 +817,14 @@ md5 da v21 ao fim da execução: e1146ecfc4112191dd3c7915c2c0296a
 - **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_2015_antes_D099.docx` (md5 4fba350a…).
 
 md5 da v21 ao fim da execução: 6efbe82070c43e2c49a8a43b49947388
+
+## D-100 — NBR 8953:2015 conferida no PDF; fecha o comentário 165 (S-07, 21/12/2026)
+
+- **Pedido:** aviso do Duet de que a Kiê pôs a norma no Dropbox (`/Normas/NBR 8953 - 2015 - Concreto para fins estruturais.pdf`), com o pedido de conferir o trecho e fechar o comentário.
+- **Conferência:** seção 4.1 e Tabela 1, p. 2: Grupo I = C20 a C50 (20 a 50 MPa), Grupo II = C55 a C100; seção 4.2: abaixo de C20 o concreto não é estrutural. Confere com o texto.
+- **Mudanças:** «Grupo I da ABNT NBR 8953 (ABNT, 2015).» passa a «(ABNT, 2015, p. 2).»; na 2.x, «(ABNT NBR 8953:2015)» passa a «(ABNT, 2015, p. 2)» (formato autor-data).
+- **Comentário apagado:** 165; texto guardado em `COMENTARIOS_APAGADOS_v21_2026-12-21.csv`. Cópia do PDF em `/mnt/project-files/dissertacao/referencias_normas/`. Fica aberto o 202 (EN 15804).
+- **Script:** `aplicar_D100_nbr8953.py`. Validação sem erros, 0 revisões abertas.
+- **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_2030_antes_D100.docx` (md5 6efbe820…).
+
+md5 da v21 ao fim da execução: a1b3cacdd1ec52d59ad831dfd517c1bf
