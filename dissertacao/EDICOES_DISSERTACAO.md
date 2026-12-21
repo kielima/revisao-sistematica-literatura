@@ -731,3 +731,15 @@ md5 da v21 ao fim da execução: 3b45bc76ba704ec180d22753e6c92eba
 - **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_1730_antes_D090.docx` (md5 3b45bc76…).
 
 md5 da v21 ao fim da execução: c84f4691ea1d32a59c3d249fca8929a8
+
+## D-092 — Pergunta do PICOC × recorte da hipótese, no fim da 3.1.1 (item 12 da leitura crítica, 21/12/2026)
+
+- **Pedido:** a Kiê aprovou pelo Duet («Pode escrever essa frase.», 21/12, 10h29). A banca pode apontar que a PICOC (materiais estruturais sustentáveis, ACV) é mais ampla que a hipótese (UHPC contra concreto convencional e HPC).
+- **Conferência antes de escrever:** a revisão **não foi registrada** em base de protocolos (a 3.1.1 já declara «não foi registrada previamente… PROSPERO ou OSF»). Por isso a frase fala na pergunta que orientou as buscas de 15/04/2025, e não em «protocolo registrado em abril de 2025», como estava na sugestão.
+- **Texto inserido** (parágrafo novo depois da fonte da Tabela 6, PICOC): «A pergunta do PICOC e da Tabela 7 é ampla: trata dos materiais estruturais sustentáveis e do seu impacto avaliado por ACV, e foi ela que orientou as buscas de 15 de abril de 2025. A hipótese desta pesquisa (seção 1.4) é um recorte dessa pergunta: compara o UHPC com o concreto convencional e com o HPC, porque a resistência à compressão é o dado comum a todos os estudos incluídos e permite classificar cada par de resistência e emissão numa dessas três classes. A pergunta do protocolo não foi alterada, e os demais materiais sustentáveis entram na metanálise pelos moderadores de tipo de ligante e de presença de resíduo, descritos adiante.»
+- **Fonte:** classes de resistência = F66; moderadores = F67/F77-b (`metanalise/DECISOES_METANALISE.md`).
+- **Script:** `aplicar_D092_picoc_hipotese.py`. Revisões do Claude aceitas; comentário de fonte mantido.
+- **Validação:** validador sem erros, 0 revisões abertas, +1 parágrafo, diff de texto só com o parágrafo novo.
+- **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_1830_antes_D092.docx` (md5 c84f4691…).
+
+md5 da v21 ao fim da execução: c83cb69860e1cb8719522be98e014f99
