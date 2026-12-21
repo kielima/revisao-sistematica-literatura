@@ -658,3 +658,16 @@ md5 da v21 ao fim da execução: 9e5895e0918a1ad93f088beccec8e451
 - **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_1150_antes_D085.docx` (md5 9e5895e0…).
 
 md5 da v21 ao fim da execução: 0ae32410e62b582853960a18efdbbd09
+
+## D-087 — Remissões soltas às Tabelas 1, 3 e 7 e links colados retirados (21/12/2026)
+
+- **Origem:** sobras de edição na versão que a Kiê enviou (D-075). Kiê pelo Duet, 21/12: «Pode arrumar e tirar.»
+- **Remissões:** saíram as referências cruzadas (campos REF) «Tabela 1», «Tabela 3» e «Tabela 7» que estavam no meio das frases (ex.: «pela Tabela 1ABNT NBR 17246-1»). As três frases já citavam a mesma tabela por extenso («reproduzidas na Tabela 1», «reproduzida na Tabela 3 desta dissertação», «protocolo (Tabela 7)»), por isso não foi preciso levá-las para o fim da frase.
+- **Links:**
+  - Saíram os 2 links do repositório do EDGAR colados antes de «O concreto convencional»; o link continua na fonte do gráfico.
+  - Saiu o link da notícia do MCTI colado antes da referência BURNHAM.
+- **Script:** `aplicar_D087_remissoes_links.py` (com `NOACCEPT=1`), depois `aceitar_D069.py <pasta> 2026-12-21T15:05:00Z`. Os 3 hyperlinks que ficaram vazios foram removidos.
+- **Validação:** o validador passou sem erro com `--author Claude` e depois de aceitar; ficaram 0 revisões abertas.
+- **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_1210_antes_D087.docx` (md5 0ae32410…).
+
+md5 da v21 ao fim da execução: f6d6774bcf4b04be4490ab0e081ec6fc
