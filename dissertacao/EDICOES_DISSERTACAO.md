@@ -636,3 +636,25 @@ md5 da v21 ao fim da execução: 5c4ddaf448f5e46947b5e1751c4cc75e
 - **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_1120_antes_D084.docx` (md5 5c4ddaf4…).
 
 md5 da v21 ao fim da execução: 9e5895e0918a1ad93f088beccec8e451
+
+## D-085 — Título da capa e da folha de rosto sem quebras soltas (21/12/2026)
+
+- **Origem:** dois comentários da Kiê na v21: «O titulo esta desconfigurado, corrija-o.» e «Aqui tambem está desconfiugurado.»
+- **Mudança:** saíram 4 das 5 quebras de linha manuais que partiam o título em seis linhas. Ficou só a quebra depois de «Urbana:». O texto do título não mudou. Conferido no PDF renderizado (pp. 1 e 2). Os dois comentários dela foram marcados como resolvidos.
+- **Script:** `aplicar_D085_titulo.py`.
+
+## D-086 — Apêndice I só com o checklist PRISMA 2020 (21/12/2026)
+
+- **Origem:** comentário da Kiê no Apêndice I: «Vamos manter aó a versao de 2020.»
+- **Apêndice I:**
+  - Saíram o parágrafo de crédito (Moher et al.) e a tabela PRISMA-P 2015, de 17 itens.
+  - O título passou a «APÊNDICE I - checklist prisma 2020».
+  - O checklist PRISMA 2020 (Tabela 20) fica igual.
+- **3.1.1:** saiu a remissão ao «checklist PRISMA-P 2015 no Apêndice I».
+- **Checklist PRISMA, item 24b:** saiu a mesma remissão.
+- **Comentário:** o dela foi marcado como resolvido.
+- **Script:** `aplicar_D086_apendice_prisma2020.py` (com `NOACCEPT=1`), depois `aceitar_D069.py <pasta> 2026-12-21T14:50:00Z`, que apaga as linhas de tabela.
+- **Validação:** o validador passou sem erro nas duas edições, com `--author Claude` e depois de aceitar; ficaram 0 revisões abertas. O PDF renderizado tem 132 páginas.
+- **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_1150_antes_D085.docx` (md5 9e5895e0…).
+
+md5 da v21 ao fim da execução: 0ae32410e62b582853960a18efdbbd09
