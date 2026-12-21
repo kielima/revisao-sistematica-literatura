@@ -754,3 +754,15 @@ md5 da v21 ao fim da execução: c83cb69860e1cb8719522be98e014f99
 - **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_1845_antes_D093.docx` (md5 c83cb698…).
 
 md5 da v21 ao fim da execução: 68aa0c5cf857bbef3169b5df37e16e07
+
+## D-094 — Quem conferiu o quê na seleção e na extração, na 3.1.5 (item 10 da leitura crítica, 21/12/2026)
+
+- **Pedido:** a Kiê aprovou pelo Duet («Pode escrever sim, mas também a gente precisa fazer algumas conferências à mão», 21/12, 10h35).
+- **Achado:** a resposta preparada dizia que toda decisão incomum foi conferida por leitura humana. Pelo registro, a auditoria sistemática foi da sessão do Claude; a autora decidiu os casos que as regras não resolviam.
+- **Texto acrescentado** no fim do parágrafo da extração na 3.1.5: «A autora decidiu pessoalmente os casos que as regras de cada etapa não resolviam, assim como as decisões metodológicas da metanálise, e todas essas decisões estão registradas no repositório (Lima, 2026). A conferência sistemática foi feita pelos agentes: o título, o primeiro autor e o DOI de todos os arquivos PDF ligados ao banco de dados foram conferidos com os registros, e 655 pares com emissões por módulo da EN 15804 foram conferidos contra os PDFs, com 498 confirmados, 95 corrigidos e 62 retirados. Para estimar a confiabilidade do trabalho dos agentes, a autora reconferiu manualmente uma amostra aleatória estratificada por etapa: [RESULTADO DA AUDITORIA MANUAL, A PREENCHER].»
+- ⚠️ **O trecho entre colchetes é provisório.** Sai quando a auditoria manual da Kiê terminar; a v21 não pode ser depositada com ele.
+- **Fontes:** VERIFICACAO_TITULO_AUTOR_DOI.csv; F39 de metanalise/DECISOES_METANALISE.md.
+- **Script:** aplicar_D094_quem_conferiu.py. Validação sem erros, 0 revisões abertas.
+- **Backup:** versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_1900_antes_D094.docx (md5 68aa0c5c…).
+
+md5 da v21 ao fim da execução: 42d8cda9aa1d18502bb20d8f667f75cc
