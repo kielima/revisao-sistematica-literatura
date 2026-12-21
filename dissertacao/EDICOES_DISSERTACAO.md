@@ -578,3 +578,13 @@ md5 da v21 ao fim da execução: 834178083a12010bda99b9cee9ba9c1a
 - **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_1010_antes_D079.docx` (md5 83417808…).
 
 md5 da v21 ao fim da execução: 85ff142204547a03d3c087134aa4149f
+
+## D-080 — Sigla HRT retirada e 835 → 865 kg CO₂/t (21/12/2026)
+
+- **Origem:** sprint dos comentários, item 6 da `LEITURA_CRITICA_BANCA.md`.
+- **Lista de siglas:** saiu «HRT – [verificar definição]», a pedido da Kiê (comentário na v21: «Pode retirar.»). HRT só aparece dentro dos códigos dos relatórios da FHWA. O comentário D-070 n.º 5 e o dela (n.º 6) passaram para a sigla anterior e foram marcados como resolvidos.
+- **1.2 (cimento):** «cerca de 835 kg de CO₂» passou a «cerca de 865 kg», a soma das parcelas da própria frase (535 + 330). O PDF de Khozin, Khokhryakov e Nizamov (2020) não está disponível para conferir. O comentário D-070 n.º 27 foi resolvido.
+- **Script:** `/mnt/project-files/dissertacao/scripts_tarefa_agendada/aplicar_D080_hrt_865.py`. O validador passou sem erro com `--author Claude` e depois de aceitar; ficaram 0 revisões abertas.
+- **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_1025_antes_D080.docx` (md5 85ff1422…).
+
+md5 da v21 ao fim da execução: 4daa32a7bd656d51610696d3a97ccdad
