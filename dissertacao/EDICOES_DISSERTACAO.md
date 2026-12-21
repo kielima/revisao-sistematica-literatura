@@ -517,3 +517,12 @@ md5 da v21 ao fim da execução: 6e612cabede2d3101c66d1fc32778079
 - Backup: `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-19_2255_antes_D074.docx` (md5 6e612cab…).
 
 md5 da v21 ao fim da execução: 590b6eba45cca33375b4529ca1cd5cb6
+
+## D-075 — Nova base: versão da Kiê com comentários (21/12/2026)
+
+- **Pedido:** Kiê, 21/12/2026: «Eu dei uma lida por cima, fiz algumas anotações em comentários, atualize o arquivo desse projeto.» Depois vem um sprint para resolver os comentários que dependem de decisão, pedidos pelo Duet.
+- **Conferido antes de substituir:** o arquivo foi gravado no Word (não passou pelo Google Docs): 49 campos SEQ, 31 imagens, 6 caixas de texto e 0 revisões pendentes. A Kiê atualizou as listas (as listas de tabelas, gráficos e figuras e o sumário agora seguem a numeração real). Há 5 comentários novos dela (título desconfigurado em dois lugares, «Every Day Counts», «HRT – [verificar definição]» e PRISMA-P 2015). Ela apagou 8 comentários antigos do Claude (D-047, D-052, D-061, D-069 e D-070), e uma tabela de layout que só envolvia o parágrafo «O índice ci captura…» saiu, com o texto mantido.
+- **Edições diretas dela que parecem acidentais (não alteradas, a confirmar no sprint):** referências cruzadas novas no meio de frases («classificado pela Tabela 1ABNT NBR 17246-1», «três faixas Tabela 3pela ABNT», «…auditar a decisão.Tabela 7»); dois links repetidos para github.com/kielima/emisses-cimento-edgar no início do 1.º parágrafo de «Concreto Convencional»; o link da notícia do MCTI sobre a NDC colado no início da referência BURNHAM e ANDERSON.
+- Backup da versão anterior do projeto: `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_0920_antes_da_versao_da_Kie.docx` (md5 590b6eba…).
+
+md5 da v21 ao fim da execução: 9be25970259cd1685010051c8c5e39e9
