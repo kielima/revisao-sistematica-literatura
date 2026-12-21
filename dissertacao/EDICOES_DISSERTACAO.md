@@ -828,3 +828,11 @@ md5 da v21 ao fim da execução: 6efbe82070c43e2c49a8a43b49947388
 - **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_2030_antes_D100.docx` (md5 6efbe820…).
 
 md5 da v21 ao fim da execução: a1b3cacdd1ec52d59ad831dfd517c1bf
+
+## D-101 — Auditoria manual enxuta: amostra sorteada e planilha cega (21/12/2026)
+
+- **Pedido:** a Kiê pelo Duet («A versão enxuta.»), para dar uma porcentagem de confiabilidade às decisões tomadas com IA.
+- **Amostra (semente 20261221, 95 itens):** Etapa 1, 30 (15 aceitos, 15 rejeitados em E1_moldavel/E1_construcao); Etapa 2, 20 (10 aceitos, 10 rejeitados); 30 pares fck × CO₂ de 30 estudos distintos do `dados_metanalise.csv` (24 do estrato principal, 6 de sensibilidade); 15 estudos Elegíveis com QA–QG.
+- **Arquivos:** planilha cega `/mnt/project-files/dissertacao/auditoria_manual/AUDITORIA_MANUAL_cega_2026-12-21.xlsx` (3 sessões, só colunas amarelas para preencher); gabarito da IA em `gabarito_ia_nao_abrir/` (fora do repositório, para não ficar visível; o script refaz a amostra, conferido por md5 82b16784…). Script `dissertacao/auditoria_manual/sortear_amostra.py`.
+- **Regras fixas:** a Kiê responde sem ver as respostas da IA; estrato com limite inferior de Wilson (95%) abaixo de 90% recebe mais 20 itens; erros são reportados e só se corrigem os dados congelados com nova decisão dela; o resultado vai para a 3.1.5 (comentário 430) como tabela e para a 7.1 numa frase.
+- **Estado:** à espera das respostas da Kiê. Nada mudou na v21.
