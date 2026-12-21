@@ -588,3 +588,20 @@ md5 da v21 ao fim da execução: 85ff142204547a03d3c087134aa4149f
 - **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_1025_antes_D080.docx` (md5 85ff1422…).
 
 md5 da v21 ao fim da execução: 4daa32a7bd656d51610696d3a97ccdad
+
+## D-081 — Uma única revisora humana, com agentes de IA (PRISMA 2020, itens 8, 9 e 11) (21/12/2026)
+
+- **Origem:** Kiê pelo Duet, 21/12: «Foi só eu com IA.» (pergunta sobre quem conferiu a triagem). O pedido do coordenador foi declarar isso no Método e atualizar o checklist.
+- **3.1.4 (triagem):** frase nova. A seleção teve uma única revisora humana, apoiada por agentes de IA (Claude). Os lotes foram auditados por amostragem, e os casos duvidosos foram decididos pela autora com o artigo completo. Não houve segundo revisor.
+- **3.1.5 (extração):** uma única revisora humana, sem extração em dupla e sem contato sistemático com os autores.
+- **3.1.6 (qualidade):** a pontuação QA–QG foi dada por agentes de IA, sob supervisão da autora, sem avaliação em dupla.
+- **7.1 (limitações):** frase nova sobre a ausência de dupla checagem, com a rastreabilidade do local de origem de cada valor.
+- **Apêndice I (checklist PRISMA 2020):**
+  - O item 8 passou a «Sim».
+  - O item 11 passou a «Sim».
+  - O item 9 continua «Parcial», só porque o Apêndice II traz o prompt da triagem e não o da extração.
+- **Item 26 (conflito de interesses):** continua à espera da resposta da Kiê.
+- **Script:** `/mnt/project-files/dissertacao/scripts_tarefa_agendada/aplicar_D081_revisora_unica.py`. O validador passou sem erro com `--author Claude` e depois de aceitar; ficaram 0 revisões abertas.
+- **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_1040_antes_D081.docx` (md5 4daa32a7…).
+
+md5 da v21 ao fim da execução: 4d8dcdc231372f492b446677e754971d
