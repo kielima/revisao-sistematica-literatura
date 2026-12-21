@@ -698,3 +698,36 @@ md5 da v21 ao fim da execução: f6d6774bcf4b04be4490ab0e081ec6fc
 - **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_1630_antes_D088.docx` (md5 f6d6774b…).
 
 md5 da v21 ao fim da execução: 3b45bc76ba704ec180d22753e6c92eba
+
+## D-090 — Prompt de extração no Apêndice II (S-17 d, 21/12/2026)
+
+- **Origem:** Kiê pelo Duet, 21/12: «trocar o prompt do Apêndice».
+- **Decisão de aplicação:** o prompt do n8n continua no apêndice, porque a seção da triagem remete a ele («o fluxo e o prompt dessa versão constam do Apêndice II»). O prompt de extração entrou depois dele.
+- **Mudanças:**
+  - O título do apêndice passou a ser «APÊNDICE II - configuração da plataforma n8n e prompt de extração».
+  - Entrou um parágrafo de introdução. Ele diz que o prompt original das nove variáveis (Cowork) não foi guardado e que os prompts por lote estão no repositório.
+  - Entrou a transcrição de `lotes_sem_par/PROMPT.md`: a rodada de leitura integral de 27/09/2026, com 26 lotes. Saiu só a marcação Markdown.
+  - Remissões ao exemplo do Apêndice II foram postas na 3.1.5 e no item 9 do checklist PRISMA.
+- Cópia do prompt usado: `scripts_tarefa_agendada/PROMPT_lotes_sem_par.md` (pasta do projeto).
+
+## D-091 — Gráfico 3 (IMBIE) e Figura 9 (VOSviewer) em português (#1092, #1120, 21/12/2026)
+
+- **Origem:** as duas últimas correções da banca de qualificação. Kiê pelo Duet, 21/12: «Pede pro mestrado refazer as duas».
+- **Gráfico 3:**
+  - Foram traduzidos os rótulos: «Altimetria», «Balanço de massa superficial», «Taxa de variação (m/ano)», e a escala passou a usar vírgula decimal. Os mapas não mudaram.
+  - A legenda original (The IMBIE Team, 2020, Figura 1) confirma as duas linhas: altimetria por radar (ERS, ENVISAT e CryoSat-2) e modelo de balanço de massa superficial HIRHAM5. A legenda foi conferida no manuscrito aceito (White Rose eprints 158669).
+  - Correção no texto: «entre 2003 e 2019» passou a «entre 1992 e 2017, em períodos de cinco anos», que é o que o gráfico mostra.
+  - A fonte passou a ser «The IMBIE Team (2020), com tradução nossa».
+- **Figura 9:**
+  - Os arquivos do VOSviewer desta busca não estão no projeto. A pasta `BUSCA 01` tem outro mapa, de 32 termos. Por isso os 84 rótulos foram traduzidos e redesenhados sobre o mesmo mapa: o texto em inglês foi apagado por inpainting e os rótulos esmaecidos foram cobertos por um fundo branco translúcido.
+  - Um rótulo esmaecido ilegível também no original ficou como estava.
+  - A fonte passou a ser «…com os termos traduzidos para o português pela autora».
+- **Imagens:** `figuras_traduzidas/Grafico3_IMBIE_pt.png` e `figuras_traduzidas/Figura9_VOSviewer_pt.png`. Scripts: `grafico3_traduz.py` e `figura9_traduz_rotulos.py` (pasta do projeto).
+
+### Script, validação e backup (D-090 e D-091)
+
+- **Script:** `aplicar_D090_D091_apendice_figuras.py`. As imagens foram trocadas em `word/media/image3.png` e `image15.png`.
+- **Validação:** o validador passou com 0 revisões abertas, +33 parágrafos e 134 páginas no PDF renderizado. As duas figuras foram conferidas no render (p. 22 e 54).
+- **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_1730_antes_D090.docx` (md5 3b45bc76…).
+
+md5 da v21 ao fim da execução: c84f4691ea1d32a59c3d249fca8929a8
