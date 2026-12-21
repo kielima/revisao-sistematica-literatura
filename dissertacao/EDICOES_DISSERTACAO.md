@@ -622,3 +622,17 @@ md5 da v21 ao fim da execução: 4d8dcdc231372f492b446677e754971d
 - **Script:** `aplicar_D083_conflito.py`. O validador passou sem erro com `--author Claude` e depois de aceitar; ficaram 0 revisões abertas.
 
 md5 da v21 ao fim da execução: 5c4ddaf448f5e46947b5e1751c4cc75e
+
+## D-084 — Referência do artigo no 7th fib Congress (#1985) (21/12/2026)
+
+- **Origem:** tarefa #1985, pedida pela Kiê pelo Duet (21/12). A busca no Gmail não achou nada; o PDF das pp. 3141–3150 dos anais está em `relatorio_2S2026/comprovantes/`.
+- **Publicações:** citação «(Jacintho et al., 2026)» depois do título do artigo.
+- **Referência nova:** JACINTHO, Ana Elisabete P. G. A.; LIMA, Kiê T.; SANTOS, Lucas G.; FORTI, Nádia C. S.; PIMENTEL, Lia L. Comparison of CO₂ emission of concretes with recycled aggregates and UHPC. In: FIB CONGRESS, 7., 2026, Lisboa. **Structural Concrete 2050: towards carbon neutrality, AI design, and robotic construction**. Proceedings of the 7th fib Congress. Edited by E. Júlio, P. Fernandes, J. Bogas, H. Costa and J. Gonilha. Lausanne: fib, 2026. p. 3141-3150. (fib Proceedings, n. 74).
+- **Fontes dos dados:**
+  - O PDF dá os autores, os editores (impressos na folha de rosto dos anais), as datas e as páginas.
+  - A loja da fib dá a série «fib Proceedings No. 74» e a sede (Lausanne).
+  - Os anais não têm ISBN nem DOI, por isso a referência não os traz.
+- **Script:** `aplicar_D084_fib2026.py`. O validador passou sem erro com `--author Claude` e depois de aceitar; ficaram 0 revisões abertas.
+- **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_1120_antes_D084.docx` (md5 5c4ddaf4…).
+
+md5 da v21 ao fim da execução: 9e5895e0918a1ad93f088beccec8e451
