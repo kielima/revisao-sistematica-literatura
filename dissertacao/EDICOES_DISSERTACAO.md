@@ -545,3 +545,13 @@ md5 da v21 ao fim da execução: 2868d5f8c7f96090699671b333c0371e
 - Backup: `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_0930_antes_D077.docx` (md5 2868d5f8…).
 
 md5 da v21 ao fim da execução: 7b0a8de20d288967c878027675c8eb58
+
+## D-078 — Acordo de Paris e corte do IPCC (sprint de 21/12/2026)
+
+- **Pedido:** Kiê, 21/12/2026, pelo Duet: «Pode corrigir.» (item 4 da seção 2 da `LEITURA_CRITICA_BANCA.md`, opção «corrigir com IPCC e Decreto»).
+- **Alterado (alterações controladas, aceitas):** na seção 1.1.1, «…Acordo de Paris (2015), que estabelece redução de 45% das emissões até 2030 e neutralidade de carbono até 2050» passou a: «…que fixa o objetivo de manter o aumento da temperatura média global bem abaixo de 2 °C em relação aos níveis pré-industriais e de buscar limitá-lo a 1,5 °C (Brasil, 2017). Para o limite de 1,5 °C, as emissões globais de GEE precisam cair 43% até 2030 em relação a 2019, e as de CO₂ precisam chegar a zero líquido no início da década de 2050 (IPCC, 2023c, p. 20-21).» Conferido no PDF do Resumo para Formuladores de Políticas do Relatório Síntese do AR6 (B.6.1, p. 20; Tabela SPM.1, p. 21: GEE 43 [34–60]% em 2030).
+- **Referências novas:** BRASIL. Decreto nº 9.073, de 5 de junho de 2017 (DOU seção 1, p. 3, 6 jun. 2017, conferido na base da Câmara); IPCC. Summary for Policymakers. In: Climate Change 2023: Synthesis Report, 2023c, p. 1-34, DOI 10.59327/IPCC/AR6-9789291691647.001.
+- Script: `/mnt/project-files/dissertacao/scripts_tarefa_agendada/aplicar_D078_paris.py` (`NOACCEPT=1` para validar). Validador sem erro com `--author Claude` e depois; 0 revisões abertas.
+- Backup: `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_0945_antes_D078.docx` (md5 7b0a8de2…).
+
+md5 da v21 ao fim da execução: 834178083a12010bda99b9cee9ba9c1a
