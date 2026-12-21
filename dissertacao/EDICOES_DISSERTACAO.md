@@ -776,3 +776,13 @@ md5 da v21 ao fim da execução: 42d8cda9aa1d18502bb20d8f667f75cc
 - **Backups:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_1915_antes_resolver_EDC.docx`, `…_1920_antes_resolver_257.docx` e `…_1925_antes_apagar_comentarios.docx`.
 
 md5 da v21 ao fim da execução: f6185505d2b0d719ef3b80a7937eee1f
+
+## D-096 — Por que o objetivo do crédito de carbono ficou de fora, na Conclusão (item 11 da leitura crítica, 21/12/2026)
+
+- **Pedido:** a Kiê aprovou pelo Duet («Pode pôr», 21/12, 10h42).
+- **Texto acrescentado** depois de «…que se limitou às emissões de CO₂eq.»: «Esse objetivo exigiria a aplicação a um caso concreto, com custos e uma linha de base de emissões definidos, e o escopo final da pesquisa ficou restrito à metanálise das emissões publicadas nos estudos incluídos.»
+- **Fonte:** decisão da Kiê de 13/12/2026 (S-38, escopo só metanálise). A resposta para a defesa está no item 11 de LEITURA_CRITICA_BANCA.md.
+- **Script:** `aplicar_D096_credito_carbono.py`. Validação sem erros, 0 revisões abertas.
+- **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_1930_antes_D096.docx` (md5 f6185505…).
+
+md5 da v21 ao fim da execução: bd57d172b059d2818eea78d03418ea70
