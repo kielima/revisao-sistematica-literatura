@@ -743,3 +743,14 @@ md5 da v21 ao fim da execução: c84f4691ea1d32a59c3d249fca8929a8
 - **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_1830_antes_D092.docx` (md5 c84f4691…).
 
 md5 da v21 ao fim da execução: c83cb69860e1cb8719522be98e014f99
+
+## D-093 — Corte 4,0/7 mantido; frase na 3.1.6 sobre o 7.º item (item 5 da leitura crítica, 21/12/2026)
+
+- **Pedido:** a Kiê perguntou se o corte 4,0 devia mudar com o 7.º item. Depois da análise, respondeu pelo Duet: «Pode deixar a opção 1, pode manter 4.» (21/12, 10h32).
+- **Análise:** a regra é o terço inferior, fixada a 24/08/2026 (CRITERIOS_E_NUANCES_RSL.md; D-008). Com 6 itens o corte caía em 4,0/6, e com 7 itens continua em 4,0/7, porque 382 dos 466 estudos têm QG = 0; só 4 estudos mudaram de estrato. Opções consideradas: 5,0/7 (proporção 4/6) põe 252 estudos (54%) na sensibilidade; 3,5/7 põe 65; um terço da escala (2,33) põe 13; o 4,0 só nos 6 itens originais põe 107. Nenhum número congelado muda.
+- **Texto acrescentado** no fim do 2.º parágrafo dos estratos da 3.1.6: «A regra dos terços foi fixada em agosto de 2026 na escala de seis itens, em que o corte também caía em 4,0; a inclusão do sétimo item (QG, intervalo de confiança), em setembro de 2026, alterou o estrato de apenas quatro estudos.»
+- **Script:** `aplicar_D093_corte_qualidade.py`. Revisão do Claude aceita; comentário de fonte mantido.
+- **Validação:** validador sem erros, 0 revisões abertas, diff de texto só no parágrafo alterado.
+- **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_1845_antes_D093.docx` (md5 c83cb698…).
+
+md5 da v21 ao fim da execução: 68aa0c5cf857bbef3169b5df37e16e07
