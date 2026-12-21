@@ -786,3 +786,14 @@ md5 da v21 ao fim da execução: f6185505d2b0d719ef3b80a7937eee1f
 - **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_1930_antes_D096.docx` (md5 f6185505…).
 
 md5 da v21 ao fim da execução: bd57d172b059d2818eea78d03418ea70
+
+## D-097 — Khozin et al. (2020): 865 kg de CO₂ por tonelada de clínquer, na 2.1 (item 6 da leitura crítica, 21/12/2026)
+
+- **Pedido:** a Kiê aprovou pelo Duet («Pode aplicar», 21/12, 11h05).
+- **Troca:** as duas frases «Na prática, para cada tonelada de cimento… 0,12-0,17 tCO₂ (Khozin; Khokhryakov; Nizamov, 2020)…» passaram a «Na produção do clínquer, principal componente do cimento Portland, a descarbonatação do calcário libera pelo menos 535 kg de CO₂ por tonelada, e a queima de combustíveis fósseis, cerca de 330 kg, o que soma cerca de 865 kg de CO₂ por tonelada de clínquer (Khozin; Khokhryakov; Nizamov, 2020, p. 2), sem considerar a reabsorção posterior por carbonatação.»
+- **Fonte:** PDF do artigo, p. 2: «no less than 535 kg CO2 per 1 ton of clinker», «about 330 kg», e o total impresso como 835 kg, embora as parcelas somem 865. A unidade é a tonelada de clínquer; só o resumo fala em cimento. A estimativa de 0,12–0,17 t por tonelada de concreto não está no artigo e saiu. O comentário de fonte registra isso.
+- **Comentário apagado:** o 392 (D-080), que pedia a conferência no PDF; texto guardado em `COMENTARIOS_APAGADOS_v21_2026-12-21.csv`.
+- **Script:** `aplicar_D097_khozin_clinquer.py`. Validação sem erros, 0 revisões abertas.
+- **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_1945_antes_D097.docx` (md5 bd57d172…).
+
+md5 da v21 ao fim da execução: e1146ecfc4112191dd3c7915c2c0296a
