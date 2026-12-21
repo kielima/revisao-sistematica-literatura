@@ -766,3 +766,13 @@ md5 da v21 ao fim da execução: 68aa0c5cf857bbef3169b5df37e16e07
 - **Backup:** versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_1900_antes_D094.docx (md5 68aa0c5c…).
 
 md5 da v21 ao fim da execução: 42d8cda9aa1d18502bb20d8f667f75cc
+
+## D-095 — Comentários resolvidos apagados da v21, com o texto guardado no repositório (21/12/2026)
+
+- **Pedido:** a Kiê, pelo Duet, primeiro resolveu os dois comentários do EDC («Pode resolver»; a sigla fica, porque aparece na 2.6) e os comentários do Claude que só registravam motivo ou estavam superados («Pode resolver»). Depois perguntou «Você não consegue apagar os comentários resolvidos?» e aprovou «Pode apagar assim»: guardar o texto e só depois apagar.
+- **Exportação:** `dissertacao/COMENTARIOS_APAGADOS_v21_2026-12-21.csv`, com 267 comentários (262 do Claude e 5 da Kiê, todos já resolvidos). Colunas: id, autor, data, registro (D-xxx/F-xx), trecho anotado e texto. A contagem foi conferida e nenhum texto está vazio.
+- **Apagados no Word:** os 267 comentários e os 801 marcadores (início, fim e referência) em document.xml, comments.xml, commentsExtended.xml, commentsIds.xml e commentsExtensible.xml. O texto da dissertação não mudou (diff vazio). O validador passou.
+- **Ficam 9 comentários abertos, em 3 assuntos que dependem da Kiê:** 7 normas sem PDF na pasta (ids 118, 119, 120, 159, 160, 165 e 202), o «cerca de 865 kg» de Khozin et al. (392) e o trecho provisório da auditoria manual (430, D-094).
+- **Backups:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_1915_antes_resolver_EDC.docx`, `…_1920_antes_resolver_257.docx` e `…_1925_antes_apagar_comentarios.docx`.
+
+md5 da v21 ao fim da execução: f6185505d2b0d719ef3b80a7937eee1f
