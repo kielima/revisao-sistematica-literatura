@@ -1,0 +1,47 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+body{margin:0;background:#fff;font-family:"Liberation Sans",Arial,sans-serif;color:#000}
+#c{position:relative;width:900px;height:1040px}
+.b{position:absolute;border:1.5px solid #000;padding:8px 10px;box-sizing:border-box;font-size:15px;line-height:1.3;background:#fff}
+.b b{font-weight:bold}
+.side{position:absolute;left:0;width:34px;background:#cfe0f1;border:1.5px solid #000;box-sizing:border-box;display:flex;align-items:center;justify-content:center}
+.side span{transform:rotate(-90deg);white-space:nowrap;font-weight:bold;font-size:15px}
+.top{position:absolute;left:50px;top:0;width:850px;height:40px;background:#f6d48f;border:1.5px solid #000;box-sizing:border-box;display:flex;align-items:center;justify-content:center;font-weight:bold;font-size:15px}
+svg{position:absolute;left:0;top:0}
+ul{margin:2px 0 0 0;padding-left:18px}
+</style></head><body><div id="c">
+<div class="top">Identificação de estudos por meio de bases de dados</div>
+<div class="side" style="top:55px;height:200px"><span>Identificação</span></div>
+<div class="side" style="top:270px;height:465px"><span>Triagem</span></div>
+<div class="side" style="top:750px;height:285px"><span>Inclusão</span></div>
+
+<div class="b" style="left:50px;top:55px;width:420px;height:200px">Registros identificados nas bases de dados (n = 5.093):<ul style="line-height:1.25"><li>Web of Science (n = 1.917)</li><li>Scopus (n = 1.427)</li><li>Engineering Village (n = 763)</li><li>MDPI (n = 475)</li><li>ScienceDirect (n = 411)</li><li>BDTD (n = 72)</li><li>SciELO (n = 28)</li></ul></div>
+<div class="b" style="left:540px;top:110px;width:360px;height:90px">Registros removidos antes da triagem:<ul><li>Duplicatas (n = 2.630)</li></ul></div>
+
+<div class="b" style="left:50px;top:285px;width:420px;height:70px">Registros triados por metadados (Etapa 1)<br>(n = 2.463)</div>
+<div class="b" style="left:540px;top:270px;width:360px;height:120px">Registros excluídos na Etapa 1 (n = 272):<ul><li>aplicação fora da construção (n = 190)</li><li>material não moldável (n = 72)</li><li>tipo de documento (n = 9)</li><li>publicado antes de 2006 (n = 1)</li></ul></div>
+
+<div class="b" style="left:50px;top:425px;width:420px;height:70px">Relatórios buscados para recuperação<br>(n = 2.191)</div>
+<div class="b" style="left:540px;top:425px;width:360px;height:70px">Relatórios não recuperados<br>(n = 6)</div>
+
+<div class="b" style="left:50px;top:575px;width:420px;height:70px">Relatórios avaliados quanto à elegibilidade<br>(Etapas 2 e 3) (n = 2.185)</div>
+<div class="b" style="left:540px;top:555px;width:360px;height:150px">Relatórios excluídos (n = 1.661):<ul><li>Etapa 2, sem resistência à compressão própria pareável a um CO₂eq próprio (n = 1.303)</li><li>Etapa 2, sem CO₂eq absoluto (n = 340)</li><li>Etapa 3, material geograficamente restrito (n = 18)</li></ul></div>
+
+<div class="b" style="left:50px;top:765px;width:420px;height:70px">Relatórios que atenderam às Etapas 2 e 3<br>(n = 524)</div>
+<div class="b" style="left:540px;top:765px;width:360px;height:70px">Revisões sem ACV própria, fora da síntese<br>(n = 58)</div>
+
+<div class="b" style="left:50px;top:880px;width:420px;height:155px">Estudos incluídos na revisão (n = 466), pontuados na Etapa 4:<ul><li>estrato principal (n = 362)</li><li>estrato de sensibilidade (n = 104)</li></ul>Estudos com par fck × CO₂eq na metanálise (n = 398; 1.498 pares)</div>
+
+<svg width="900" height="1040"><defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<g stroke="#000" stroke-width="1.5" marker-end="url(#a)">
+<line x1="260" y1="255" x2="260" y2="283"/>
+<line x1="470" y1="155" x2="538" y2="155"/>
+<line x1="260" y1="355" x2="260" y2="423"/>
+<line x1="470" y1="320" x2="538" y2="320"/>
+<line x1="260" y1="495" x2="260" y2="573"/>
+<line x1="470" y1="460" x2="538" y2="460"/>
+<line x1="260" y1="645" x2="260" y2="763"/>
+<line x1="470" y1="610" x2="538" y2="610"/>
+<line x1="470" y1="800" x2="538" y2="800"/>
+<line x1="260" y1="835" x2="260" y2="878"/>
+</g></svg>
+</div></body></html>
