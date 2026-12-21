@@ -836,3 +836,14 @@ md5 da v21 ao fim da execução: a1b3cacdd1ec52d59ad831dfd517c1bf
 - **Arquivos:** planilha cega `/mnt/project-files/dissertacao/auditoria_manual/AUDITORIA_MANUAL_cega_2026-12-21.xlsx` (3 sessões, só colunas amarelas para preencher); gabarito da IA em `gabarito_ia_nao_abrir/` (fora do repositório, para não ficar visível; o script refaz a amostra, conferido por md5 82b16784…). Script `dissertacao/auditoria_manual/sortear_amostra.py`.
 - **Regras fixas:** a Kiê responde sem ver as respostas da IA; estrato com limite inferior de Wilson (95%) abaixo de 90% recebe mais 20 itens; erros são reportados e só se corrigem os dados congelados com nova decisão dela; o resultado vai para a 3.1.5 (comentário 430) como tabela e para a 7.1 numa frase.
 - **Estado:** à espera das respostas da Kiê. Nada mudou na v21.
+
+## D-102 — EN 15804:2012+A2:2019 conferida no PDF; fecha o comentário 202 (S-07, 21/12/2026)
+
+- **Pedido:** aviso do Duet de que a Kiê pôs a norma no Dropbox (`/Normas/EN-15804-A2.pdf`, edição dinamarquesa DS/EN 15804:2012+A2:2019, texto do CEN, PDF escaneado lido por OCR).
+- **Conferência:** seções 6.2.2 e 6.2.3, p. 17: A1 extração e processamento, A2 transporte até o fabricante, A3 fabricação, A4 transporte até a obra; A1 a A3 podem ser declarados como A1-3. Tabela 3, p. 36: 13 indicadores centrais, com GWP-total, fossil, biogenic e luluc. A referência (EN 15804:2012+A2:2019, CEN, 2019) bate com a edição.
+- **Mudanças:** «módulos A1, A2, A3 e A4 da EN 15804» ganha «(CEN, 2019, p. 17)»; a frase dos 13 indicadores e da separação do GWP ganha «CEN, 2019, Tabela 3, p. 36» antes das duas fontes secundárias. O número 7 da versão +A1 continua só nas fontes secundárias.
+- **Comentário apagado:** 202; texto guardado em `COMENTARIOS_APAGADOS_v21_2026-12-21.csv`. Cópia do PDF em `/mnt/project-files/dissertacao/referencias_normas/`.
+- **Script:** `aplicar_D102_en15804.py`. Validação sem erros, 0 revisões abertas.
+- **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_2045_antes_D102.docx` (md5 a1b3cacd…).
+
+md5 da v21 ao fim da execução: cf470d9ddd8bd0702bcaf337ef81c2c6
