@@ -847,3 +847,10 @@ md5 da v21 ao fim da execução: a1b3cacdd1ec52d59ad831dfd517c1bf
 - **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_2045_antes_D102.docx` (md5 a1b3cacd…).
 
 md5 da v21 ao fim da execução: cf470d9ddd8bd0702bcaf337ef81c2c6
+
+## D-103 — Auditoria manual dividida em 34 blocos pequenos (21/12/2026)
+
+- **Pedido:** Kiê pelo Duet, 21/12: «Parece muito trabalhoso, eu tenho TDAH, quebre isso em tarefa menores e mais alcançáveis com objetivos que pareçam mais realistas pra mim executar manualmente.»
+- **O que mudou:** a planilha cega da D-101 virou 34 arquivos em `/mnt/project-files/dissertacao/auditoria_manual/blocos/`, cada um com uma meta de uma linha («Bloco n de 34: …») e de 7 a 14 min: Etapa 1 em 6 blocos de 5 resumos; Etapa 2 em 10 blocos de 2 PDFs; pares em 10 blocos de 3; qualidade em 7 blocos de 2 e 1 de 1. Datas sugeridas de 22/12 a 13/01 (sem 24, 25 e 31/12 nem 01/01), em caixinhas na S-52 do TAREFAS_DISSERTACAO.md.
+- **Não mudou:** a amostra, a semente 20261221, as regras da D-101 e o gabarito.
+- **Script:** `dissertacao/auditoria_manual/dividir_blocos.py`.
