@@ -605,3 +605,20 @@ md5 da v21 ao fim da execução: 4daa32a7bd656d51610696d3a97ccdad
 - **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_1040_antes_D081.docx` (md5 4daa32a7…).
 
 md5 da v21 ao fim da execução: 4d8dcdc231372f492b446677e754971d
+
+## D-082 — Fonte do «30–45%» do UHPC álcali-ativado (21/12/2026)
+
+- **Origem:** sprint dos comentários, item 6 da `LEITURA_CRITICA_BANCA.md`; a frase não tinha citação.
+- **Mudança:** «Outra pesquisa recente mostrou…» passou a «Glanz et al. (2023) mostraram…». O estudo (Frontiers in Built Environment, v. 9, 1196246) já estava nas Referências.
+- **Números:** «cerca de 30-45%» passou a «32% a 45%» das emissões de CO₂. O trade-off ficou explícito: pegada de energia 44% a 83% maior, causada pelo ativador alcalino. Os dois valores foram conferidos no resumo do PDF.
+- **Script:** `aplicar_D082_glanz.py`. O validador passou sem erro com `--author Claude` e depois de aceitar; ficaram 0 revisões abertas.
+- **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_1100_antes_D082.docx` (md5 4d8dcdc2…), comum à D-083.
+
+## D-083 — Declaração de conflito de interesses (PRISMA 2020, item 26) (21/12/2026)
+
+- **Origem:** Kiê pelo Duet, 21/12: «Pode», ao texto proposto.
+- **3.1.1 (Protocolo):** parágrafo novo depois da disponibilidade dos registros: «Declaração de conflito de interesses: a autora é empregada da Sudeste Pré-Fabricados desde setembro de 2026. A empresa não financiou esta pesquisa nem participou do desenho, da análise ou da redação. A pesquisa contou com bolsa CAPES. Não há outros conflitos de interesse a declarar.»
+- **Checklist PRISMA:** o item 26 passou a «Sim», com a seção 3.1.1.
+- **Script:** `aplicar_D083_conflito.py`. O validador passou sem erro com `--author Claude` e depois de aceitar; ficaram 0 revisões abertas.
+
+md5 da v21 ao fim da execução: 5c4ddaf448f5e46947b5e1751c4cc75e
