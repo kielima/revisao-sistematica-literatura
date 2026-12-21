@@ -854,3 +854,14 @@ md5 da v21 ao fim da execução: cf470d9ddd8bd0702bcaf337ef81c2c6
 - **O que mudou:** a planilha cega da D-101 virou 34 arquivos em `/mnt/project-files/dissertacao/auditoria_manual/blocos/`, cada um com uma meta de uma linha («Bloco n de 34: …») e de 7 a 14 min: Etapa 1 em 6 blocos de 5 resumos; Etapa 2 em 10 blocos de 2 PDFs; pares em 10 blocos de 3; qualidade em 7 blocos de 2 e 1 de 1. Datas sugeridas de 22/12 a 13/01 (sem 24, 25 e 31/12 nem 01/01), em caixinhas na S-52 do TAREFAS_DISSERTACAO.md.
 - **Não mudou:** a amostra, a semente 20261221, as regras da D-101 e o gabarito.
 - **Script:** `dissertacao/auditoria_manual/dividir_blocos.py`.
+
+## D-104 — Sumário e listas de figuras, gráficos e tabelas atualizados (S-01/#1944, 21/12/2026)
+
+- **Pedido:** a Kiê pelo Duet (21/12): «Você não consegue fazer isso?», sobre atualizar o sumário e as três listas, que antes só o Word refazia.
+- **Como:** o LibreOffice (headless) abriu a v21 e atualizou os 4 índices. As fontes Liberation têm a mesma métrica de Arial e Times New Roman. O resultado de cada campo TOC foi refeito no XML original, no formato do Word: hyperlink e PAGEREF para o marcador _Toc do título ou da legenda. Foram criados 7 marcadores _Toc novos, para as legendas e os títulos que ainda não tinham. Nada fora dos 4 campos mudou: o diff de texto só toca as listas e o sumário, e a validação passou sem erros.
+- **Antes e depois:** as entradas antigas eram de versões anteriores (Figura 11 no lugar da Figura 1, por exemplo), com página «1» em tudo, e a lista de gráficos tinha 9 itens. Agora são 15 figuras, 13 gráficos, 21 tabelas e 61 entradas no sumário, com as páginas da paginação calculada (135 páginas).
+- **Limite:** o Word pode paginar com uma página de diferença do LibreOffice. A atualização dos campos ao abrir (`updateFields`, D-048) continua ligada; responder Sim no Word corrige isso. Esse passo está na «Conferência final» do TAREFAS_DISSERTACAO.md.
+- **Script:** `dissertacao/scripts/atualizar_listas_D104.py`.
+- **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_1250_antes_D104.docx` (md5 cf470d9d…).
+
+md5 da v21 ao fim da execução: 70ccb28d5b554b11e876c597f4490363
