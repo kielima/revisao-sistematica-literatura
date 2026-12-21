@@ -671,3 +671,30 @@ md5 da v21 ao fim da execução: 0ae32410e62b582853960a18efdbbd09
 - **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_1210_antes_D087.docx` (md5 0ae32410…).
 
 md5 da v21 ao fim da execução: f6d6774bcf4b04be4490ab0e081ec6fc
+
+## D-088 — Remissão do prompt de extração corrigida (S-17 d, 21/12/2026)
+
+- **Origem:** S-17 d, pedida pelo Duet a 21/12. A 3.1.5 dizia que a extração «aplicou um prompt estruturado (Apêndice II)», mas o Apêndice II traz o prompt da triagem no n8n.
+- **Achado:** o prompt original da extração das nove variáveis (Claude Cowork) não está guardado no projeto. Não aparece no repositório, no Dropbox nem na pasta da dissertação. Os prompts das extrações por lotes da metanálise estão em `lotes_*/PROMPT.md`, neste repositório, que é público.
+- **Mudanças:**
+  - A remissão «(Apêndice II)» saiu da frase da extração.
+  - No parágrafo da extração por pares entrou a frase «(as instruções de cada lote estão no repositório da pesquisa; Lima, 2026)».
+  - No checklist PRISMA, item 9, saiu a observação sobre o Apêndice II. Entrou «As instruções das extrações por lotes estão no repositório (Lima, 2026).». O item continua «Parcial» por haver uma única revisora humana.
+- Se a Kiê tiver o prompt do Cowork no computador dela, ele ainda pode entrar no Apêndice II.
+
+## D-089 — Referência da ABNT NBR 6118:2014 (S-49, 21/12/2026)
+
+- **Origem:** S-49. A frase da NBR 15116 na 3.2 cita «classes de agressividade I e II da ABNT NBR 6118:2014», mas as Referências só tinham a edição de 2023.
+- **Conferido no texto da NBR 15116:2021** (Dropbox `/Normas/ABNT NBR 15116, 2021.md`):
+  - A data vem da própria norma, em 5.2, p. 9: «limitada a 20 % da massa de agregados totais e a concretos das classes de agressividade I e II da ABNT NBR 6118:2014».
+  - Pela seção 2 da norma, numa referência datada só vale a edição citada.
+  - Por isso a frase fica como está e a edição de 2014 entra nas Referências, antes da de 2023: «ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS (ABNT). **NBR 6118**: projeto de estruturas de concreto: procedimento. Rio de Janeiro: ABNT, 2014.» Usou-se o mesmo formato da referência de 2023.
+- **Em aberto:** o PDF da NBR 6118:2014 não foi obtido. A norma é paga e não está no Dropbox nem no Drive. Só falta isso para fechar a S-49 como está escrita.
+
+### Script, validação e backup (D-088 e D-089)
+
+- **Script:** `aplicar_D088_D089_prompt_nbr6118.py`. Aceitou as próprias revisões e deixou 3 comentários com a fonte, que ficam.
+- **Validação:** o validador passou e ficaram 0 revisões abertas. O diff de texto mostra só as mudanças acima, com +1 parágrafo.
+- **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_1630_antes_D088.docx` (md5 f6d6774b…).
+
+md5 da v21 ao fim da execução: 3b45bc76ba704ec180d22753e6c92eba
