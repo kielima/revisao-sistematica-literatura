@@ -526,3 +526,13 @@ md5 da v21 ao fim da execução: 590b6eba45cca33375b4529ca1cd5cb6
 - Backup da versão anterior do projeto: `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_0920_antes_da_versao_da_Kie.docx` (md5 590b6eba…).
 
 md5 da v21 ao fim da execução: 9be25970259cd1685010051c8c5e39e9
+
+## D-076 — Figura 10: fluxograma PRISMA 2020 das 4 etapas (sprint de 21/12/2026)
+
+- **Pedido:** Kiê, 21/12/2026: sprint para resolver um a um os itens da seção 2 da `LEITURA_CRITICA_BANCA.md`, começando pelo item 2 (Figura 10 PRISMA, #1336).
+- **Alterado (alteração controlada, aceita):** a imagem da Figura 10, que ainda era o fluxograma da cascata antiga (C1–C8), foi trocada por um fluxograma no modelo de Page et al. (2021, Figura 1), em português, com os números da seção 3.1.7 e de `00_REFERENCIAS/PRISMA/FLUXOGRAMA_PRISMA_2020_DOC.md`. Os números são 5.093 registros, 2.630 duplicatas, 2.463 triados, 272 excluídos na Etapa 1, 2.191 buscados, 6 não recuperados, 2.185 avaliados, 1.661 excluídos (1.303 e 340 na Etapa 2, 18 na Etapa 3), 524 aprovados, 58 revisões sem ACV própria e 466 incluídos (362 no estrato principal e 104 no de sensibilidade). Em seguida vêm 398 estudos e 1.498 pares na metanálise. A legenda, a fonte («Autoria própria, com base em Page et al. (2021)») e a chamada «Figura 10» no texto não mudaram. O comentário da D-070 sobre a figura ficou marcado como resolvido.
+- Figura: `dissertacao/figuras/prisma_2020_4etapas.png` (2700 × 3120 px), gerada de `prisma_2020_4etapas.html` (Playwright, escala 3). As mesmas cópias estão na pasta do projeto `/mnt/project-files/dissertacao/figuras/`.
+- Script: `/mnt/project-files/dissertacao/scripts_tarefa_agendada/aplicar_D076_prisma.py` (`NOACCEPT=1` para validar). O validador não deu erro com `--author Claude` nem depois; 2 revisões aceitas, 0 abertas; python-docx abre; PDF do LibreOffice com 135 p. (figura na p. 67).
+- Backup: `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_0940_antes_D076.docx` (md5 9be25970…).
+
+md5 da v21 ao fim da execução: 2868d5f8c7f96090699671b333c0371e
