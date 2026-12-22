@@ -865,3 +865,41 @@ md5 da v21 ao fim da execução: cf470d9ddd8bd0702bcaf337ef81c2c6
 - **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-21_1250_antes_D104.docx` (md5 cf470d9d…).
 
 md5 da v21 ao fim da execução: 70ccb28d5b554b11e876c597f4490363
+
+## Execução agendada «Edições contínuas da dissertação» — 2026-12-22 (terça-feira)
+
+Último commit processado: 7528ec3ab43529e71aaf26a017af6d49fc015dd1
+
+- md5 da v21 no início = 70ccb28d… (igual ao fim da D-104): ninguém gravou a v21 desde 21/12. Nenhum .docx novo em `uploads/`, nenhuma revisão aberta, nenhum PR aberto.
+- Auditoria completa não devida (a última é de 19/12); foram revistas só as linhas afetadas da matriz. A leitura crítica no papel de banca não foi repetida. O texto foi lido inteiro à procura de erros de língua e de citação.
+
+### D-105 — Citações conferidas no PDF e revisão de língua (22/12/2026)
+
+**Conferido no PDF da fonte (conteúdo):**
+
+| Seção | Antes | Depois | Fonte |
+|---|---|---|---|
+| 3.1.8 | 75% dos estudos «adotam unidade funcional volumétrica ou mássica (tipicamente 1 m³ ou 1 kg de concreto)» | usam como unidade funcional um fluxo de referência (volume, área ou massa), p. 5; a variação é um desafio à comparabilidade, p. 6 | Backes et al., 2023. A unidade mais comum na fonte é 1 m² (36,1%), por isso «1 m³ ou 1 kg» não tinha apoio |
+| 3.2, Unidade Funcional | citação direta que não seguia o original e sem página | citação corrigida, p. 1, tradução nossa | Backes et al., 2023 (#0439) |
+| Discussão | «C65/70» | «C60/75» | Terán-Cuadrado et al., 2026: Tabela 1, Figuras 3 e 4 e conclusão; «C 65/70» só aparece no resumo do artigo. Agora igual à 3.1.8 |
+| 6.5 | carbonatação compensa 43% das «emissões de produção do cimento» | 43% das «emissões de processo do cimento no período, sem contar a queima de combustíveis» | Xi et al., 2016, p. 1. Agora igual à 1.1.2 |
+
+**Língua (sem mudar sentido nem números):** concordância («países que tiveram», «que o definem sejam atingidas», «foram encontradas», «foram identificadas»), grafia («Constituintes», «publica», «pós-fissuração», «monitora», «início à era»), «onde» → «em que», «desta/deste» para a própria pesquisa, vírgulas (inclusive as que sobravam junto do símbolo ci_t), frases emendadas por vírgula e conectivos da 7.2. «A força do UHPC» → «A resistência do UHPC».
+
+- 27 comentários novos no Word, um por mudança, com a fonte. Alterações aceitas (regra da Kiê de 07/12); os comentários ficam.
+- **Verificação:** validador da skill docx sem erros na versão controlada (autor Claude) e na versão aceita; diff de texto só com as mudanças previstas; 49 legendas SEQ, 24 tabelas e 31 desenhos, iguais antes e depois; comentários 15 → 42; 0 revisões abertas; 135 páginas no LibreOffice, como antes.
+- **Script:** `/mnt/project-files/dissertacao/scripts_tarefa_agendada/aplicar_D105.py`.
+- **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-22_0655_antes_D105.docx` (md5 70ccb28d…).
+
+### Relatório da execução
+
+1. **Conformidade:** 30 conformes, 0 divergentes, 0 ausentes, 0 sem respaldo, 3 em aberto no repositório (#12, #14 e o novo #33). Desde 19/12 foram atualizadas as linhas #3, #5, #6, #25 e #32.
+2. **Aplicado:** D-105 (tabela acima), tarefa #0439.
+3. **Tarefas marcadas:** #0439, «aplicado, aguarda OK da Kiê»; nota de estado na S-02.
+4. **Commits e PR:** este registro e a matriz, no PR desta execução.
+5. **Mudou no repositório desde 58b5eba:** só registros da dissertação (#414 a #454), `CADERNO_PUC_2025-08.md`, `ORIENTACAO_ANA_2025-08-11.md` e `CLAUDE.md`. Nada em `metanalise/`, nas planilhas, nos lotes ou em `00_REFERENCIAS/`.
+6. **Possíveis problemas no repositório:** B1–B4 seguem «por confirmar» no `DECISOES_METANALISE.md` e B7 também está sem fecho, embora o código e o texto aprovado (D-007) já os usem; o I² multinível do código não tem decisão registrada.
+7. **Bloqueado:** marcador «[RESULTADO DA AUDITORIA MANUAL, A PREENCHER]» na 3.1.5, até a Kiê terminar os 34 blocos (S-52); página de Heath e Mann (2012), S-02: a definição bate com o resumo do artigo, mas o PDF não abriu na Wiley nem no OSTI.
+8. **Perguntas abertas:** (a) registrar B1–B4 e B7 como fechadas no DECISOES, como estão no código e no texto; (b) registrar a fórmula do I² multinível e citá-la no Método; (c) S-12, ordem da 5.1.3 e medida de importância principal; (d) D-058, reescrever ou não o parágrafo das nove variáveis; (e) edições de 21/12 que parecem acidentais (D-075), se ainda houver alguma por confirmar; (f) PDF de Heath e Mann (2012); (g) OKs pendentes da lista de tarefas.
+
+md5 da v21 ao fim da execução: d545f8f734cb139f780b90610b0ebb60
