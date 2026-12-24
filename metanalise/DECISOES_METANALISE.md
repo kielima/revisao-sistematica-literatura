@@ -580,4 +580,4 @@ Script `metanalise/validar_a4.py` (só leitura) → `metanalise/transporte_a4_va
 
 **Alternativa testada e NÃO aplicada [por decidir pela Kiê]:** retirar o segmento do aço da Fig.5 (C 341/342/355/357; G 302/300/299/298 kg/m³) e pôr os 8 pares no resultado principal: ci 10,54 [9,88–11,21], 1.121 / 303; ligante álcali-ativado 5,31 → 5,43. Recomendação: não aplicar (o valor continua a incluir o transporte do aço e a conclusão não muda).
 
-**Onde os números mudam** (nada foi trocado ainda): `metanalise/perguntas_c/IMPACTO_F79_2026-12-24.md`.
+**Onde os números mudam** (trocado nos três lugares a 24/12, com o OK da Kiê («Pode trocar nos 3»): v21 (D-107), página e slide 32a (kielima-site PR #200)): `metanalise/perguntas_c/IMPACTO_F79_2026-12-24.md`.
