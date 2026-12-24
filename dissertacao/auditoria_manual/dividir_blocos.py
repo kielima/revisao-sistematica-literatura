@@ -61,6 +61,6 @@ for b, (aba, ls, cab, am, larg, fazer, mpi, lista) in enumerate(blocos, 1):
     nome = f'BLOCO_{b:02d}_de_{N}.xlsx'
     wb.save(os.path.join(PASTA, 'blocos', nome))
     itens = ', '.join(str(l[0]) for l in ls)
-    lista_md.append(f'- [ ] {data.strftime("%d/%m")} · Bloco {b} de {N} ({mpi * len(ls)} min): {fazer.format(n=len(ls), pdfs='PDF' if len(ls) == 1 else 'PDFs')}. Arquivo `blocos/{nome}` ({itens})')
+    lista_md.append(f'- [ ] {data.strftime("%d/%m")} · Bloco {b} de {N} ({mpi * len(ls)} min): {fazer.format(n=len(ls), pdfs="PDF" if len(ls) == 1 else "PDFs")}. Arquivo `blocos/{nome}` ({itens})')
 open(os.path.join(PASTA, 'blocos', 'LISTA_BLOCOS.md'), 'w').write('\n'.join(lista_md) + '\n')
 print(N, 'blocos'); print('\n'.join(lista_md))
