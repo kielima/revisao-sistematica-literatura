@@ -254,7 +254,6 @@
 "2951|HSC controle/referencia (CM), sem fibra NWF, sem microssilica (MS)": "opc",
 "2952|Argamassa ternaria MWTS10-BFS (10% MWTS + 30% escoria de alto-forno granulada [BFS])": "scm",
 "2952|Argamassa ternaria MWTS10-FA (10% lama de ETA calcinada [MWTS] + 30% cinza volante [FA], substituindo cimento)": "scm",
-"2966|Betao Portland Tipo I (C0-C100) e geopolimero (G0-G100), ambos com agregado reciclado, todos dimensionados para 30 MPa": "concreto_armado",
 "2999|Betao amassado com agua do mar (SW) e SCM (cinza volante, escoria, metacaulino), varias composicoes binarias/ternarias": "scm",
 "2999|CC-FW (betao, ligante 360 kg/m3, a/l 0,45, agua doce)": "opc",
 "2999|CC-SW (betao, ligante 360 kg/m3, a/l 0,45, agua do mar)": "opc",
@@ -1528,5 +1527,13 @@
 "3285|Edificio Veroeld (Reykjavik), cenario Con - sistema Structures em betao armado (30-32 MPa 2.780 m3 + 50 MPa 38 m3, armadura, serralharia, EPS, madeira)": "concreto_armado",
 "3852|Concreto CA-HC (475 kg/m3 de cimenticios: 403 PC + 71 FA, Tab.1; especificacao Caltrans, 25 MPa aos 28 d)": "scm",
 "3852|Concreto 300C-15FA (300 kg/m3 de cimenticios: 255 PC + 45 FA, Tab.1; mesmo alvo de 25 MPa aos 28 d)": "scm",
-"2666|Betao normal (NC), parede sandwich com la mineral, referencia (Amostra 5)": "concreto_armado"
+"2666|Betao normal (NC), parede sandwich com la mineral, referencia (Amostra 5)": "concreto_armado",
+"2966|C0 - concreto armado de cimento Portland CEM I, 0% de agregado reciclado": "concreto_armado",
+"2966|C25 - concreto armado de cimento Portland CEM I, 25% de agregado reciclado": "concreto_armado",
+"2966|C50 - concreto armado de cimento Portland CEM I, 50% de agregado reciclado": "concreto_armado",
+"2966|C100 - concreto armado de cimento Portland CEM I, 100% de agregado reciclado": "concreto_armado",
+"2966|G0 - concreto armado de geopolimero de escoria de alto-forno (GGBFS), 0% de agregado reciclado": "concreto_armado",
+"2966|G25 - concreto armado de geopolimero de escoria de alto-forno (GGBFS), 25% de agregado reciclado": "concreto_armado",
+"2966|G50 - concreto armado de geopolimero de escoria de alto-forno (GGBFS), 50% de agregado reciclado": "concreto_armado",
+"2966|G100 - concreto armado de geopolimero de escoria de alto-forno (GGBFS), 100% de agregado reciclado": "concreto_armado"
 }

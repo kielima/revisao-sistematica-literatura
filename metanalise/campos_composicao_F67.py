@@ -60,6 +60,13 @@ LIGANTE_LIDO = {
     1377: ("portland_adicoes", "SAMEER 2019: sílica ativa 135-164 kg/m3"),
     1378: ("portland_adicoes", "SAMEER 2019: sílica ativa 135-164 kg/m3"),
 }
+# F79 (Kiê, 2026-12-24): COLANGELO 2966 desdobrado nas 8 misturas (Tab.3 e 4, p. 1793–1794)
+LIGANTE_LIDO.update({o: ("alcali_ativado", "COLANGELO 2020 Tab.4: escória ativada com NaOH e silicato")
+                     for o in (2148, 2149, 2150, 2151)})
+LIGANTE_LIDO.update({o: ("portland", "COLANGELO 2020 Tab.3: só CEM I") for o in (804, 2145, 2146, 2147)})
+# (reciclado = agregado/fibra, reciclado_amplo = qualquer resíduo): C0 sem resíduo; G0 só com escória
+RECICLADO_LIDO = {804: ("nao", "nao"), 2148: ("nao", "sim")}
+RECICLADO_LIDO.update({o: ("sim", "sim") for o in (2145, 2146, 2147, 2149, 2150, 2151)})
 
 
 def ligante(x):
@@ -75,6 +82,8 @@ def ligante(x):
 
 
 def reciclado(x):
+    if x.obs_id in RECICLADO_LIDO:
+        return RECICLADO_LIDO[x.obs_id][0]
     if x.familia == "reciclado":
         return "sim"
     return "sim" if (x.papel in ("agregado", "fibra") and x.residuo == "sim") else "nao"
@@ -84,6 +93,8 @@ def reciclado(x):
 # (agrupamento «Reciclado» de kielima.com/metanalise) — qualquer resíduo no traço, também a substituir
 # cimento ou como precursor álcali-ativado. A coluna `reciclado` (F67, agregado/fibra) não muda.
 def reciclado_amplo(x):
+    if x.obs_id in RECICLADO_LIDO:
+        return RECICLADO_LIDO[x.obs_id][1]
     if reciclado(x) == "sim" or x.residuo == "sim":
         return "sim"
     return "nao"
@@ -96,6 +107,7 @@ m["reciclado"] = m.apply(reciclado, axis=1)
 m["inclui_armadura"] = (m.familia == "concreto_armado").map({True: "sim", False: "nao"})
 m["fonte_campos"] = m.papel.notna().map({True: "revarredura_2026-10-04", False: "derivado_da_familia"})
 m.loc[m.obs_id.isin(LIGANTE_LIDO), "fonte_campos"] = "composicao_lida_F68"
+m.loc[m.obs_id.isin(RECICLADO_LIDO), "fonte_campos"] = "composicao_lida_F79"
 m["nota_ligante"] = m.obs_id.map(lambda o: LIGANTE_LIDO.get(o, ("", ""))[1])
 cols = ["obs_id", "estudo", "estrato", "sem_bruto", "fck", "familia", "familia_res", "ligante",
         "reciclado", "inclui_armadura", "fonte_campos", "nota_ligante", "reciclado_amplo"]

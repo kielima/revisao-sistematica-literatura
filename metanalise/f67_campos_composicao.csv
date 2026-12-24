@@ -475,7 +475,7 @@ obs_id,estudo,estrato,sem_bruto,fck,familia,familia_res,ligante,reciclado,inclui
 801,2951,principal,0,71.3,opc,HPC,portland,nao,nao,revarredura_2026-10-04,,nao
 802,2952,sensibilidade,0,51.5,scm,HPC,portland_adicoes,nao,nao,revarredura_2026-10-04,,sim
 803,2952,sensibilidade,0,52.6,scm,HPC,portland_adicoes,nao,nao,revarredura_2026-10-04,,sim
-804,2966,principal,1,30.0,concreto_armado,Convencional,portland,nao,sim,revarredura_2026-10-04,,sim
+804,2966,principal,1,30.0,concreto_armado,Convencional,portland,nao,sim,composicao_lida_F79,COLANGELO 2020 Tab.3: só CEM I,nao
 805,3025,sensibilidade,0,20.0,opc,Convencional,portland,nao,nao,revarredura_2026-10-04,,nao
 806,3025,sensibilidade,0,25.0,opc,Convencional,portland,nao,nao,revarredura_2026-10-04,,nao
 807,3025,sensibilidade,0,32.0,opc,Convencional,portland,nao,nao,revarredura_2026-10-04,,nao
@@ -1497,3 +1497,10 @@ obs_id,estudo,estrato,sem_bruto,fck,familia,familia_res,ligante,reciclado,inclui
 2142,2731,sensibilidade,0,40.0,opc,Convencional,portland,nao,nao,derivado_da_familia,,nao
 2143,2731,sensibilidade,0,45.0,opc,Convencional,portland,nao,nao,derivado_da_familia,,nao
 2144,3852,principal,0,25.0,scm,Convencional,portland_adicoes,nao,nao,derivado_da_familia,,nao
+2145,2966,principal,1,30.0,concreto_armado,Convencional,portland,sim,sim,composicao_lida_F79,COLANGELO 2020 Tab.3: só CEM I,sim
+2146,2966,principal,1,30.0,concreto_armado,Convencional,portland,sim,sim,composicao_lida_F79,COLANGELO 2020 Tab.3: só CEM I,sim
+2147,2966,principal,1,30.0,concreto_armado,Convencional,portland,sim,sim,composicao_lida_F79,COLANGELO 2020 Tab.3: só CEM I,sim
+2148,2966,principal,1,30.0,concreto_armado,Convencional,alcali_ativado,nao,sim,composicao_lida_F79,COLANGELO 2020 Tab.4: escória ativada com NaOH e silicato,sim
+2149,2966,principal,1,30.0,concreto_armado,Convencional,alcali_ativado,sim,sim,composicao_lida_F79,COLANGELO 2020 Tab.4: escória ativada com NaOH e silicato,sim
+2150,2966,principal,1,30.0,concreto_armado,Convencional,alcali_ativado,sim,sim,composicao_lida_F79,COLANGELO 2020 Tab.4: escória ativada com NaOH e silicato,sim
+2151,2966,principal,1,30.0,concreto_armado,Convencional,alcali_ativado,sim,sim,composicao_lida_F79,COLANGELO 2020 Tab.4: escória ativada com NaOH e silicato,sim

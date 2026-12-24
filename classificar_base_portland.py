@@ -59,7 +59,9 @@ MANUAL = {
     (4026, 'Concreto OPC 50 MPa vs'): ('nao', 'o valor gravado (364) e o do geopolimero (GPC, MU-hLCA)'),
     (3099, 'geopolymer concrete auto-reparavel'): ('nao', 'SHGPC (geopolimero); o valor gravado passou de 454,59 (OPCC) a 417,16 (SHGPC) em 2026-10-07'),
     (3225, 'argamassa de baixo carbono'): ('sim', 'o valor gravado (611,7) e o da argamassa PC'),
-    (2966, 'Betao Portland Tipo I (C0-C100) e geopolimero'): ('misto', 'linha junta 8 tracos Portland e geopolimero num valor lido no grafico'),
+    # F79 (2026-12-24): a linha legada foi desdobrada nas 8 misturas da Fig.5
+    (2966, 'C'): ('sim', 'mistura C0-C100: cimento Portland CEM I (Tab.3)'),
+    (2966, 'G'): ('nao', 'mistura G0-G100: escoria ativada com NaOH e silicato (Tab.4)'),
     (3095, 'Ligantes puros'): ('misto', 'linha junta ligantes cimenticios e alcali-ativados (sem par valido)'),
 }
 
