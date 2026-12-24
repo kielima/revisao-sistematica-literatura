@@ -244,7 +244,7 @@ def main():
 
     with open(SAIDA_SIDAC, 'w', encoding='utf-8') as f:
         json.dump({'fonte': 'SIDAC, fichas sidac.org.br/produtos/{35,32,29,31}, versao 22.04.27, unidade t.km (F40, 2026-11-02)',
-                   'regresso_em_vazio': 'por confirmar (ficha nao legivel por script) — o motor nao aplica factor de regresso',
+                   'regresso_em_vazio': "nao incluido no factor: 'Nao foi considerada a volta' (Guerreiro; Cachola; Pacca, 2022, p. 1, relatorio de energia e transporte do SIDAC) — o motor nao aplica factor de regresso (F74)",
                    'massa_premissa_kg_m3': MASSA_PREMISSA, 'distancias_km': DISTANCIAS, 'modos': SIDAC,
                    'modo_padrao_por_tipo': MODO_PADRAO}, f, ensure_ascii=False, indent=1)
 

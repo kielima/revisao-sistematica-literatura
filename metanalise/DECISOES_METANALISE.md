@@ -138,9 +138,9 @@ Cada entrada diz se foi verificada por mim no PDF (`pessoal`) ou é leitura do s
 4. ~~TOSIC 4625~~ — resolvida pela F27 (2026-10-16): rótulo «g» lido como kg, com a prova do próprio artigo.
 5. ~~OH 4930~~ — resolvida pela F30 (2026-10-16): factor de EPD citado → Elegível com 259 kg/m³ (a F29, que a rejeitava, foi superada no mesmo dia).
 6. Mesmos números em artigos diferentes (FILHO 2854 = 2744; TEH 4026/4027; JANG 2694/2695): contar uma vez?
-7. DI SUMMA 3424: manter o total em `concreto_armado`?
-8. ISAIA 2021: deixa de ser `uhpc` (a tese não o chama UHPC) — confirmar.
-- Também por fazer: desdobrar COLANGELO 804 nas 8 misturas (Fig.5).
+7. ~~DI SUMMA 3424~~ — resolvida pela F79 (2026-12-24): classificação conferida no PDF e certa; fica em `concreto_armado`.
+8. ~~ISAIA 2021~~ — resolvida pela F79 (2026-12-24): a tese não chama UHPC aos seus concretos; metadados corrigidos.
+- ~~Desdobrar COLANGELO 804 nas 8 misturas (Fig.5)~~ — feito na F79 (2026-12-24).
 
 - Extracção dos estudos secundários (ONSONGO, NASIR, SCOPE…) — adiada pela Kiê (2026-10-04); `origem_dado` = `primario` em todas as linhas.
 - PDF da 2880 MESHRAM (a Kiê vai enviar).
@@ -550,3 +550,34 @@ Script `metanalise/validar_a4.py` (só leitura) → `metanalise/transporte_a4_va
 - **#1454 (base de medição do fck como sensibilidade, sem conversão):** fechado; está no texto aceito da v21 (Método, 5.1.2, Limitações).
 
 - **F78 — decisão da Kiê (07/12/2026, «Sim»):** aplicado o QA 0,5 e o alerta. BAYKARA 3731: `QA_unidade_funcional` 1 → 0,5, `E4_qualidade_total` 5,0 → 4,5, estrato principal mantido. RABIE 4696: QA já 0,5. Alerta acrescentado a `co2_conversao` (`dados_fck` l.1083 e l.1691). `co2_kg_m3` e todos os números congelados inalterados.
+
+## F79 — COLANGELO desdobrado, DI SUMMA e ISAIA conferidos no PDF (S-24; 2026-12-24)
+
+**Decisões da Kiê (24/12/2026):** «Separar o Colangelo» e «Todo erro encontrado será corrigido». Autorizam mexer no `.xlsx` e em `metanalise/resultados/`, congelados desde a F65. A versão de 28/11 fica preservada em `RESULTADOS_CONGELADOS_2026-11-28.md` (não editado) e na release `metanalise-congelada-2026-11-28`.
+
+**1. COLANGELO 2020 (2966, l.804) → 8 pares** (`metanalise/perguntas_c/aplicar_s24_colangelo_isaia.py`). A linha antiga guardava só a barra G25 (345) como se fosse o artigo inteiro.
+- Unidade confirmada: UF = «1 cubic meter of reinforced concrete with a compressive strength of 30 MPa» (sec. 3.1.1, p. 1793); eixo da Fig.5 em kg CO₂eq (p. 1799). Prova cruzada: segmento «Cement» ÷ consumo da Tab.3 = 0,88 kg/kg nas quatro misturas Portland.
+- Valores lidos por píxel na Fig.5 (erro ~1 kg), kg CO₂-eq/m³: C0 392 · C25 389 · C50 404 · C100 406 · G0 350 · G25 346 · G50 352 · G100 351 (linhas 804 e 2145–2151; fck 30).
+- O total inclui o aço (120 kg/m³, p. 1794) já líquido do crédito de reciclagem («Steel net recycling»). O valor bruto do aço não é publicado: `co2_bruto_disponivel` = não, logo, pela F9, os 8 pares só entram no cenário **com desconto**. Família `concreto_armado` (D1).
+- `classificar_base_portland.py` (C = Portland, G = não) e `campos_composicao_F67.py` (ligante e reciclado por mistura) actualizados.
+
+**2. DI SUMMA 2022 (3424): classificação certa, nada muda.** A UF é a parede inteira (sec. 4.1, p. 6), com armadura e reparação do cobrimento; a Fig.8 (p. 9) mostra «Reinforcement» à parte, mas o resto junta concreto e reparação, por isso não há CO₂ só do concreto. Fica `concreto_armado`.
+
+**3. ISAIA 2021 (5055): classificação certa, identificação errada → corrigida.** A tese não chama UHPC aos seus concretos (o termo só aparece na revisão, p. 41) e o banco já não os tinha em `uhpc`; o REF conta na classe UHPC só pelo fck (118,1 MPa, Tab.5.1, p. 198), pela regra F66. As 6 resistências conferem com a Tab.5.1. Em `dados_fck` estavam errados título, autor e tipo de obra (dizia «Livre-Docência… ultra alta resistência»); é a tese de doutorado de Gustavo de Aguiar Isaia (UFSM). Sem efeito nos números.
+
+**4. Erro colateral corrigido:** `motor_a4.py` repunha a nota antiga sobre o regresso em vazio, que a F74 só tinha corrigido no JSON de saída. Sem efeito nos números.
+
+**Resultado da rodada (24/12, conferência sem falhas; superfície do A4 não recalculada, porque os seus dados de entrada não mudam):**
+
+| | 28/11 | 24/12 |
+|---|---|---|
+| **ci principal (sem desconto)** | 10,54 [9,87–11,20]; 1.113 / 302 | **igual** |
+| ci_t principal | 0,196 [0,182–0,210] | igual |
+| classes, ligante, reciclado, região, viés | — | iguais |
+| ci principal, com desconto | 10,38 [9,71–11,05]; 1.158 / 311 | 10,40 [9,73–11,06]; 1.165 / 311 |
+| pares no banco / estudos | 1.498 / 398 | 1.505 / 398 |
+| pares só com valor com desconto | 49 (45 no principal) | 56 (52 no principal) |
+
+**Alternativa testada e NÃO aplicada [por decidir pela Kiê]:** retirar o segmento do aço da Fig.5 (C 341/342/355/357; G 302/300/299/298 kg/m³) e pôr os 8 pares no resultado principal: ci 10,54 [9,88–11,21], 1.121 / 303; ligante álcali-ativado 5,31 → 5,43. Recomendação: não aplicar (o valor continua a incluir o transporte do aço e a conclusão não muda).
+
+**Onde os números mudam** (nada foi trocado ainda): `metanalise/perguntas_c/IMPACTO_F79_2026-12-24.md`.
