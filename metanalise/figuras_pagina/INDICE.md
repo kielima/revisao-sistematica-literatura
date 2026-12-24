@@ -1,6 +1,7 @@
 # Figuras exportadas da página kielima.com/metanalise
 
 Geradas a 2026-12-07 a partir de kielima-site@e39addd (ramo claude/figuras-slide, PR #192) por `scripts/exportar-figuras.mjs`.
+`unidades_co2.png` exportada de novo a 2026-12-24 (F79, kielima-site PR #200: kg/m³ nativo 999 → 1.006); as outras não mudam.
 Tema claro, português. Base de ligante: todas; CO₂ sem desconto; estrato e agrupamento na tabela.
 «principal» = só o estrato principal (pontuação ≥ 4,0), o que a dissertação reporta. PNG com fundo branco a 2,5× (largura de página 1000 px CSS).
 Não editar à mão: correr o script outra vez. Os nomes são estáveis.

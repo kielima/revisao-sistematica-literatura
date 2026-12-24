@@ -913,3 +913,22 @@ md5 da v21 ao fim da execução: d545f8f734cb139f780b90610b0ebb60
 - **Script:** `/mnt/project-files/dissertacao/scripts_tarefa_agendada/aplicar_D106.py`.
 - **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-24_1100_antes_D106.docx` (md5 d545f8f7…); v21 depois: md5 2e1d4a3d….
 - **Tarefas:** S-02 e D-042 «aplicado, aguarda OK da Kiê» (falta só carregar em F9, S-01).
+
+### D-107 — Números da F79 (Colangelo separado) na v21 (24/12/2026)
+
+- **Origem:** S-24 / F79. Colangelo et al. (2020) passou de 1 para 8 pares. A Kiê autorizou a troca a 24/12: «Pode trocar nos 3» (dissertação, página e slide 32a).
+- **O resultado principal não muda** (10,54 [9,87–11,20]; 1.113 pares, 302 estudos).
+
+| Onde | Antes | Depois |
+|---|---|---|
+| Resumo; Abstract; Método (fluxograma PRISMA); 5.1; Discussão (abertura); Conclusão (1.º parágrafo e contribuições) | 1.498 pares | 1.505 pares |
+| Método, idade do ensaio | 1.498 observações; 317 sem idade | 1.505; 324 sem idade |
+| Método, Gráfico 8 | 999 pares publicados em kg/m³ | 1.006 (imagem nova de `metanalise/figuras_pagina/unidades_co2.png`) |
+| 5.1, resultado principal | 1.158 pares do principal; 45 só com desconto | 1.165; 52 |
+| Tabela 13, «Emissões com descontos de créditos» | 1.158 / 311; 10,38 [9,71–11,05] | 1.165 / 311; 10,40 [9,73–11,06] |
+| Texto após a Tabela 13; Discussão (créditos) | 10,38 | 10,40 |
+
+- 16 comentários novos no Word, com a fonte. Alterações aceites (regra da Kiê de 07/12); os comentários ficam.
+- **Verificação:** validador da skill docx sem erros na versão controlada e na aceita; diff de texto só nestes 12 parágrafos; parágrafos, 24 tabelas, 31 desenhos e 49 legendas SEQ iguais; 43 comentários anteriores preservados (43 → 59); 0 revisões abertas; 135 páginas no LibreOffice, como antes.
+- **Script:** `/mnt/project-files/dissertacao/scripts_tarefa_agendada/aplicar_D107.py`.
+- **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-24_1803_antes_D107.docx` (md5 2e1d4a3d…); v21 depois: md5 9966bbce….
