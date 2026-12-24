@@ -42,7 +42,7 @@ os.makedirs(os.path.join(PASTA, 'blocos'), exist_ok=True)
 lista_md = []
 for b, (aba, ls, cab, am, larg, fazer, mpi, lista) in enumerate(blocos, 1):
     data = dias[min((b - 1) * len(dias) // N, len(dias) - 1)]
-    meta = f'Bloco {b} de {N}: {fazer.format(n=len(ls), pdfs='PDF' if len(ls) == 1 else 'PDFs')} (cerca de {mpi * len(ls)} min).'
+    meta = f'Bloco {b} de {N}: {fazer.format(n=len(ls), pdfs="PDF" if len(ls) == 1 else "PDFs")} (cerca de {mpi * len(ls)} min).'
     wb = openpyxl.Workbook(); s = wb.active; s.title = f'bloco_{b:02d}'
     s.append([meta]); s['A1'].font = Font(bold=True, size=12)
     s.append([COMO[aba]]); s.append(['Preencha só as colunas amarelas. Não consulte o banco nem as respostas da IA. Salve com o mesmo nome e avise o Duet.'])
