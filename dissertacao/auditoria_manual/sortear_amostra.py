@@ -56,7 +56,7 @@ for t in [
     'Sessão 3 (cerca de 2 h): aba S3_Pares, 30 pares de 30 estudos (fck em MPa e CO₂ em kg CO₂-eq/m³ da mistura indicada), e aba S3_Qualidade, 15 estudos com os itens QA a QG (0, 0,5 ou 1).',
     '',
     'Critérios, de forma resumida:',
-    'E1 moldável: material cimentício ou moldável no estado fresco (concreto, argamassa, geopolímero, terra estabilizada). E1 construção: aplicação estrutural na construção civil.',
+    'E1 moldável: Rejeitado só se o produto final for de catálogo, com forma e dimensões fixas (tijolo, bloco de alvenaria, paver, telha). Nos outros casos, inclusive sem material definido, Aceito. E1 construção: Aceito se tiver relação com a construção civil, mesmo sem função estrutural.',
     'E2: o próprio artigo traz um par fck + CO₂ ligado à mesma mistura ou sistema (não vale só citação ou catálogo sem par).',
     'Qualidade: QA unidade funcional clara; QB método de ACV descrito; QC fonte dos dados de inventário; QD vida útil adotada pelo estudo; QE fronteira do sistema declarada; QF par CO₂–resistência na mesma mistura; QG dispersão (IC/DP) publicada.',
     '',
