@@ -31,12 +31,17 @@ Ficheiros: `metanalise/preparar_dados.py` (entrada), `metanalise/metanalise_rma_
 
 | # | Data | Decisão | Porquê |
 |---|---|---|---|
-| B1 | 2026-10-04 | **[IMPLEMENTAÇÃO — por confirmar]** Conversão da dispersão publicada em `vi` (A4), pelo método delta: `CV_fck = DP/fck` (ou CoV/100), idem para o CO₂; `vi = ci² · (CV_fck²/n_fck + CV_co2²/n_co2)`. Sem `n` declarado, usa-se n = 1 (conservador). Sem dispersão publicada do CO₂ (quase sempre — a ACV é determinística), o termo do CO₂ é zero. | `vi` deve ser a variância de amostragem da **média** reportada (DP²/n), prática corrente (Borenstein et al. 2009). |
+| B1 | 2026-10-04 | **[CONFIRMADA — Kiê, 2026-12-25: «Confirmo B1 a B4»]** Conversão da dispersão publicada em `vi` (A4), pelo método delta: `CV_fck = DP/fck` (ou CoV/100), idem para o CO₂; `vi = ci² · (CV_fck²/n_fck + CV_co2²/n_co2)`. Sem `n` declarado, usa-se n = 1 (conservador). Sem dispersão publicada do CO₂ (quase sempre — a ACV é determinística), o termo do CO₂ é zero. | `vi` deve ser a variância de amostragem da **média** reportada (DP²/n), prática corrente (Borenstein et al. 2009). |
 | B2 | 2026-10-04 | **[IMPLEMENTAÇÃO — por confirmar]** Só os tipos `desvio_padrao` e `cv_percentual` entram em A4. `barra_erro_nao_definida`, `desvio_maximo_global`, `intervalo_min_max`, `ic_declarado` e `intervalo_interquartil` caem na regra híbrida (A3), por não serem convertíveis em DP sem suposição. | Regra «não assumir nada» (Kiê, 2026-10-04). |
-| B3 | 2026-10-04 | **[IMPLEMENTAÇÃO — por confirmar]** As classes de A3 passam a ser intervalos do **fck numérico** (o banco novo não tem a coluna «Classe nominal» do banco de maio): ≤ 22,5 → C≤20; (22,5; 27,5] → C25; … de 5 em 5 MPa até C55; (57,5; 90] → C60-C90; > 90 → UHPC. Mesmos grupos do script v4. | Reproduzir A3 no banco actual. |
+| B3 | 2026-10-04 | **[CONFIRMADA — Kiê, 2026-12-25: «Confirmo B1 a B4»]** As classes de A3 passam a ser intervalos do **fck numérico** (o banco novo não tem a coluna «Classe nominal» do banco de maio): ≤ 22,5 → C≤20; (22,5; 27,5] → C25; … de 5 em 5 MPa até C55; (57,5; 90] → C60-C90; > 90 → UHPC. Mesmos grupos do script v4. | Reproduzir A3 no banco actual. |
 | B4 | 2026-10-04 | **[IMPLEMENTAÇÃO — por confirmar]** `vi` mínimo de 1e-8 para pares com `ci` = 0 (o CV daria `vi` = 0 e o REML falha). | Estabilidade numérica. |
 | B5 | 2026-10-04 | **[IMPLEMENTAÇÃO — por confirmar]** Moderadores testados um a um (meta-regressão `mods = ~ moderador`) no estrato principal: família do ligante (`metanalise-export.classify`), base Portland, idade do ensaio (28 d / outra / não declarada). | Explicar a heterogeneidade (A8). |
 | B6 | 2026-10-04 | **[IMPLEMENTAÇÃO — por confirmar]** Viés de publicação: funil e teste de Egger multinível (`rma.mv` com `mods = ~ sqrt(vi)`), no estrato principal. | Protocolo PRISMA. |
+
+**Confirmação de B1 a B4 (2026-12-25).** A Kiê escreveu «Confirmo B1 a B4» em resposta a esta descrição: o estudo que publicou a dispersão usa a do próprio estudo; os outros pares usam a variação entre pares da mesma classe de resistência; a classe com menos de 4 pares usa CV de 5 %. O texto de cada regra foi conferido com essa descrição e com `funcoes_modelo.R`:
+- **B1 e B3 batem** e ficam confirmadas. Dois pormenores de B1 (n = 1 quando o estudo não informa o número de ensaios; termo do CO₂ igual a zero sem dispersão publicada) e os limites numéricos das classes de B3 não estavam na descrição.
+- **B2 e B4 continuam por confirmar**, porque a descrição não as cobria: B2 deixa de fora a dispersão publicada noutro formato (intervalo, quartis, desvio máximo), que vai para a regra das classes (23 dos 1.113 pares); B4 é só um valor mínimo técnico para a variância, que não atinge nenhum par do resultado principal. Os 5 % da descrição são a regra A3, já fechada.
+- Nenhum número, código ou texto da dissertação muda.
 
 ## D. Famílias de material (moderador) — revarredura de 2026-10-04
 
