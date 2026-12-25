@@ -19,7 +19,7 @@ PLANO = [
 ]
 AMA = PatternFill('solid', fgColor='FFF2CC'); B = Font(bold=True); WR = Alignment(wrap_text=True, vertical='top')
 COMO = {
-    'S1_Etapa1': 'Moldável = material cimentício ou moldável no estado fresco (concreto, argamassa, geopolímero, terra estabilizada). Construção = uso estrutural na construção civil.',
+    'S1_Etapa1': 'Moldável: Rejeitado só se o produto final for de catálogo, com forma e dimensões fixas (tijolo, bloco de alvenaria, paver, telha). Nos outros casos, inclusive sem material definido, Aceito. Construção: Aceito se tiver relação com a construção civil, mesmo sem função estrutural.',
     'S2_Etapa2': 'Aceito só se o próprio artigo traz um fck e um CO₂ ligados à mesma mistura ou sistema. Citação ou catálogo sem par = Rejeitado.',
     'S3_Pares': 'fck em MPa e CO₂ em kg CO₂-eq por m³ de concreto, da mistura indicada. Na nota, diga a tabela ou figura e se precisou converter.',
     'S3_Qualidade': 'QA unidade funcional clara; QB método de ACV descrito; QC fonte dos dados de inventário; QD vida útil adotada pelo próprio estudo; QE fronteira do sistema declarada; QF CO₂ e resistência da mesma mistura; QG dispersão (IC ou DP) publicada.',
@@ -57,6 +57,7 @@ for b, (aba, ls, cab, am, larg, fazer, mpi, lista) in enumerate(blocos, 1):
         dv = DataValidation(type='list', formula1=lista, allow_blank=True); s.add_data_validation(dv)
         for j in am[:-1]:
             col = openpyxl.utils.get_column_letter(j + 1); dv.add(f'{col}6:{col}{5 + len(ls)}')
+    s.merge_cells('A2:H2'); s['A2'].alignment = WR; s.row_dimensions[2].height = 48
     s.freeze_panes = 'A6'
     nome = f'BLOCO_{b:02d}_de_{N}.xlsx'
     wb.save(os.path.join(PASTA, 'blocos', nome))

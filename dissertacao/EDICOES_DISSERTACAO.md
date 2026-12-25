@@ -967,3 +967,10 @@ md5 da v21 depois da D-107: 9966bbce419eb042f04c12a802d1699e
 8. **Perguntas abertas:** (a) registrar B1 a B4 (e B7) como confirmadas no DECISOES, já feita em 22/12 e sem resposta; (b) registrar a fórmula do I² multinível e citá-la no Método; (c) D-058, reescrever ou não o parágrafo das nove variáveis; (d) edições de 21/12 que parecem acidentais (D-075), se ainda houver alguma; (e) OKs pendentes da lista de tarefas. Fechadas desde 22/12: S-12 e Heath e Mann (S-02).
 
 md5 da v21 ao fim da execução: 58b35bc71af30e76152a1603fe7f87fa
+
+### D-109 — Definições da auditoria manual iguais às da v21 (25/12/2026)
+
+- **Autorização:** Kiê, 25/12/2026 («Pode corrigir as definições de "moldável" e "construção" na planilha da auditoria manual e nos blocos da Etapa 1, para ficarem iguais às da v21»).
+- **Motivo:** o resumo escrito em 21/12 (D-101 e D-103) não seguia o critério da Etapa 1 (`CRITERIOS_E_NUANCES_RSL.md:340-418`) nem o da v21.
+- **Texto novo:** «Moldável: Rejeitado só se o produto final for de catálogo, com forma e dimensões fixas (tijolo, bloco de alvenaria, paver, telha). Nos outros casos, inclusive sem material definido, Aceito. Construção: Aceito se tiver relação com a construção civil, mesmo sem função estrutural.»
+- **Onde:** planilha cega (aba LEIA PRIMEIRO, A11), blocos 1 a 6 (A2) e os dois scripts que os geram. Em cada arquivo só essa célula mudou; amostra e respostas intactas. A v21 não mudou.
