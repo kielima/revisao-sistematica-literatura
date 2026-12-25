@@ -932,3 +932,38 @@ md5 da v21 ao fim da execução: d545f8f734cb139f780b90610b0ebb60
 - **Verificação:** validador da skill docx sem erros na versão controlada e na aceita; diff de texto só nestes 12 parágrafos; parágrafos, 24 tabelas, 31 desenhos e 49 legendas SEQ iguais; 43 comentários anteriores preservados (43 → 59); 0 revisões abertas; 135 páginas no LibreOffice, como antes.
 - **Script:** `/mnt/project-files/dissertacao/scripts_tarefa_agendada/aplicar_D107.py`.
 - **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-24_1803_antes_D107.docx` (md5 2e1d4a3d…); v21 depois: md5 9966bbce….
+
+md5 da v21 depois da D-107: 9966bbce419eb042f04c12a802d1699e
+
+## Execução agendada «Edições contínuas da dissertação» — 2026-12-25 (sexta-feira)
+
+Último commit processado: cf9ec10557903fd98a716939b4e3fa35b0953710
+
+- md5 da v21 no início = 9966bbce… (igual ao fim da D-107): ninguém mais gravou a v21. Nenhum .docx novo em `uploads/`, nenhuma revisão aberta, nenhum PR aberto.
+- Auditoria completa não devida (a última é de 19/12, há 6 dias; a próxima execução já a faz). Foram revistas as linhas da matriz afetadas pela F79 e pelas D-106 e D-107.
+
+### D-108 — Versão dos dados citada na 3.1.8 (25/12/2026)
+
+| Onde | Antes | Depois | Motivo |
+|---|---|---|---|
+| 3.1.8, disponibilidade dos scripts | «a versão usada nesta dissertação está preservada na versão marcada metanalise-congelada-2026-11-28 do mesmo repositório» | «a versão usada nesta dissertação é a de 24 de dezembro de 2026 (commit bddd1e6 do mesmo repositório)» | A marca de 28/11 não contém o que o texto usa: tem 1.498 pares (o texto usa 1.505, F79) e não tem os scripts nem os resultados de família, ligante e reciclado, região, viés e vida útil revista (F66 a F77-b). O commit `bddd1e6` (PR #457) contém tudo |
+| Referências, LIMA (2026) | Acesso em: 22 nov. 2026 | Acesso em: 25 dez. 2026 | Os 1.505 pares só estão no repositório desde 24/12; link conferido (HTTP 200) |
+| Estrutura do Trabalho; 5.1.3; legenda do Gráfico 11; Discussão; Conclusão; checklist PRISMA (itens 10a e 12) | «cit» sem subscrito | ci_t com o t subscrito | 7 lugares que tinham ficado diferentes do resto do texto |
+
+- 9 comentários novos no Word, com a fonte. Alterações aceitas (regra da Kiê de 07/12); os comentários ficam.
+- **Verificação:** validador da skill docx sem erros na versão controlada (autor Claude) e na aceita; diff de texto só nestes 9 parágrafos; 1.939 parágrafos, 24 tabelas, 31 desenhos e 49 legendas SEQ, iguais; comentários 59 → 68; 0 revisões abertas; 135 páginas no LibreOffice, como antes.
+- **Script:** `/mnt/project-files/dissertacao/scripts_tarefa_agendada/aplicar_D108.py`.
+- **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-25_0655_antes_D108.docx` (md5 9966bbce…).
+
+### Relatório da execução
+
+1. **Conformidade:** 30 conformes, 0 divergentes, 0 ausentes, 0 sem respaldo, 3 em aberto no repositório (#12, #14 e #33). A linha #23 estava divergente (desde a F66, e não só desde a F79; as auditorias anteriores não o viram) e ficou conforme com a D-108. Linhas atualizadas: #9, #16, #20, #21 e #23.
+2. **Aplicado:** D-108. Conferidos sem mudança: os números da F79 na v21 (1.505, 398, 1.165/311, 340/87, 52, 324 sem idade, 10,40 [9,73–11,06]) batem com `dados_metanalise.csv` e `resumo_modelos.csv`; nenhuma sobra de 1.498, 1.158, 10,38 ou 317; todas as citações diretas longas do corpo do texto têm página.
+3. **Tarefas:** nota de estado na #1970 (trocar o commit pela marca final ou pelo DOI).
+4. **Commits e PR:** este registro e a matriz, no PR desta execução.
+5. **Mudou no repositório desde 7528ec3:** #455 (D-105), #456 (D-106), #457 (F79: Colangelo em 8 pares) e #458 (D-107).
+6. **Possíveis problemas no repositório:** a marca `metanalise-congelada-2026-11-28` não reproduz os resultados finais; convém criar uma marca nova quando texto e metanálise estiverem fechados (junto com a #1970). B1 a B4 seguem «por confirmar» no `DECISOES_METANALISE.md` e B7 não tem fecho; o I² multinível do código não tem decisão registrada.
+7. **Bloqueado:** marcador «[RESULTADO DA AUDITORIA MANUAL, A PREENCHER]» na 3.1.5, até a Kiê terminar os 34 blocos (S-52); os arquivos dos blocos continuam como em 21/12.
+8. **Perguntas abertas:** (a) registrar B1 a B4 (e B7) como confirmadas no DECISOES, já feita em 22/12 e sem resposta; (b) registrar a fórmula do I² multinível e citá-la no Método; (c) D-058, reescrever ou não o parágrafo das nove variáveis; (d) edições de 21/12 que parecem acidentais (D-075), se ainda houver alguma; (e) OKs pendentes da lista de tarefas. Fechadas desde 22/12: S-12 e Heath e Mann (S-02).
+
+md5 da v21 ao fim da execução: 58b35bc71af30e76152a1603fe7f87fa
