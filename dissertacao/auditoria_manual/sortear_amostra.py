@@ -49,7 +49,7 @@ for t in [
     'Auditoria manual das decisões da IA (D-101, semente 20261221)',
     '',
     'Responda sem consultar o banco, a planilha de triagem nem as respostas da IA. As respostas da IA estão noutro arquivo e só são comparadas no fim.',
-    'Preencha só as colunas amarelas. Em caso de dúvida, escreva «dúvida» e explique na coluna de nota.',
+    'Preencha só as colunas amarelas. Em caso de dúvida, escreva «dúvida» e explique na coluna de nota. Na Etapa 2 não use «dúvida»: se o artigo não deixar claro, marque Rejeitado e explique na nota.',
     '',
     'Sessão 1 (cerca de 1 h): aba S1_Etapa1. 30 artigos. Leia título e resumo e diga se o material é moldável e se é para construção (Aceito/Rejeitado).',
     'Sessão 2 (cerca de 2 h): aba S2_Etapa2. 20 artigos. Abra o PDF e diga se ele tem resistência à compressão (fck) e CO₂ por mistura, pareáveis (Aceito/Rejeitado).',
@@ -57,7 +57,7 @@ for t in [
     '',
     'Critérios, de forma resumida:',
     'E1 moldável: Rejeitado só se o produto final for de catálogo, com forma e dimensões fixas (tijolo, bloco de alvenaria, paver, telha). Nos outros casos, inclusive sem material definido, Aceito. E1 construção: Aceito se tiver relação com a construção civil, mesmo sem função estrutural.',
-    'E2: o próprio artigo traz um par fck + CO₂ ligado à mesma mistura ou sistema (não vale só citação ou catálogo sem par). Se a resistência for Rejeitado, deixe o CO₂ em branco (não avaliado).',
+    'E2: Resistência: Aceito se o artigo traz a resistência à compressão (medida ou classe de projeto) do material que estuda e pelo menos uma mistura chega a 20 MPa. CO₂: Aceito se o artigo traz a emissão em kg de CO₂ ligada à mesma mistura ou sistema, ou os números para calculá-la (por exemplo, o total e o volume de concreto). Só porcentagem, ou só o total do edifício sem o volume de concreto = Rejeitado. Valor de outra fonte vale se for da mesma mistura, ou do fator usado para ela, com a fonte citada. Confira texto, tabelas e figuras. Se mesmo assim o artigo não deixar claro, Rejeitado, com o motivo na nota. Se a resistência for Rejeitado, deixe o CO₂ em branco (não avaliado).',
     'Qualidade: QA unidade funcional clara; QB método de ACV descrito; QC fonte dos dados de inventário; QD vida útil adotada pelo estudo; QE fronteira do sistema declarada; QF par CO₂–resistência na mesma mistura; QG dispersão (IC/DP) publicada.',
     '',
     'Quando terminar uma sessão, salve o arquivo com o mesmo nome e avise o Duet.',
@@ -97,7 +97,8 @@ for k, (i, r) in enumerate(s_e2, 1):
     m = meta(r)
     L.append([f'E2-{k:02d}', m['titulo'], m['autores'], m['ano'], m['doi'], m['pdf'], None, None, None])
     gab.append(dict(item=f'E2-{k:02d}', linha=i, estrato='E2_aceito' if r[38] == 'Aceito' and r[39] == 'Aceito' else 'E2_rejeitado', ia_e2_resistencia=r[38], ia_e2_co2=r[39], ia_criterio_saida=r[43]))
-aba('S2_Etapa2', ['item', 'título', 'autores', 'ano', 'DOI', 'PDF (Drive)', 'resistência (fck) pareável?', 'CO₂ pareável?', 'nota'], L, [6, 7, 8], [9, 40, 25, 6, 25, 30, 14, 14, 30], dv)
+aba('S2_Etapa2', ['item', 'título', 'autores', 'ano', 'DOI', 'PDF (Drive)', 'resistência (fck) pareável?', 'CO₂ pareável?', 'nota'], L, [6, 7, 8], [9, 40, 25, 6, 25, 30, 14, 14, 30],
+    DataValidation(type='list', formula1='"Aceito,Rejeitado"', allow_blank=True))
 
 L = []
 for k, p in enumerate(pares, 1):

@@ -13,14 +13,14 @@ mestre = openpyxl.load_workbook(os.path.join(PASTA, 'AUDITORIA_MANUAL_cega_2026-
 # (aba, itens por bloco, o que fazer, minutos por item, lista de respostas)
 PLANO = [
     ('S1_Etapa1', 5, 'ler {n} resumos e marcar se o material é moldável e se é para construção', 2, '"Aceito,Rejeitado,dúvida"'),
-    ('S2_Etapa2', 2, 'abrir {n} {pdfs} e marcar se cada um tem resistência e CO₂ da mesma mistura', 6, '"Aceito,Rejeitado,dúvida"'),
+    ('S2_Etapa2', 2, 'abrir {n} {pdfs} e marcar se cada um tem resistência e CO₂ da mesma mistura', 6, '"Aceito,Rejeitado"'),
     ('S3_Pares', 3, 'abrir {n} {pdfs} e anotar o fck e o CO₂ da mistura indicada', 4, None),
     ('S3_Qualidade', 2, 'abrir {n} {pdfs} e dar 0, 0,5 ou 1 em cada item de qualidade', 7, '"0,0.5,1,dúvida"'),
 ]
 AMA = PatternFill('solid', fgColor='FFF2CC'); B = Font(bold=True); WR = Alignment(wrap_text=True, vertical='top')
 COMO = {
     'S1_Etapa1': 'Moldável: Rejeitado só se o produto final for de catálogo, com forma e dimensões fixas (tijolo, bloco de alvenaria, paver, telha). Nos outros casos, inclusive sem material definido, Aceito. Construção: Aceito se tiver relação com a construção civil, mesmo sem função estrutural.',
-    'S2_Etapa2': 'Aceito só se o próprio artigo traz um fck e um CO₂ ligados à mesma mistura ou sistema. Citação ou catálogo sem par = Rejeitado. Se a resistência for Rejeitado, deixe o CO₂ em branco (não avaliado).',
+    'S2_Etapa2': 'Resistência: Aceito se o artigo traz a resistência à compressão (medida ou classe de projeto) do material que estuda e pelo menos uma mistura chega a 20 MPa. CO₂: Aceito se o artigo traz a emissão em kg de CO₂ ligada à mesma mistura ou sistema, ou os números para calculá-la (por exemplo, o total e o volume de concreto). Só porcentagem, ou só o total do edifício sem o volume de concreto = Rejeitado. Valor de outra fonte vale se for da mesma mistura, ou do fator usado para ela, com a fonte citada. Confira texto, tabelas e figuras. Se mesmo assim o artigo não deixar claro, Rejeitado, com o motivo na nota. Se a resistência for Rejeitado, deixe o CO₂ em branco (não avaliado).',
     'S3_Pares': 'fck em MPa e CO₂ em kg CO₂-eq por m³ de concreto, da mistura indicada. Na nota, diga a tabela ou figura e se precisou converter.',
     'S3_Qualidade': 'QA unidade funcional clara; QB método de ACV descrito; QC fonte dos dados de inventário; QD vida útil adotada pelo próprio estudo; QE fronteira do sistema declarada; QF CO₂ e resistência da mesma mistura; QG dispersão (IC ou DP) publicada.',
 }

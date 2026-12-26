@@ -11,7 +11,7 @@ A Etapa 2 usa a mesma sequência (resistência, depois CO₂), por decisão da K
 («Pular o CO₂»).
 
 [Por confirmar] Na Etapa 1, «dúvida» vale Aceito (regra da dúvida, CRITERIOS_E_NUANCES_RSL.md). Na Etapa 2,
-«dúvida» sai do denominador e é contada à parte.
+«dúvida» não é resposta válida (D-112).
 
 Não calcula o limite de Wilson nem trata os pares fck × CO₂ e os itens de qualidade: as regras
 de comparação desses ainda não foram decididas.
@@ -58,7 +58,7 @@ def ler_blocos(pasta):
                 (c1, _), (c2, _) = CRITERIOS[etapa]
                 exigidas = [c1] if r[c1] == 'Rejeitado' else [c1, c2]
                 problemas += [f'{item}: resposta inválida em «{c}»' for c in (c1, c2)
-                              if r[c] is not None and r[c] not in VALIDAS]
+                              if r[c] is not None and (r[c] not in VALIDAS or (etapa == 'E2' and r[c] == 'dúvida'))]
             elif etapa == 'P':
                 exigidas = [c for c in cab if c.startswith(('fck lido', 'CO₂ lido'))]
             else:
