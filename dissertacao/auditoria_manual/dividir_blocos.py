@@ -20,7 +20,7 @@ PLANO = [
 AMA = PatternFill('solid', fgColor='FFF2CC'); B = Font(bold=True); WR = Alignment(wrap_text=True, vertical='top')
 COMO = {
     'S1_Etapa1': 'Moldável: Rejeitado só se o produto final for de catálogo, com forma e dimensões fixas (tijolo, bloco de alvenaria, paver, telha). Nos outros casos, inclusive sem material definido, Aceito. Construção: Aceito se tiver relação com a construção civil, mesmo sem função estrutural.',
-    'S2_Etapa2': 'Aceito só se o próprio artigo traz um fck e um CO₂ ligados à mesma mistura ou sistema. Citação ou catálogo sem par = Rejeitado.',
+    'S2_Etapa2': 'Aceito só se o próprio artigo traz um fck e um CO₂ ligados à mesma mistura ou sistema. Citação ou catálogo sem par = Rejeitado. Se a resistência for Rejeitado, deixe o CO₂ em branco (não avaliado).',
     'S3_Pares': 'fck em MPa e CO₂ em kg CO₂-eq por m³ de concreto, da mistura indicada. Na nota, diga a tabela ou figura e se precisou converter.',
     'S3_Qualidade': 'QA unidade funcional clara; QB método de ACV descrito; QC fonte dos dados de inventário; QD vida útil adotada pelo próprio estudo; QE fronteira do sistema declarada; QF CO₂ e resistência da mesma mistura; QG dispersão (IC ou DP) publicada.',
 }

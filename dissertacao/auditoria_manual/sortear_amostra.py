@@ -57,7 +57,7 @@ for t in [
     '',
     'Critérios, de forma resumida:',
     'E1 moldável: Rejeitado só se o produto final for de catálogo, com forma e dimensões fixas (tijolo, bloco de alvenaria, paver, telha). Nos outros casos, inclusive sem material definido, Aceito. E1 construção: Aceito se tiver relação com a construção civil, mesmo sem função estrutural.',
-    'E2: o próprio artigo traz um par fck + CO₂ ligado à mesma mistura ou sistema (não vale só citação ou catálogo sem par).',
+    'E2: o próprio artigo traz um par fck + CO₂ ligado à mesma mistura ou sistema (não vale só citação ou catálogo sem par). Se a resistência for Rejeitado, deixe o CO₂ em branco (não avaliado).',
     'Qualidade: QA unidade funcional clara; QB método de ACV descrito; QC fonte dos dados de inventário; QD vida útil adotada pelo estudo; QE fronteira do sistema declarada; QF par CO₂–resistência na mesma mistura; QG dispersão (IC/DP) publicada.',
     '',
     'Quando terminar uma sessão, salve o arquivo com o mesmo nome e avise o Duet.',

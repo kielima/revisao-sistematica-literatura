@@ -7,9 +7,10 @@ Rejeitado («não deve ser avaliado se foi rejeitado no C1»). Assim, na Etapa 1
 branco com «moldável» Rejeitado é «não avaliada»: sai do denominador e nunca conta como erro.
 O mesmo vale quando foi a IA que rejeitou no primeiro critério; aí a divergência, se houver, já
 aparece em «moldável». «Construção» em branco com «moldável» Aceito é resposta em falta.
-A Etapa 2 usa a mesma sequência (resistência, depois CO₂).
+A Etapa 2 usa a mesma sequência (resistência, depois CO₂), por decisão da Kiê de 26/12/2026
+(«Pular o CO₂»).
 
-Na Etapa 1, «dúvida» vale Aceito (regra da dúvida, CRITERIOS_E_NUANCES_RSL.md). Na Etapa 2,
+[Por confirmar] Na Etapa 1, «dúvida» vale Aceito (regra da dúvida, CRITERIOS_E_NUANCES_RSL.md). Na Etapa 2,
 «dúvida» sai do denominador e é contada à parte.
 
 Não calcula o limite de Wilson nem trata os pares fck × CO₂ e os itens de qualidade: as regras
