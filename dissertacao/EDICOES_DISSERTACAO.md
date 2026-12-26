@@ -974,3 +974,11 @@ md5 da v21 ao fim da execução: 58b35bc71af30e76152a1603fe7f87fa
 - **Motivo:** o resumo escrito em 21/12 (D-101 e D-103) não seguia o critério da Etapa 1 (`CRITERIOS_E_NUANCES_RSL.md:340-418`) nem o da v21.
 - **Texto novo:** «Moldável: Rejeitado só se o produto final for de catálogo, com forma e dimensões fixas (tijolo, bloco de alvenaria, paver, telha). Nos outros casos, inclusive sem material definido, Aceito. Construção: Aceito se tiver relação com a construção civil, mesmo sem função estrutural.»
 - **Onde:** planilha cega (aba LEIA PRIMEIRO, A11), blocos 1 a 6 (A2) e os dois scripts que os geram. Em cada arquivo só essa célula mudou; amostra e respostas intactas. A v21 não mudou.
+
+### D-110 — Auditoria manual: bloco 1 respondido e cálculo de concordância (26/12/2026)
+
+- **Bloco 1:** respostas da Kiê (dadas ao Claude Duet, sem ver as da IA) transcritas para `BLOCO_01_de_34.xlsx`, conferidas por releitura. O gabarito não foi aberto.
+- **Regra da Kiê (26/12):** «não deve ser avaliado se foi rejeitado no C1». Com «moldável» Rejeitado, «construção» em branco é «não avaliada», e não erro.
+- **Script novo:** `dissertacao/auditoria_manual/calcular_concordancia.py` (não havia nenhum). Aplica essa regra às Etapas 1 e 2 e só abre o gabarito com os 34 blocos completos. Testado com dados fictícios.
+- **[IMPLEMENTAÇÃO — por confirmar]:** a mesma sequência vale para a Etapa 2 (resistência, depois CO₂) e para quando a IA rejeitou no primeiro critério; «dúvida» vale Aceito na Etapa 1 e fica fora da conta na Etapa 2.
+- **Em aberto:** limite de Wilson (95 itens ou mais 20 por grupo) e as regras de comparação dos pares fck × CO₂ e dos itens de qualidade.
