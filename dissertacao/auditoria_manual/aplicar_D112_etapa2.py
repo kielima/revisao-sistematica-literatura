@@ -1,6 +1,6 @@
-"""D-112 (26/12/2026): ajuste PREPARADO das instruções da Etapa 2 da auditoria manual.
+"""D-112 (26/12/2026): ajuste das instruções da Etapa 2 da auditoria manual.
 
-POR CONFIRMAR PELA KIÊ. Não correr com --aplicar antes do sim dela.
+Decisão da Kiê de 26/12/2026 («Pode aplicar»). JÁ APLICADO nesse dia; fica como registro.
 
 Muda só a Etapa 2: tira a opção «dúvida» e troca o texto resumido pelo critério usado na triagem
 (CRITERIOS_E_NUANCES_RSL.md, Etapa 2; lotes_etapa2/PROMPT_E2.md). Não toca em respostas e para
