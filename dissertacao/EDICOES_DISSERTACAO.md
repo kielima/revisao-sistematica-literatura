@@ -980,5 +980,13 @@ md5 da v21 ao fim da execução: 58b35bc71af30e76152a1603fe7f87fa
 - **Bloco 1:** respostas da Kiê (dadas ao Claude Duet, sem ver as da IA) transcritas para `BLOCO_01_de_34.xlsx`, conferidas por releitura. O gabarito não foi aberto.
 - **Regra da Kiê (26/12):** «não deve ser avaliado se foi rejeitado no C1». Com «moldável» Rejeitado, «construção» em branco é «não avaliada», e não erro.
 - **Script novo:** `dissertacao/auditoria_manual/calcular_concordancia.py` (não havia nenhum). Aplica essa regra às Etapas 1 e 2 e só abre o gabarito com os 34 blocos completos. Testado com dados fictícios.
-- **[IMPLEMENTAÇÃO — por confirmar]:** a mesma sequência vale para a Etapa 2 (resistência, depois CO₂) e para quando a IA rejeitou no primeiro critério; «dúvida» vale Aceito na Etapa 1 e fica fora da conta na Etapa 2.
+- **[CONFIRMADA — Kiê, 26/12/2026, 14h49: «Pular o CO₂»]:** na Etapa 2, resistência Rejeitado deixa o CO₂ em branco, como não avaliado, e nunca como erro (D-111).
+- **[IMPLEMENTAÇÃO — por confirmar]:** a mesma sequência vale para quando a IA rejeitou no primeiro critério; «dúvida» vale Aceito na Etapa 1 e fica fora da conta na Etapa 2.
 - **Em aberto:** limite de Wilson (95 itens ou mais 20 por grupo) e as regras de comparação dos pares fck × CO₂ e dos itens de qualidade.
+
+### D-111 — Auditoria manual: CO₂ não avaliado se a resistência for rejeitada (26/12/2026)
+
+- **Decisão da Kiê (26/12, 14h49):** «Pular o CO₂». Na Etapa 2, resistência Rejeitado deixa o CO₂ em branco, como não avaliado. O cálculo de concordância já fazia isso (D-110).
+- **Instrução acrescentada:** «Se a resistência for Rejeitado, deixe o CO₂ em branco (não avaliado).» na planilha cega (aba LEIA PRIMEIRO), nos blocos 7 a 16 (A2) e nos dois scripts que os geram. Em cada arquivo só essa célula mudou; nenhuma resposta foi tocada.
+- **Bloco 2:** respostas da Kiê transcritas em 26/12 e conferidas por releitura.
+- **Em aberto:** o tratamento de «dúvida», a perguntar à Kiê antes de abrir o gabarito.
