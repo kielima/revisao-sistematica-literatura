@@ -1041,3 +1041,38 @@ md5 da v21 ao fim da execução: c2826cf152c1b043ba3ffd2eeaec7914
 - **Script:** `/mnt/project-files/dissertacao/scripts_tarefa_agendada/aplicar_D115.py`. **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-28_0320_antes_D115.docx` (md5 c2826cf1…).
 
 md5 da v21 ao fim da execução: d68fcb3adab8369d2f6d058d267bb0b9
+
+## Execução agendada «Edições contínuas da dissertação» — 2026-12-28 (segunda-feira)
+
+Último commit processado: adf4bef50b3402a0aced9c634af2fbc241919211
+
+- md5 da v21 no início = d68fcb3a… (igual ao fim da D-115): ninguém mais gravou a v21. Nenhum .docx novo em `uploads/`, nenhuma revisão aberta, nenhum PR aberto.
+- Auditoria completa feita (a anterior era de 19/12): v21 lida por inteiro e comparada com `RESULTADOS_CONGELADOS_2026-11-28.md` (secções 13 e 14), F79, `dados_metanalise.csv` e `FUNIL_PRISMA.csv`. A comparação foi por leitura; por script, só as contagens da vida útil.
+
+### D-116 — Correções da auditoria completa (28/12/2026)
+
+| Onde | Antes | Depois | Fonte |
+|---|---|---|---|
+| Discussão, «O papel da vida útil» | «A escolha de 100 anos para o UHPC fica entre o consenso das normas e as projeções da literatura.» | «As normas e as projeções da literatura apontam vidas úteis muito diferentes.» | A escolha de 100 anos era da ACV paramétrica retirada (D-069, D-071). Na metanálise, 15 dos 19 pares de UHPC têm 50 anos (`dados_metanalise.csv`; F33, F73) |
+| Discussão, «Fronteira do sistema, transporte e créditos» | A2 incluído × demais: «10,72 contra 10,54» | «10,72 contra 10,22» | 10,54 é o ci de todos os pares; o dos demais é 10,22 [9,35–11,09], 465 pares / 128 estudos (`RESULTADOS_CONGELADOS_2026-11-28.md:125`). O p (0,482) não muda |
+| 3.1.1, viés de relato | «os 1.643 registros excluídos exclusivamente por ausência de dado» | «os 1.643 registros excluídos na Etapa 2, por falta de dado extraível ou por resistência inferior a 20 MPa,» | `FUNIL_PRISMA.csv`, linha e2x: os 1.303 excluídos pela resistência incluem os de fck < 20 MPa |
+| 7.1 Limitações, viés de relato | «os 1.643 registros excluídos por ausência de dado podem diferir» | «entre os 1.643 registros excluídos nessa etapa, os que não publicaram os dados podem diferir» | a mesma |
+| 7.1 Limitações, buscas | — | frase nova: «As buscas também foram limitadas a artigos em acesso aberto, e estudos publicados só por assinatura podem ter ficado de fora.» | o filtro está descrito na 3.1.3 e faltava nas limitações |
+| Lista de Equações | páginas digitadas à mão: 45, 46, 48 e 48 | campos ligados às equações: 68, 70, 71 e 71 | páginas conferidas no PDF do LibreOffice; o Word as recalcula com o sumário |
+
+- Nenhum resultado muda. 6 comentários novos no Word, com a fonte. Alterações aceitas (regra da Kiê de 07/12); os comentários ficam.
+- **Verificação:** validador da skill docx sem erros na versão controlada (autor Claude) e na aceita; diff de texto só nos 9 parágrafos editados; 1.938 parágrafos, 24 tabelas, 31 desenhos e 49 legendas SEQ, iguais; comentários 81 → 87; 0 revisões abertas; 135 páginas, como antes. O arquivo foi gravado duas vezes: a primeira gravação quebrava a linha da Equação 1 e foi substituída.
+- **Script:** `/mnt/project-files/dissertacao/scripts_tarefa_agendada/aplicar_D116.py`. **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-28_0654_antes_D116.docx` (md5 d68fcb3a…).
+
+### Relatório da execução
+
+1. **Conformidade:** 31 conformes, 0 divergentes, 0 ausentes, 0 sem respaldo, 2 em aberto no repositório (#14 e #33). As linhas #11, #16, #20 e #24 tinham trechos divergentes e ficaram conformes com a D-116.
+2. **Aplicado:** D-116.
+3. **Tarefas:** nenhuma marcada; as correções vieram da auditoria, e não da lista.
+4. **Commits e PR:** este registro e a matriz, no PR desta execução.
+5. **Mudou no repositório desde cf9ec10:** #459 a #470 (D-108 a D-115; B1 a B4 confirmadas pela Kiê; auditoria manual; gráfico de unidades com 1.005 pares nativos). Nenhum resultado do modelo mudou.
+6. **Possíveis problemas no repositório:** o I² multinível do código não tem decisão registrada; B7 não tem fecho; `FUNIL_PRISMA.csv` não separa, nos 1.303, os que saíram por fck < 20 MPa.
+7. **Bloqueado:** marcador «[RESULTADO DA AUDITORIA MANUAL, A PREENCHER]» na 3.1.5, até a Kiê terminar os 34 blocos (S-52); DOI ou marca final (#1970).
+8. **Perguntas abertas:** (a) registrar a fórmula do I² multinível e citá-la no Método (#14), feita nesta execução; (b) fecho da B7; (c) D-058, reescrever ou não o parágrafo das nove variáveis; (d) edições de 21/12 que parecem acidentais (D-075), se ainda houver alguma; (e) OKs pendentes da lista de tarefas. Detalhe menor, não corrigido: dois textos alternativos de figura com caracteres corrompidos («DescriÃ§Ã£o gerada automaticamente»), invisíveis na página.
+
+md5 da v21 ao fim da execução: e1358597944e8f238fd688be693f72f5
