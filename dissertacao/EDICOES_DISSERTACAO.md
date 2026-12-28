@@ -1000,3 +1000,24 @@ md5 da v21 ao fim da execução: 58b35bc71af30e76152a1603fe7f87fa
 - **Onde havia «dúvida» na Etapa 2:** aba LEIA PRIMEIRO (A4, frase geral) e lista de opções da planilha; lista de opções dos blocos 7 a 16; `sortear_amostra.py`, `dividir_blocos.py` e `calcular_concordancia.py`.
 - **Texto dos blocos 7 a 16 e da planilha:** «Resistência: Aceito se o artigo traz a resistência à compressão (medida ou classe de projeto) do material que estuda e pelo menos uma mistura chega a 20 MPa. CO₂: Aceito se o artigo traz a emissão em kg de CO₂ ligada à mesma mistura ou sistema, ou os números para calculá-la (por exemplo, o total e o volume de concreto). Só porcentagem, ou só o total do edifício sem o volume de concreto = Rejeitado. Valor de outra fonte vale se for da mesma mistura, ou do fator usado para ela, com a fonte citada. Confira texto, tabelas e figuras. Se mesmo assim o artigo não deixar claro, Rejeitado, com o motivo na nota. Se a resistência for Rejeitado, deixe o CO₂ em branco (não avaliado).»
 - **Script:** `dissertacao/auditoria_manual/aplicar_D112_etapa2.py`. Aplicado em 26/12 à planilha, aos blocos 7 a 16 e aos três scripts. Conferido célula a célula: mudaram só as instruções e a lista de opções da Etapa 2; nenhuma resposta. Versões anteriores em `versoes_anteriores_D112/`, na pasta da auditoria. O gabarito não foi aberto.
+
+### D-113 — Figura 10 com 1.505 pares e detalhes de referências (S-54) (28/12/2026)
+
+- **Pedido:** coordenador, 28/12/2026, a partir de um erro achado no tópico dos slides. Base: regra da Kiê de 24/12 («Todo erro encontrado será corrigido») e tarefa S-54.
+
+| Onde | Antes | Depois | Motivo |
+|---|---|---|---|
+| Figura 10 (PRISMA), última caixa | n = 398; 1.498 pares | n = 398; 1.505 pares | F79; a D-107 trocou o texto, mas não a imagem. Os 398 estudos conferem com o texto e a F79. Só esses dígitos mudaram na imagem |
+| 5 citações de «Punhagui; Massucato, 2024» (IBRACON, síntese das entidades e quadro comparativo) | Punhagui; Massucato, 2024 | Belizario-Silva, 2024 | Mesma obra e mesmo ISBN; a folha de rosto dá Fernanda Belizario Silva como autora e os outros dois como editores |
+| Referência BELIZARIO-SILVA (2024) | sem link | com «CT-101», link e acesso em 28 dez. 2026 | Recebeu o link da referência repetida, que saiu (PUNHAGUI; MASSUCATO) |
+| Referência FHWA (2022b) | link com erro 500 | https://rosap.ntl.bts.gov/view/dot/64959 | **Título mantido:** a capa diz «Service Life Design Reference Guide», mas a folha de documentação técnica do próprio relatório diz «Reference Guide for Service Life Design of Bridges» |
+| FURBERG et al., referência e citação | 2021 | 2022 | O fascículo v. 26, n. 3 é de junho de 2022 (Crossref); 2021 é a data on-line. Mesmo critério de TERÁN-CUADRADO (D-067) |
+| Referência ONU (2020) | Secretary-General’s remarks at the Climate Ambition Summit | Transcript of the Secretary-General’s press conference following Climate Ambition Summit | É o título da página do link; o conteúdo sustenta a frase citada |
+
+- 11 comentários novos no Word, com a fonte. Alterações aceitas (regra da Kiê de 07/12); os comentários ficam.
+- **Outras figuras:** as 31 imagens foram vistas uma a uma; nenhuma outra traz 1.498. **Por decidir:** o Gráfico 8 soma 1.506 em kg CO₂eq/m³ (1.006 + 500), um a mais que os 1.505. O gráfico da página conta também as linhas fora do limite de 20 MPa (F47); não foi mexido.
+- **Verificação:** validador da skill docx sem erros na versão controlada (autor Claude) e na aceita; diff só nestes parágrafos; 1.939 → 1.938 parágrafos (a referência repetida); 24 tabelas e 31 desenhos, iguais; comentários 68 → 79; 0 revisões abertas; 135 páginas no LibreOffice, como antes; Figura 10 vista na p. 66 do PDF.
+- **Script:** `/mnt/project-files/dissertacao/scripts_tarefa_agendada/aplicar_D113.py`. Figura: `dissertacao/figuras/prisma_2020_4etapas.html` e `.png`, com cópia na pasta do projeto.
+- **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-28_0300_antes_D113.docx` (md5 58b35bc7…).
+
+md5 da v21 ao fim da execução: f0161e348e3c074e5ea1ae64e94a8bf0
