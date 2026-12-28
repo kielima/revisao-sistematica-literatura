@@ -2,6 +2,7 @@
 
 Geradas a 2026-12-07 a partir de kielima-site@e39addd (ramo claude/figuras-slide, PR #192) por `scripts/exportar-figuras.mjs`.
 `unidades_co2.png` exportada de novo a 2026-12-24 (F79, kielima-site PR #200: kg/m³ nativo 999 → 1.006); as outras não mudam.
+`unidades_co2.png` exportada de novo a 2026-12-28 (kielima-site PR #212: a mistura de 16 MPa da 3419 SANDANAYAKE saiu da contagem; kg/m³ nativo 1.006 → 1.005, total em kg/m³ 1.505 = pares da metanálise); as outras não mudam.
 Tema claro, português. Base de ligante: todas; CO₂ sem desconto; estrato e agrupamento na tabela.
 «principal» = só o estrato principal (pontuação ≥ 4,0), o que a dissertação reporta. PNG com fundo branco a 2,5× (largura de página 1000 px CSS).
 Não editar à mão: correr o script outra vez. Os nomes são estáveis.
@@ -32,7 +33,7 @@ Não editar à mão: correr o script outra vez. Os nomes são estáveis.
 | `forest_familias_ci_principal.png` | Forest — ci | família (7 grupos); só estrato principal | 2105×1457 |
 | `forest_familias_cit.png` | Forest — ci_t | família (7 grupos); principal + sensibilidade | 2105×1557 |
 | `forest_familias_cit_principal.png` | Forest — ci_t | família (7 grupos); só estrato principal | 2105×1457 |
-| `unidades_co2.png` | Unidades de CO₂ publicadas | — | 2105×1020 |
+| `unidades_co2.png` | Unidades de CO₂ publicadas | — | 2105×1023 |
 | `mapa_paises.png` `mapa_paises.svg` | Mapa de países (todos os Elegíveis) | — | 2250×1237 |
 | `rede_citacoes.png` `rede_citacoes.svg` | Linha temporal de citações | — | 2250×754 |
 | `a4_superficie.png` | Transporte A4 — superfície | — | 2105×1300 |

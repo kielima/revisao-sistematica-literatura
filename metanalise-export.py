@@ -888,6 +888,12 @@ def main():
             kind, ucat = 'nativo', 'm3'
         else:
             kind, ucat = 'derivado', 'm3'
+        # 2026-12-28: o par em kg/m3 fora dos limites (fck < 20 MPa, F47) nao entra em `pairs` e
+        # tambem nao conta no grafico de unidades. Antes contava: o grafico somava 1.506 (1.006 nativos
+        # + 500 convertidos) com 1.505 pares na metanalise; a diferenca era a 3419 SANDANAYAKE l.1002
+        # (16 MPa). Todas as linhas pendentes/excluidas ja estao dentro do limite de fck.
+        if kind in ('nativo', 'derivado') and not (FCK_MIN <= fck <= FCK_MAX and CO2_MIN <= co2_kg_m3 <= CO2_MAX):
+            continue
         unit_counts[(kind, ucat)] = unit_counts.get((kind, ucat), 0) + 1
         co2 = co2_kg_m3
 
