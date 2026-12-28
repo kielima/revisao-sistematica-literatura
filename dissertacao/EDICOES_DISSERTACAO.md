@@ -1031,3 +1031,13 @@ md5 da v21 ao fim da execução: f0161e348e3c074e5ea1ae64e94a8bf0
 - **Script:** `/mnt/project-files/dissertacao/scripts_tarefa_agendada/aplicar_D114.py`. **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-28_0310_antes_D114.docx` (md5 f0161e34…).
 
 md5 da v21 ao fim da execução: c2826cf152c1b043ba3ffd2eeaec7914
+
+### D-115 — Limite inferior do fck no método: 20 MPa (28/12/2026)
+
+- **Origem:** achado ao conferir o texto à volta do Gráfico 8 (D-114). Base: regra da Kiê de 24/12 («Todo erro encontrado será corrigido»).
+- **Mudança (método, parágrafo antes do Gráfico 8):** «limites de plausibilidade de 1 a 300 MPa para o fck» → «limites de 20 MPa (limiar da Etapa 2) a 300 MPa para o fck». O limite de CO₂ não muda.
+- **Fonte:** `metanalise-export.py` (`FCK_MIN, FCK_MAX = 20, 300`) e F47; em `metanalise/dados_metanalise.csv`, os 1.505 pares vão de 20,0 a 211,8 MPa. O texto já dizia, na definição da Etapa 2, que misturas abaixo de 20 MPa ficam fora. Nenhum resultado muda.
+- **Verificação:** validador da skill docx sem erros na versão controlada (autor Claude) e na aceita; só esse parágrafo mudou; comentários 80 → 81; 0 revisões abertas; 135 páginas.
+- **Script:** `/mnt/project-files/dissertacao/scripts_tarefa_agendada/aplicar_D115.py`. **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-28_0320_antes_D115.docx` (md5 c2826cf1…).
+
+md5 da v21 ao fim da execução: d68fcb3adab8369d2f6d058d267bb0b9
