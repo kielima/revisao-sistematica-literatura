@@ -1064,15 +1064,28 @@ md5 da v21 ao fim da execução: d68fcb3adab8369d2f6d058d267bb0b9
 - **Verificação:** validador da skill docx sem erros na versão controlada (autor Claude) e na aceita; diff de texto só nos 9 parágrafos editados; 1.938 parágrafos, 24 tabelas, 31 desenhos e 49 legendas SEQ, iguais; comentários 81 → 87; 0 revisões abertas; 135 páginas, como antes. O arquivo foi gravado duas vezes: a primeira gravação quebrava a linha da Equação 1 e foi substituída.
 - **Script:** `/mnt/project-files/dissertacao/scripts_tarefa_agendada/aplicar_D116.py`. **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-28_0654_antes_D116.docx` (md5 d68fcb3a…).
 
+### D-117 — Cálculo do I² total no Método (28/12/2026)
+
+- **Quem escolheu:** o Claude (coordenador do projeto), e não a Kiê. O texto só descreve um cálculo já feito, não muda resultado e pode ser desfeito.
+- **Onde ficou:** seção 3.2, «Avaliação da heterogeneidade», segundo parágrafo (p. 74 no LibreOffice), novo:
+
+> O I² total apresentado nos resultados considera os dois componentes da estrutura multinível. Ele foi calculado dividindo a soma de τ²₁ e τ²₂ pela variação total, que reúne esses dois componentes e a variância amostral típica dos pares. Cheung (2014, p. 215) define uma parcela de I² para cada nível, com esse mesmo denominador, e o I² total é a soma das duas parcelas. A variância amostral típica foi calculada pela fórmula de Higgins e Thompson (2002, p. 1546).
+
+- **Código:** `metanalise/funcoes_modelo.R`, `i2_multinivel` (linhas 62 a 68): 100 × Σσ² ÷ [Σσ² + (k − p) ÷ tr(P)]. No modelo sem moderadores, (k − p) ÷ tr(P) é igual à equação 9 de Higgins e Thompson.
+- **Fontes abertas:** Cheung (2014, p. 215, equações 11 e 12) e Higgins e Thompson (2002, p. 1546, equação 9), nos PDFs do Drive; página do metafor sobre I² multinível (https://www.metafor-project.org/doku.php/tips:i2_multilevel_multivariate), com a mesma fórmula do código. Nakagawa e Santos (2012), citado no comentário do código, não foi aberto e por isso não entrou no texto. Nenhuma referência nova: as duas já estavam na lista.
+- **Conferência do valor:** recalculado em Python com `dados_metanalise.csv` (1.113 pares) e os τ² do modelo (23,1719 e 3,8843): variância típica 0,0128 e I² 99,95%, como no texto (85,60% entre artigos e 14,35% entre formulações; as parcelas não entraram no texto).
+- **Verificação:** validador sem erros na versão controlada (autor Claude) e na aceita; a única diferença de texto é o parágrafo novo; 1.939 parágrafos, 24 tabelas, 31 desenhos, 49 SEQ, 88 comentários, 0 revisões abertas, 135 páginas.
+- **Script:** `/mnt/project-files/dissertacao/scripts_tarefa_agendada/aplicar_D117.py`. **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-28_0659_antes_D117.docx` (md5 e1358597…).
+
 ### Relatório da execução
 
-1. **Conformidade:** 31 conformes, 0 divergentes, 0 ausentes, 0 sem respaldo, 2 em aberto no repositório (#14 e #33). As linhas #11, #16, #20 e #24 tinham trechos divergentes e ficaram conformes com a D-116.
-2. **Aplicado:** D-116.
+1. **Conformidade:** 32 conformes, 0 divergentes, 0 ausentes, 0 sem respaldo, 1 em aberto no repositório (#33). A #14 ficou conforme com a D-117. As linhas #11, #16, #20 e #24 tinham trechos divergentes e ficaram conformes com a D-116.
+2. **Aplicado:** D-116 e D-117.
 3. **Tarefas:** nenhuma marcada; as correções vieram da auditoria, e não da lista.
-4. **Commits e PR:** este registro e a matriz, no PR desta execução.
+4. **Commits e PR:** este registro e a matriz, no PR #471 (D-116) e no PR seguinte (D-117).
 5. **Mudou no repositório desde cf9ec10:** #459 a #470 (D-108 a D-115; B1 a B4 confirmadas pela Kiê; auditoria manual; gráfico de unidades com 1.005 pares nativos). Nenhum resultado do modelo mudou.
-6. **Possíveis problemas no repositório:** o I² multinível do código não tem decisão registrada; B7 não tem fecho; `FUNIL_PRISMA.csv` não separa, nos 1.303, os que saíram por fck < 20 MPa.
+6. **Possíveis problemas no repositório:** a fórmula do I² multinível está registrada aqui (D-117), mas não no `DECISOES_METANALISE.md`, que esta tarefa não altera; B7 não tem fecho; `FUNIL_PRISMA.csv` não separa, nos 1.303, os que saíram por fck < 20 MPa.
 7. **Bloqueado:** marcador «[RESULTADO DA AUDITORIA MANUAL, A PREENCHER]» na 3.1.5, até a Kiê terminar os 34 blocos (S-52); DOI ou marca final (#1970).
-8. **Perguntas abertas:** (a) registrar a fórmula do I² multinível e citá-la no Método (#14), feita nesta execução; (b) fecho da B7; (c) D-058, reescrever ou não o parágrafo das nove variáveis; (d) edições de 21/12 que parecem acidentais (D-075), se ainda houver alguma; (e) OKs pendentes da lista de tarefas. Detalhe menor, não corrigido: dois textos alternativos de figura com caracteres corrompidos («DescriÃ§Ã£o gerada automaticamente»), invisíveis na página.
+8. **Perguntas abertas:** (a) fechada pela D-117, por escolha do Claude, que a Kiê pode rever; (b) fecho da B7; (c) D-058, reescrever ou não o parágrafo das nove variáveis; (d) edições de 21/12 que parecem acidentais (D-075), se ainda houver alguma; (e) OKs pendentes da lista de tarefas. Detalhe menor, não corrigido: dois textos alternativos de figura com caracteres corrompidos («DescriÃ§Ã£o gerada automaticamente»), invisíveis na página.
 
-md5 da v21 ao fim da execução: e1358597944e8f238fd688be693f72f5
+md5 da v21 ao fim da execução: 63fc12a80990ac8bf52a1101dfd8e652
