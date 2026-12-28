@@ -76,7 +76,7 @@ Nota: a ONSONGO (3001) foi depois **rejeitada em E3** (2026-09-28, enquadramento
   466 −   104 =   362   resultado principal          ✓
 ```
 
-Metanálise alimentada por este corpus (painel `kielima.com/metanalise`, 2026-11-22): **1.498 pares fck × CO₂ de 398 estudos** (`metanalise-export.py`, `FCK_MIN = 20`, F47); 68 dos 466 artigos não têm par convertível e ficam no corpus sem entrar no gráfico.
+Metanálise alimentada por este corpus (painel `kielima.com/metanalise`, 2026-12-24, F79; eram 1.498 até 2026-11-22): **1.505 pares fck × CO₂ de 398 estudos** (`metanalise-export.py`, `FCK_MIN = 20`, F47); 68 dos 466 artigos não têm par convertível e ficam no corpus sem entrar no gráfico.
 
 ## 3. As cinco mudanças obrigatórias da #1336 e como ficaram
 
