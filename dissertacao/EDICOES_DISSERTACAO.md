@@ -1021,3 +1021,13 @@ md5 da v21 ao fim da execução: 58b35bc71af30e76152a1603fe7f87fa
 - **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-28_0300_antes_D113.docx` (md5 58b35bc7…).
 
 md5 da v21 ao fim da execução: f0161e348e3c074e5ea1ae64e94a8bf0
+
+### D-114 — Gráfico 8 sem a mistura abaixo de 20 MPa (28/12/2026)
+
+- **Pedido:** coordenador, 28/12/2026; fecha o ponto «Por decidir» da D-113. Base: regra da Kiê de 24/12 («Todo erro encontrado será corrigido»). Correção da contagem na página: PR #468, F47 (complemento) em `metanalise/DECISOES_METANALISE.md`.
+- **Mudança:** só a imagem do Gráfico 8 (`metanalise/figuras_pagina/unidades_co2.png`): pares publicados em kg/m³ 1.006 → 1.005; com os 500 convertidos, 1.505, igual ao texto. A diferença era a mistura de 16 MPa da SANDANAYAKE (3419).
+- **Texto, legenda e tabelas:** nenhum cita 1.006 nem 1.506; nada a mudar. O comentário da D-107 no Word («999 → 1.006») ficou, como histórico, ao lado do novo.
+- **Verificação:** validador da skill docx sem erros; texto igual, parágrafo a parágrafo (1.938); 24 tabelas e 31 desenhos; comentários 79 → 80; 0 revisões abertas; 135 páginas no LibreOffice; Gráfico 8 visto na p. 68 do PDF.
+- **Script:** `/mnt/project-files/dissertacao/scripts_tarefa_agendada/aplicar_D114.py`. **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2026-12-28_0310_antes_D114.docx` (md5 f0161e34…).
+
+md5 da v21 ao fim da execução: c2826cf152c1b043ba3ffd2eeaec7914
