@@ -3,12 +3,13 @@ titulo: Matriz de conformidade — texto da dissertação × repositório da met
 descricao: Uma linha por elemento metodológico; o que o repositório faz, o que a dissertação diz, status e ação. Mantida pela tarefa agendada «texto-dissertao».
 tags: [academico-e-pesquisa, dissertacao, auditoria, meta-analise]
 status: em-andamento
-ultima_atualizacao: 2026-12-28
+ultima_atualizacao: 2027-01-01
 ---
 
 # Matriz de conformidade — texto × repositório
 
-- **Última verificação:** 2026-12-28 (auditoria completa: v21 inteira, por leitura, contra `RESULTADOS_CONGELADOS_2026-11-28.md`, F79 e `FUNIL_PRISMA.csv`; contagens da vida útil por script). Repositório em `adf4bef`; v21 com md5 `d68fcb3a…` no início e `e1358597…` depois da D-116.
+- **Última verificação:** 2027-01-01 (execução parcial: nenhum commit de metanálise desde 28/12, nenhuma linha afetada). Repositório em `409e0b3`; v21 com md5 `63fc12a8…` no início e `3df1f1e7…` depois da D-118, que só mexe na fundamentação teórica.
+- **Verificação de 28/12:** 2026-12-28 (auditoria completa: v21 inteira, por leitura, contra `RESULTADOS_CONGELADOS_2026-11-28.md`, F79 e `FUNIL_PRISMA.csv`; contagens da vida útil por script). Repositório em `adf4bef`; v21 com md5 `d68fcb3a…` no início e `e1358597…` depois da D-116.
 - **Verificação de 25/12:** 2026-12-25 (linhas afetadas pela F79 e pelas D-106 a D-108). Repositório em `cf9ec10`; v21 com md5 `9966bbce…` no início e `58b35bc7…` depois da D-108.
 - **Verificação de 22/12:** 2026-12-22 (só as linhas afetadas pelas D-072 a D-105; nenhum commit novo de metanálise desde a auditoria completa). Repositório em `7528ec3`; v21 com md5 `70ccb28d…` no início e `d545f8f7…` depois da D-105.
 - **Verificação anterior:** 2026-12-19 (auditoria completa, junto com a leitura crítica no papel de banca, D-070). Nenhum commit novo de metanálise desde 10/12; só registros da dissertação (#412, #413).
