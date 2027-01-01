@@ -1089,3 +1089,43 @@ md5 da v21 ao fim da execução: d68fcb3adab8369d2f6d058d267bb0b9
 8. **Perguntas abertas:** (a) fechada pela D-117, por escolha do Claude, que a Kiê pode rever; (b) fecho da B7; (c) D-058, reescrever ou não o parágrafo das nove variáveis; (d) edições de 21/12 que parecem acidentais (D-075), se ainda houver alguma; (e) OKs pendentes da lista de tarefas. Detalhe menor, não corrigido: dois textos alternativos de figura com caracteres corrompidos («DescriÃ§Ã£o gerada automaticamente»), invisíveis na página.
 
 md5 da v21 ao fim da execução: 63fc12a80990ac8bf52a1101dfd8e652
+
+## Execução agendada «Edições contínuas da dissertação» — 2027-01-01 (sexta-feira)
+
+Último commit processado: 409e0b3170ef22ddee945f3ecdfe817a32dac7b9
+
+- md5 da v21 no início = 63fc12a8… (igual ao fim da D-117): ninguém mais gravou a v21. Nenhum .docx novo em `uploads/`, nenhuma revisão aberta, nenhum PR aberto.
+- A execução de 31/12 não editou nada (limite de uso) e parou ao ver esta em curso.
+- Auditoria completa não devida: a última é de 28/12 (4 dias). Desde `adf4bef` só entraram os registros D-116 e D-117; nenhum elemento da matriz foi afetado.
+
+### D-118 — Fondation Louis Vuitton (S-58), pontes de Bourg-lès-Valence e relação a/ag do UHPC (01/01/2027)
+
+- **Origem:** S-58. Ao abrir Tayeh et al. (2023) para conferi-la, as outras citações a essa fonte e os parágrafos vizinhos mostraram mais dois erros. Base: regra da Kiê de 24/12 («Todo erro encontrado será corrigido»).
+
+| Onde | Antes | Depois | Fonte |
+|---|---|---|---|
+| Parágrafo da Figura 2 | «utiliza 1.900 painéis brancos de UHPFRC para criar uma estrutura leve…» (Tayeh et al., 2023) | envoltória opaca revestida por 19.000 painéis, todos diferentes entre si (Aubry et al., 2013, p. 37); o motivo da escolha e os 45 m ficam com Tayeh et al. (2023, p. 22) | Aubry et al. (2013, p. 37), artigo dos projetistas. Tayeh et al. (p. 22) escrevem «1900» citando o próprio Aubry: o erro está em Tayeh |
+| Legenda e lista: Figura 2 | «Foundation» | «Fondation» | nome próprio |
+| Histórico do UHPC | «duas passarelas na rodovia Bourg-lès-Valence», sem fonte | «duas pontes em Bourg-lès-Valence, no contorno viário de Valence», (Hajar et al., 2004) | Hajar et al. (2004, seção 2.3): «first road UHPC bridges», no «Valence bypass» |
+| Traço do UHPC | a/ag «(~0,18)» | «inferior a 0,25 (Kravanja et al., 2024, p. 1)» | 0,18 não aparece como relação a/ag em Kravanja et al. (texto do PDF pesquisado); a p. 1 traz a definição da FHWA, < 0,25, e a p. 5, água/cimento de 0,20 a 0,25 |
+| Consistência do UHPC | a/ag «(~0,18)», sem fonte | «(inferior a 0,25)» | a mesma |
+| Comparação HPC × UHPC | a/ag «em torno de 0,20 (Tayeh et al., 2023)» | «inferior a 0,25 (Kravanja et al., 2024, p. 1)» | Tayeh et al. não dão número para o UHPC, só «very low w/c ratio» |
+| Referências | — | AUBRY, Simon et al. (2013), nova, entre AFNOR e BACKES | PDF aberto, p. 37–48: https://afgc.asso.fr/app/uploads/2014/01/pp-37-48-Aubry.pdf |
+
+- Fora do controle de alterações: o nome na lista de figuras (texto em cache do campo) e três textos alternativos de figura com caracteres corrompidos (pendência menor de 28/12).
+- Nenhum resultado da metanálise muda. 7 comentários novos no Word, com a fonte. Alterações aceitas (regra da Kiê de 07/12).
+- **Verificação:** validador da skill docx sem erros de esquema na versão aceita; na controlada (autor Claude), o único texto sem marca é o da lista de figuras, citado acima. Diff de texto só nos pontos da tabela; parágrafos 1.939 → 1.940 (a referência nova); 24 tabelas, 31 desenhos e 49 SEQ, iguais; comentários 88 → 95; 0 revisões abertas; 135 páginas no LibreOffice, como antes; p. 27, 28 e 111 vistas em imagem.
+- **Script:** `/mnt/project-files/dissertacao/scripts_tarefa_agendada/aplicar_D118.py`. **Backup:** `versoes_anteriores/DISSERTAÇÃO_KIÊ_v21_2027-01-01_1207_antes_D118.docx` (md5 63fc12a8…).
+
+### Relatório da execução
+
+1. **Conformidade:** sem mudança desde 28/12: 32 conformes, 1 em aberto no repositório (#33).
+2. **Aplicado:** D-118 (S-58 e os dois erros vizinhos).
+3. **Tarefas:** S-58 marcada «aplicado na v21, aguarda OK da Kiê».
+4. **Commits e PR:** este registro e a matriz, num PR só.
+5. **Mudou no repositório desde adf4bef:** #471 e #472, só registros da dissertação.
+6. **Possíveis problemas no repositório:** os mesmos de 28/12 (fórmula do I² fora do `DECISOES_METANALISE.md`; B7 sem fecho; `FUNIL_PRISMA.csv` não separa fck < 20 MPa).
+7. **Bloqueado:** resultado da auditoria manual na 3.1.5 (S-52, blocos da Kiê); DOI ou marca final (#1970); PDFs da S-55.
+8. **Perguntas abertas:** B7; D-058 (parágrafo das nove variáveis); edições de 21/12 que parecem acidentais (D-075), se ainda houver; OKs pendentes da lista de tarefas.
+
+md5 da v21 ao fim da execução: 3df1f1e7243eca575ea5c30f65dea9de
